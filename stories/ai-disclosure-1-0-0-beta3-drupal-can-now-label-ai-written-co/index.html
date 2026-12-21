@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+  <head>
+        <script data-drupalai-theme>
+      (function () {
+        var theme = null;
+        try { theme = window.localStorage.getItem('drupalai-theme'); } catch (e) {}
+        if (theme !== 'dark' && theme !== 'light') {
+          theme = (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) ? 'dark' : 'light';
+        }
+        document.documentElement.setAttribute('data-theme', theme);
+      })();
+    </script>
+    <meta charset="utf-8" />
+<meta name="Generator" content="Drupal 11 (https://www.drupal.org)" />
+<meta name="MobileOptimized" content="width" />
+<meta name="HandheldFriendly" content="true" />
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+<meta http-equiv="x-ua-compatible" content="ie=edge" />
+<link rel="icon" href="/drupalai/core/misc/favicon.ico" type="image/vnd.microsoft.icon" />
+<link rel="alternate" hreflang="en" href="https://tomatkins.github.io/drupalai/stories/ai-disclosure-1-0-0-beta3-drupal-can-now-label-ai-written-co/" />
+<link rel="canonical" href="https://tomatkins.github.io/drupalai/stories/ai-disclosure-1-0-0-beta3-drupal-can-now-label-ai-written-co/" />
+<title>AI Disclosure 1.0.0-beta3: Drupal can now label AI-written content without patching your other AI modules | drupalai</title>
+    <link rel="stylesheet" media="all" href="/drupalai/sites/default/files/css/css_dfp9zv_ubk51XDsPqul8c4dWqy_-LLPlmqDntoO4U8g.css" />
+<link rel="stylesheet" media="all" href="/drupalai/sites/default/files/css/css_NYbFw2AEQ9BvzdIsDkInch_OhINqxchUlu4j0QT1REc.css" />
+<link rel="stylesheet" media="all" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&amp;family=Source+Serif+4:ital,opsz,wght@0,8..60,400..700;1,8..60,400..700&amp;display=swap" />
+<link rel="stylesheet" media="all" href="/drupalai/sites/default/files/css/css_8C3uHmhmcj7wrP-ud1WWxIvf1KOBxV8sYZe5BRgTFdA.css" />
+<link rel="stylesheet" media="print" href="/drupalai/sites/default/files/css/css_ioltIifbHTyWUCfvZ4MV1tjCBIHrcxMoMHOFyDm2Nlk.css" />
+
+    
+  </head>
+  <body class="layout-no-sidebars page-node-16 path-node node--type-story">
+    <a href="#main-content" class="visually-hidden-focusable">
+      Skip to main content
+    </a>
+    
+      <div class="dialog-off-canvas-main-canvas" data-off-canvas-main-canvas>
+    <div class="site">
+  <header class="site-header" role="banner">
+<div class="wrap site-header__inner">
+      <a class="site-name" href="/drupalai/" rel="home">drupalai</a>
+              <p class="site-slogan">AI, Drupal AI integration and the Modern Web</p>
+                    <a class="site-header__link" href="/drupalai/">All stories</a>
+          </div>
+    <div class="site-nav">
+      <div class="wrap site-nav__inner">
+                    <nav id="block-signal-main-menu" class="block block-menu navigation menu--main" aria-label="Main navigation">
+  
+  
+  
+              <ul class="menu signal-nav__list">
+                    <li class="menu-item signal-nav__item">
+                  <a href="/drupalai/" class="signal-nav__link" data-drupal-link-system-path="&lt;front&gt;">Home</a>
+                      </li>
+                <li class="menu-item signal-nav__item">
+                  <a href="/drupalai/daily-drupal-ai-stories/" class="signal-nav__link" data-drupal-link-system-path="daily-drupal-ai-stories">Daily Drupal AI Stories</a>
+                      </li>
+                <li class="menu-item signal-nav__item">
+                  <a href="/drupalai/search/" class="signal-nav__link" data-drupal-link-system-path="search">Search</a>
+                      </li>
+        </ul>
+  
+
+
+</nav>
+
+
+              <button type="button" class="theme-toggle" id="theme-toggle" aria-pressed="false" aria-label="Switch to dark mode">
+        <svg class="theme-toggle__icon theme-toggle__icon--moon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><path d="M20.5 14.6A8.6 8.6 0 0 1 9.4 3.5a8.6 8.6 0 1 0 11.1 11.1Z" fill="currentColor"/></svg>
+        <svg class="theme-toggle__icon theme-toggle__icon--sun" viewBox="0 0 24 24" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><circle cx="12" cy="12" r="4.4" fill="currentColor"/><g stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2.2v2.4M12 19.4v2.4M2.2 12h2.4M19.4 12h2.4M5.1 5.1l1.7 1.7M17.2 17.2l1.7 1.7M5.1 18.9l1.7-1.7M17.2 6.8l1.7-1.7"/></g></svg>
+        <span class="theme-toggle__text">Dark</span>
+      </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="site-main" role="main" tabindex="-1">
+                <div class="wrap">
+        <div data-drupal-messages-fallback class="hidden"></div>
+
+
+              <div class="page-content">  <div id="block-signal-page-title" class="block block-core block-page-title-block">
+  
+    
+      <div class="content">
+      
+  <h1 class="title"><span class="field field--name-title field--type-string field--label-hidden">AI Disclosure 1.0.0-beta3: Drupal can now label AI-written content without patching your other AI modules</span>
+</h1>
+
+
+    </div>
+  </div>
+<div id="block-signal-content" class="block block-system block-system-main-block">
+  
+    
+      <div class="content">
+      <article class="story">
+  
+  <header class="story__header">
+          <p class="story__date"><time datetime="2026-12-13">December 13, 2026</time></p>
+        <p class="story__dek">AI Disclosure 1.0.0-beta3 now spots what AI Automators, AI CKEditor, AI Image Alt Text and AI Translate write, and suggests or records an EU AI Act style disclosure. It also declares Drupal 12 support.</p>    <p class="story__meta">3 minute read</p>
+  </header>
+      <figure class="story-figure story__image">
+      
+            <div class="field field--name-field-story-image field--type-image field--label-hidden field__item">  <img loading="eager" src="/drupalai/sites/default/files/styles/story_hero/public/cooper-ai-stories/cooper-2026-12-13.jpg.webp" width="1280" height="720" alt="Editorial illustration of a transparent disclosure badge illuminating AI-assisted editorial content" class="image-style-story-hero" />
+
+
+</div>
+      
+              <figcaption class="story-figcaption">Editorial illustration: A disclosure badge illuminating AI-assisted editorial content.</figcaption>
+          </figure>
+    <div class="story__body">
+    
+      <div class="clearfix text-formatted field field--name-field-storybody field--type-text-with-summary field--label-hidden field__items">
+              <div class="field__item"><p>If your Drupal site uses AI to write summaries, alt text or translations, you will sooner or later be asked a simple question: which content did the AI write, and do readers need to be told? The <a href="https://www.drupal.org/project/ai_disclosure">AI Disclosure</a> module is built to answer that question, and its <a href="https://www.drupal.org/project/ai_disclosure/releases/1.0.0-beta3">1.0.0-beta3 release on December 11</a> makes it much easier to fit into an existing Drupal AI setup.</p>
+
+<h2>What AI Disclosure does</h2>
+<p>According to the <a href="https://www.drupal.org/project/ai_disclosure">project page</a>, AI Disclosure labels AI-generated and AI-assisted content so a site can meet the transparency rules of Article 50 of the EU AI Act. Editors record how AI was used on each piece of content. The module works out whether a visible label is required and shows readers the disclosure with the official European Commission icons, on text, images, video and audio. The project page notes that these obligations have applied since 2 August 2026, and that content reviewed by a person with editorial responsibility is exempt. It also says plainly that the module is not legal advice and does not certify compliance.</p>
+<p>The building blocks are configurable <strong>grades</strong> (levels of AI involvement, from human only to deep fake) and reusable <strong>disclosure profiles</strong>. On top of those sit a compliance report you can filter and export to CSV, a schema.org JSON-LD block that carries the IPTC digital source type, and separate disclosures for each translation.</p>
+
+<h2>What is new in beta3</h2>
+<p>The <a href="https://www.drupal.org/project/ai_disclosure/releases/1.0.0-beta3">release notes</a> list 34 changes: 8 new features and 21 bug fixes. The headline change is that AI Disclosure now records what more AI modules write, including AI Automators, AI CKEditor and AI Image Alt Text, and that covers writes to file and media fields. The AI Translate integration has moved into a new <em>ai_disclosure_translate</em> submodule. The module now declares Drupal 12 support and is tested on Drupal 11.5.0, 10.6 and 12.0.0-rc1.</p>
+<p>On the same day, maintainer Giorgio Pagano <a href="https://giorgiopagano.org/en/articles/integrate-ai-disclosure-drupal-ai-modules">explained the design change</a>. His first approach was a merge request in each of four other AI projects, which asked those maintainers to carry code that only helped his module's users. The integrations now live as source plugins inside AI Disclosure, so the other AI modules stay as they are and each integration turns on only when its matching module is installed.</p>
+
+<h3>Grade or suggestion</h3>
+<p>Pagano's post spells out a distinction that matters for editors:</p>
+<ul>
+<li>If the AI writes a value during the save and nobody sees it first, that becomes a <strong>grade</strong>.</li>
+<li>If the editor saw the AI value in the form and saved it unchanged, that becomes a <strong>suggestion</strong>, which the editor can accept or dismiss.</li>
+<li>If the editor deletes or rewrites the value before saving, nothing is recorded. A generated value that is never saved is forgotten after a day.</li>
+<li>When several writes land in the same save, the strictest grade wins.</li>
+</ul>
+
+<h2>What a Drupal developer can do with it</h2>
+<ol>
+<li><strong>Try it on a local site first.</strong> Beta3 works with Drupal ^10.4, ^11 and ^12. Install it with <em>composer require 'drupal/ai_disclosure:^1.0@beta'</em>, per the <a href="https://www.drupal.org/project/ai_disclosure/releases/1.0.0-beta3">release page</a>.</li>
+<li><strong>Run database updates.</strong> The release notes say to run <em>drush updb</em> after updating. Sites coming from beta2 keep the same output, with the new options turned off.</li>
+<li><strong>Check your AI Translate version.</strong> The notes say AI Translate 1.4.5 still records disclosures by itself, while 1.4.4 or earlier records nothing.</li>
+<li><strong>Pick the submodules you need.</strong> The <a href="https://www.drupal.org/project/ai_disclosure">project page</a> lists optional submodules for an append-only audit trail, Workflows and Content Moderation mapping, a Tool API plugin for AI agents, image labels burned into derivatives, and labelled audio and video copies made with FFmpeg.</li>
+<li><strong>Use the report as an inventory.</strong> Even if the EU rules do not apply to you, a per-node list of where AI touched content is useful for editorial policy and audits.</li>
+</ol>
+
+<blockquote>It records the disclosure decision the site makes and shows it to the reader. It does not make that decision. (<a href="https://www.drupal.org/project/ai_disclosure">AI Disclosure project page</a>)</blockquote>
+
+<p>It is still a beta, so test it on a copy of your site before you rely on it. If you already use AI Automators or AI CKEditor, though, beta3 is the first version that can track AI involvement across your content without changes to those modules.</p></div>
+          </div>
+  
+    <div class="ten-dots" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+  </div>
+</article>
+
+    </div>
+  </div>
+
+</div>
+          </div>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="wrap">
+      <div class="ten-dots" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+      <p>drupalai — independent notes on Drupal and artificial intelligence. Built on Drupal 11.</p>
+      <nav class="site-footer__brands" aria-label="AI tools and platforms">
+        <ul class="site-footer__brand-list">
+          <li><a class="site-footer__brand" href="https://grok.com/product/bot" rel="noopener"><svg class="site-footer__brand-icon" viewBox="-15 -15 259 259" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><g transform="translate(114.2705 114.2705) scale(1.0403973220146152) translate(-114.2705 -114.2705)" fill-rule="evenodd"><path d="M221.23 74.07C226.83 88.96 229.26 104.98 228.35 120.86C227.48 135.80 223.65 150.55 217.14 164.02C194.82 210.17 144.19 235.89 93.76 226.68C81.80 224.50 70.20 220.40 59.53 214.58C48.04 208.31 37.64 200.05 28.94 190.27C19.60 179.80 12.24 167.61 7.30 154.47C1.70 139.58 -0.73 123.56 0.19 107.68C1.05 92.74 4.88 77.99 11.39 64.52C33.71 18.37 84.34 -7.35 134.77 1.86C146.73 4.04 158.33 8.14 169.00 13.96C180.49 20.23 190.89 28.49 199.59 38.27C208.93 48.74 216.29 60.94 221.23 74.07Z"/><path d="M114.40 49.45L117.68 49.47L120.89 50.12L123.90 51.40L126.58 53.29L128.75 55.74L130.74 58.36L132.67 61.01L134.59 63.67L136.49 66.35L138.35 69.06L140.18 71.78L142.00 74.52L143.78 77.26L145.55 80.03L147.28 82.82L148.81 85.72L149.71 88.87L149.89 92.13L149.32 95.36L148.01 98.37L146.02 100.97L143.47 103.02L140.51 104.41L137.29 105.07L134.02 104.98L130.85 104.17L127.92 102.70L125.36 100.64L123.30 98.10L121.55 95.33L119.76 92.57L117.96 89.83L116.15 87.09L114.30 84.37L112.46 81.67L110.58 78.97L108.68 76.29L106.77 73.62L104.84 70.97L102.97 68.27L101.76 65.23L101.43 61.98L101.99 58.76L103.39 55.80L105.52 53.30L108.17 51.38L111.18 50.09Z"/><path d="M162.75 26.43L165.71 26.73L168.56 27.58L171.28 28.83L173.81 30.37L176.18 32.19L178.32 34.27L180.29 36.51L182.20 38.81L184.06 41.14L185.86 43.52L187.60 45.92L189.30 48.39L190.93 50.88L192.51 53.41L194.03 55.98L195.50 58.58L196.90 61.20L198.23 63.86L199.23 66.68L199.80 69.60L199.77 72.58L198.95 75.42L197.05 77.70L194.30 78.76L191.34 78.55L188.56 77.49L186.06 75.88L183.84 73.88L181.92 71.60L180.29 69.11L178.90 66.47L177.46 63.87L175.98 61.27L174.43 58.72L172.84 56.20L171.20 53.71L169.51 51.25L167.76 48.85L165.96 46.47L164.11 44.12L162.20 41.84L160.24 39.58L158.50 37.16L157.21 34.48L156.69 31.56L157.51 28.74L159.83 26.94Z"/></g></svg><span>Grokbot</span></a></li>
+          <li><a class="site-footer__brand" href="https://www.anthropic.com/" rel="noopener"><svg class="site-footer__brand-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><path d="M17.3041 3.541h-3.6718l6.696 16.918H24Zm-10.6082 0L0 20.459h3.7442l1.3693-3.5527h7.0052l1.3693 3.5528h3.7442L10.5363 3.5409Zm-.3712 10.2232 2.2914-5.9456 2.2914 5.9456Z"/></svg><span>Anthropic</span></a></li>
+          <li><a class="site-footer__brand" href="https://openai.com/" rel="noopener"><svg class="site-footer__brand-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><path d="M22.2819 9.8211a5.9847 5.9847 0 0 0-.5157-4.9108 6.0462 6.0462 0 0 0-6.5098-2.9A6.0651 6.0651 0 0 0 4.9807 4.1818a5.9847 5.9847 0 0 0-3.9977 2.9 6.0462 6.0462 0 0 0 .7427 7.0966 5.98 5.98 0 0 0 .511 4.9107 6.051 6.051 0 0 0 6.5146 2.9001A5.9847 5.9847 0 0 0 13.2599 24a6.0557 6.0557 0 0 0 5.7718-4.2058 5.9894 5.9894 0 0 0 3.9977-2.9001 6.0557 6.0557 0 0 0-.7475-7.0729zm-9.022 12.6081a4.4755 4.4755 0 0 1-2.8764-1.0408l.1419-.0804 4.7783-2.7582a.7948.7948 0 0 0 .3927-.6813v-6.7369l2.02 1.1686a.071.071 0 0 1 .038.052v5.5826a4.504 4.504 0 0 1-4.4945 4.4944zm-9.6607-4.1254a4.4708 4.4708 0 0 1-.5346-3.0137l.142.0852 4.783 2.7582a.7712.7712 0 0 0 .7806 0l5.8428-3.3685v2.3324a.0804.0804 0 0 1-.0332.0615L9.74 19.9502a4.4992 4.4992 0 0 1-6.1408-1.6464zM2.3408 7.8956a4.485 4.485 0 0 1 2.3655-1.9728V11.6a.7664.7664 0 0 0 .3879.6765l5.8144 3.3543-2.0201 1.1685a.0757.0757 0 0 1-.071 0l-4.8303-2.7865A4.504 4.504 0 0 1 2.3408 7.872zm16.5963 3.8558L13.1038 8.364 15.1192 7.2a.0757.0757 0 0 1 .071 0l4.8303 2.7913a4.4944 4.4944 0 0 1-.6765 8.1042v-5.6772a.79.79 0 0 0-.407-.667zm2.0107-3.0231l-.142-.0852-4.7735-2.7818a.7759.7759 0 0 0-.7854 0L9.409 9.2297V6.8974a.0662.0662 0 0 1 .0284-.0615l4.8303-2.7866a4.4992 4.4992 0 0 1 6.6802 4.66zM8.3065 12.863l-2.02-1.1638a.0804.0804 0 0 1-.038-.0567V6.0742a4.4992 4.4992 0 0 1 7.3757-3.4537l-.142.0805L8.704 5.459a.7948.7948 0 0 0-.3927.6813zm1.0976-2.3654l2.602-1.4998 2.6069 1.4998v2.9994l-2.5974 1.4997-2.6067-1.4997Z"/></svg><span>OpenAI</span></a></li>
+          <li><a class="site-footer__brand" href="https://antigravity.google/" rel="noopener"><svg class="site-footer__brand-icon" viewBox="0 0 136 136" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><path transform="translate(12 10)" d="M89.6992 93.695C94.3659 97.195 101.366 94.8617 94.9492 88.445C75.6992 69.7783 79.7825 18.445 55.8659 18.445C31.9492 18.445 36.0325 69.7783 16.7825 88.445C9.78251 95.445 17.3658 97.195 22.0325 93.695C40.1159 81.445 38.9492 59.8617 55.8659 59.8617C72.7825 59.8617 71.6159 81.445 89.6992 93.695Z"/></svg><span>Antigravity</span></a></li>
+        </ul>
+      </nav>
+      
+    </div>
+  </footer>
+</div>
+
+  </div>
+
+    
+    
+
+<script src="/drupalai/themes/custom/signal/js/theme-toggle.js"></script>
+
+
+
+
+
+  </body>
+</html>

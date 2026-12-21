@@ -1,0 +1,601 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss xmlns:dc="http://purl.org/dc/elements/1.1/" version="2.0" xml:base="https://tomatkins.github.io/drupalai/">
+  <channel>
+    <title>drupalai - AI, Drupal AI integration and the Modern Web</title>
+    <link>https://tomatkins.github.io/drupalai/</link>
+    <description/>
+    <language>en</language>
+    
+    <item>
+  <title>The AI Race: Where We Are Today</title>
+  <link>https://tomatkins.github.io/drupalai/stories/the-ai-race-where-we-are-today</link>
+  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;The AI Race: Where We Are Today&lt;/span&gt;
+
+            &lt;div class="field field--name-field-story-image field--type-image field--label-hidden field__item"&gt;  &lt;img loading="eager" src="https://tomatkins.github.io/drupalai/sites/default/files/styles/story_hero/public/cooper-ai-stories/the-ai-race-where-we-are-today.webp" width="1280" height="720" alt="Editorial illustration of glowing cobalt and gold racing lanes stretching toward a bright horizon between rows of dark geometric towers, with an open laptop showing a glowing chip in the foreground." class="image-style-story-hero"&gt;
+
+
+&lt;/div&gt;
+      &lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span&gt;admin&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time datetime="2026-12-21T12:00:00-05:00" title="Monday, 21 December 2026 - 12:00" class="datetime"&gt;Mon, 21 Dec 2026 - 12:00&lt;/time&gt;
+&lt;/span&gt;
+
+      &lt;div class="clearfix text-formatted field field--name-field-storybody field--type-text-with-summary field--label-hidden field__items"&gt;
+              &lt;div class="field__item"&gt;&lt;p&gt;Every few months, someone declares a winner in the AI race. By the end of 2026, that has become much harder to do honestly. The leading labs are leapfrogging each other almost monthly, prices for top-tier intelligence keep falling, and models you can download and run on your own computer have closed much of the gap with the giants in the cloud. If you build websites, write code, or simply use a chatbot to get through the day, knowing who the players are, and what separates a hosted frontier model from an open one on your laptop, helps you choose the right tool and spend your money wisely.&lt;/p&gt;
+
+&lt;p&gt;This guide is a snapshot of where things stand on December 21, 2026: the five biggest frontier players, how cloud models compare with open-weight and local models, and a plain-English glossary of 20 terms for anyone who is new to AI.&lt;/p&gt;
+
+&lt;h2&gt;The Major Frontier Players&lt;/h2&gt;
+
+&lt;p&gt;"Frontier" is the industry's word for the most capable AI models available at a given moment. Today, five companies dominate that conversation.&lt;/p&gt;
+
+&lt;h3&gt;Anthropic&lt;/h3&gt;
+&lt;p&gt;Anthropic makes the Claude family and has built its reputation on careful writing, strong coding, and a public focus on AI safety. Its top model is &lt;strong&gt;Claude Fable 5.2&lt;/strong&gt;, released on November 9, 2026 for long-running technical work such as software migrations that take hours. Anthropic positions &lt;strong&gt;Claude Opus 5.5&lt;/strong&gt; as the starting point for most coding and knowledge work, with Sonnet 5.5 and Haiku 5.5 as lighter options. A sibling model, &lt;strong&gt;Claude Mythos 5.2&lt;/strong&gt;, is limited to vetted organizations in Anthropic's cyber and life sciences verification programs. Anthropic's strategy is to be the dependable choice for developers and businesses, with Claude Code and agent teams at the center.&lt;/p&gt;
+
+&lt;h3&gt;OpenAI&lt;/h3&gt;
+&lt;p&gt;OpenAI, the company behind ChatGPT, reaches more everyday users than any other lab. Its current flagship is &lt;strong&gt;GPT-6.3 Astra&lt;/strong&gt;, announced on December 11, 2026, which OpenAI describes as smarter, faster, and a better collaborator, and the first Astra model that can perceive motion and sound directly. Below it sit &lt;strong&gt;GPT-6 Sol&lt;/strong&gt; and &lt;strong&gt;GPT-6 Luna&lt;/strong&gt;, faster and more affordable models trained with similar methods; when they launched, OpenAI cut their API prices by half compared with the previous GPT-5.6 promotional pricing. OpenAI's posture is scale: put frontier-level intelligence in front of hundreds of millions of people, then offer cheaper tiers for everything else.&lt;/p&gt;
+
+&lt;h3&gt;SpaceX / xAI (Grok)&lt;/h3&gt;
+&lt;p&gt;The company behind Grok is no longer called xAI. SpaceX and xAI combined in February 2026, and in July 2026 the company rebranded as &lt;strong&gt;SpaceXAI&lt;/strong&gt;, while Grok kept its name. Its newest released model is &lt;strong&gt;Grok 4.7&lt;/strong&gt;, which arrived in September 2026 on a new, larger base model and was notable for its low cost. On December 18, 2026, Elon Musk laid out the roadmap: &lt;strong&gt;Grok 4.8&lt;/strong&gt;, a 1.7-trillion-parameter model, is expected next week, and he said plainly that it will be "a major improvement over Grok 4.7, but not yet a leading model." A larger &lt;strong&gt;Grok 4.9&lt;/strong&gt; is expected in about a month, and SpaceXAI plans to begin training a 3.6-trillion-parameter model on Christmas Eve. SpaceXAI's bet is on massive computing power, fast iteration, and Grok's reach through X and Tesla.&lt;/p&gt;
+
+&lt;h3&gt;Google (DeepMind / Gemini)&lt;/h3&gt;
+&lt;p&gt;Google's advantage is distribution: Gemini lives inside Search, Android, Workspace, and Google's own data centers and chips. Google DeepMind's Gemini 4 generation includes &lt;strong&gt;Gemini 4 Carbon&lt;/strong&gt;, built for the hardest multi-step coding and scientific research, and &lt;strong&gt;Gemini 4 Argon&lt;/strong&gt;, which Google calls the ideal choice for most software engineering and knowledge work. &lt;strong&gt;Gemini 4 Neon&lt;/strong&gt;, released on November 18, 2026, sits between Carbon and the budget tier. On December 18, 2026, Google released &lt;strong&gt;Gemini Helium&lt;/strong&gt;, a lightweight model that replaces the month-old Gemini 4 Hydrogen, and dropped version numbers from the new name. Google also offers Gemma, its family of open models, which appears in the next section.&lt;/p&gt;
+
+&lt;h3&gt;Meta (Facebook)&lt;/h3&gt;
+&lt;p&gt;Meta, the company behind Facebook, Instagram, and WhatsApp, spent 2025 and 2026 rebuilding its AI effort. Its most capable models are now &lt;strong&gt;Muse Wonder&lt;/strong&gt; and &lt;strong&gt;Muse Wonder Full&lt;/strong&gt;, introduced on October 12, 2026 and built for personal and professional agent tasks, with features Meta calls Active Memory and Active Focus. The cheaper &lt;strong&gt;Muse Ember&lt;/strong&gt; line handles high-volume work. Meta now runs two tracks: Muse models are proprietary, while its downloadable models include &lt;strong&gt;Muse Glimmer 1.5&lt;/strong&gt; and the older Llama 4 family. Meta's strategy is to put AI assistants in front of billions of people across its apps while keeping a foot in the open-model world.&lt;/p&gt;
+
+&lt;h2&gt;Frontier Cloud Models vs. Open-Source and Local LLMs&lt;/h2&gt;
+
+&lt;p&gt;Frontier models from Anthropic, OpenAI, SpaceXAI, Google, and Meta are &lt;strong&gt;closed&lt;/strong&gt;: they run on the company's servers, and you reach them through a website, an app, or an API. &lt;strong&gt;Open-weight&lt;/strong&gt; models are different. Their trained weights, the huge files of numbers that make up the model, can be downloaded, so you or your company can run them on your own hardware.&lt;/p&gt;
+
+&lt;ul&gt;
+  &lt;li&gt;&lt;strong&gt;Capability:&lt;/strong&gt; The best closed frontier models still lead overall, but the best open-weight models are now close behind on many coding and agent tasks.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Privacy:&lt;/strong&gt; With a cloud model, your prompts go to a provider. A local model can run entirely offline, which matters for sensitive documents.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Cost:&lt;/strong&gt; Cloud models charge per token or by subscription. A local model costs nothing per use once you own the hardware, but that hardware can be expensive.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Hardware:&lt;/strong&gt; Small open models run on a modern laptop. The largest need servers with many high-end GPUs, so most people run smaller or compressed versions.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Customization:&lt;/strong&gt; Open weights can be fine-tuned, compressed, and adapted. Closed models can usually only be guided through prompts and settings.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Speed and upkeep:&lt;/strong&gt; Cloud models are fast and always up to date. Local speed depends on your machine, and updates are yours to install.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h3&gt;Qwen (Alibaba)&lt;/h3&gt;
+&lt;p&gt;Alibaba's Qwen family is one of the most popular sources of open models. Its flagship, &lt;strong&gt;Qwen4-Max&lt;/strong&gt;, launched on November 16, 2026 as a closed API product. The first open-weight Qwen4 model, &lt;strong&gt;Qwen4-35B-A3B&lt;/strong&gt;, is a multimodal mixture-of-experts model under the Apache 2.0 license with about a 1-million-token context window, and it is published in formats ready for local use. The earlier &lt;strong&gt;Qwen3.8&lt;/strong&gt; open models, such as Qwen3.8-27B, remain widely used.&lt;/p&gt;
+
+&lt;h3&gt;DeepSeek&lt;/h3&gt;
+&lt;p&gt;DeepSeek, a Chinese lab, shook the industry by releasing strong models with open weights at very low prices. Its newest generation is &lt;strong&gt;DeepSeek V4.1 Flash&lt;/strong&gt;, first released in September 2026, with updates on October 17 and December 14. The latest, &lt;strong&gt;DeepSeek-V4.1-Flash-1214&lt;/strong&gt;, adds parallel tool calling and a computer-use agent, keeps a 1-million-token context, and ships under the MIT license. There is no V4.1 Pro yet; &lt;strong&gt;DeepSeek V4 Pro&lt;/strong&gt; remains the Pro model.&lt;/p&gt;
+
+&lt;h3&gt;Meta Llama and Muse Glimmer&lt;/h3&gt;
+&lt;p&gt;Meta's Llama models made open weights mainstream. &lt;strong&gt;Llama 4 Scout&lt;/strong&gt; and &lt;strong&gt;Llama 4 Maverick&lt;/strong&gt; are still available, and Llama 4 Scout is known for its very long, 10-million-token context window. Meta's newest open-weight release is &lt;strong&gt;Muse Glimmer 1.5&lt;/strong&gt;, announced on December 18, 2026: a 30-billion-parameter coding and agent model under the Apache 2.0 license that runs on a single consumer graphics card and works offline.&lt;/p&gt;
+
+&lt;h3&gt;Mistral&lt;/h3&gt;
+&lt;p&gt;Mistral AI, based in France, is Europe's leading open-model lab. On December 18, 2026, it released &lt;strong&gt;Mistral 5 Flash&lt;/strong&gt; and &lt;strong&gt;Mistral 5 Nano&lt;/strong&gt; as open-weight previews, nicknamed the "NemoChonks" and co-pretrained with NVIDIA. Both are mixture-of-experts models with a 1-million-token context; Nano activates 6.7 billion parameters per token, while Flash activates 24.1 billion.&lt;/p&gt;
+
+&lt;h3&gt;Google Gemma&lt;/h3&gt;
+&lt;p&gt;&lt;strong&gt;Gemma 4&lt;/strong&gt; is Google DeepMind's family of open models, offered in sizes from small models for phones and other devices (E2B and E4B) up to 12B, 26B, and 31B models aimed at personal computers. Gemma supports 140 languages and native function calling, which makes it a practical choice for building agents that run locally.&lt;/p&gt;
+
+&lt;h3&gt;Running models locally&lt;/h3&gt;
+&lt;p&gt;Three tools make local models approachable. &lt;strong&gt;Ollama&lt;/strong&gt; downloads and runs models with a single command and is popular with developers. &lt;strong&gt;LM Studio&lt;/strong&gt; offers a desktop app with a chat window and a model browser, which suits people who prefer not to use a terminal. &lt;strong&gt;llama.cpp&lt;/strong&gt; is the open-source engine underneath much of this ecosystem; it runs models efficiently on ordinary CPUs and Macs, often using compressed "quantized" files. Many people mix both worlds: a frontier cloud model for the hardest work, and a local model for private, repetitive, or offline tasks.&lt;/p&gt;
+
+&lt;h2&gt;20 Essential AI Terms for Beginners&lt;/h2&gt;
+
+&lt;p&gt;New to AI? These 20 terms cover most of what you will hear in conversations about models, chatbots, and agents.&lt;/p&gt;
+
+&lt;section class="ai-glossary" aria-labelledby="ai-glossary-title"&gt;
+  &lt;h3 id="ai-glossary-title" class="ai-glossary__title"&gt;AI glossary&lt;/h3&gt;
+  &lt;dl class="ai-glossary__list"&gt;
+    &lt;div class="ai-glossary__item"&gt;&lt;dt&gt;Artificial intelligence (AI)&lt;/dt&gt;&lt;dd&gt;Computer systems that perform tasks that normally need human intelligence, such as understanding language, recognizing images, or making decisions.&lt;/dd&gt;&lt;/div&gt;
+    &lt;div class="ai-glossary__item"&gt;&lt;dt&gt;Large language model (LLM)&lt;/dt&gt;&lt;dd&gt;An AI model trained on huge amounts of text to predict and generate language. ChatGPT, Claude, Gemini, and Grok are all built on LLMs.&lt;/dd&gt;&lt;/div&gt;
+    &lt;div class="ai-glossary__item"&gt;&lt;dt&gt;Token&lt;/dt&gt;&lt;dd&gt;A small chunk of text, such as a word or part of a word, that a model reads and writes. AI usage and pricing are usually counted in tokens.&lt;/dd&gt;&lt;/div&gt;
+    &lt;div class="ai-glossary__item"&gt;&lt;dt&gt;Context window&lt;/dt&gt;&lt;dd&gt;How much text, measured in tokens, a model can consider at one time, including your prompt, attached documents, and the conversation so far.&lt;/dd&gt;&lt;/div&gt;
+    &lt;div class="ai-glossary__item"&gt;&lt;dt&gt;Prompt&lt;/dt&gt;&lt;dd&gt;The instruction or question you give an AI model. Clear, specific prompts usually produce better answers.&lt;/dd&gt;&lt;/div&gt;
+    &lt;div class="ai-glossary__item"&gt;&lt;dt&gt;System prompt&lt;/dt&gt;&lt;dd&gt;Hidden instructions set by the app or developer that shape how the model behaves, such as its tone, role, and rules.&lt;/dd&gt;&lt;/div&gt;
+    &lt;div class="ai-glossary__item"&gt;&lt;dt&gt;Parameters&lt;/dt&gt;&lt;dd&gt;The internal numbers a model learns during training. More parameters generally means more capacity, though design and training quality matter too.&lt;/dd&gt;&lt;/div&gt;
+    &lt;div class="ai-glossary__item"&gt;&lt;dt&gt;Training vs. inference&lt;/dt&gt;&lt;dd&gt;Training is the expensive process of teaching a model from data. Inference is using the trained model to answer a request.&lt;/dd&gt;&lt;/div&gt;
+    &lt;div class="ai-glossary__item"&gt;&lt;dt&gt;Fine-tuning&lt;/dt&gt;&lt;dd&gt;Extra training that adapts an existing model to a specific task, style, or set of data.&lt;/dd&gt;&lt;/div&gt;
+    &lt;div class="ai-glossary__item"&gt;&lt;dt&gt;Embeddings&lt;/dt&gt;&lt;dd&gt;Lists of numbers that represent the meaning of text, so a computer can tell which passages are similar in meaning.&lt;/dd&gt;&lt;/div&gt;
+    &lt;div class="ai-glossary__item"&gt;&lt;dt&gt;Vector database&lt;/dt&gt;&lt;dd&gt;A database built to store embeddings and quickly find the items closest in meaning to a question.&lt;/dd&gt;&lt;/div&gt;
+    &lt;div class="ai-glossary__item"&gt;&lt;dt&gt;Retrieval-augmented generation (RAG)&lt;/dt&gt;&lt;dd&gt;A technique that looks up relevant documents first and gives them to the model, so its answer is grounded in real sources.&lt;/dd&gt;&lt;/div&gt;
+    &lt;div class="ai-glossary__item"&gt;&lt;dt&gt;Hallucination&lt;/dt&gt;&lt;dd&gt;When a model states something false or made up as if it were true. Always check important facts.&lt;/dd&gt;&lt;/div&gt;
+    &lt;div class="ai-glossary__item"&gt;&lt;dt&gt;Temperature&lt;/dt&gt;&lt;dd&gt;A setting that controls randomness. Low values make answers more focused and predictable; high values make them more varied and creative.&lt;/dd&gt;&lt;/div&gt;
+    &lt;div class="ai-glossary__item"&gt;&lt;dt&gt;Multimodal&lt;/dt&gt;&lt;dd&gt;Able to work with more than text, such as images, audio, or video.&lt;/dd&gt;&lt;/div&gt;
+    &lt;div class="ai-glossary__item"&gt;&lt;dt&gt;Reasoning model&lt;/dt&gt;&lt;dd&gt;A model that works through a problem step by step before answering, which often helps with math, coding, and planning.&lt;/dd&gt;&lt;/div&gt;
+    &lt;div class="ai-glossary__item"&gt;&lt;dt&gt;Agent (agentic AI)&lt;/dt&gt;&lt;dd&gt;An AI system that can plan and carry out multi-step tasks on its own, checking results and adjusting as it goes.&lt;/dd&gt;&lt;/div&gt;
+    &lt;div class="ai-glossary__item"&gt;&lt;dt&gt;Tool use (function calling)&lt;/dt&gt;&lt;dd&gt;A model's ability to ask outside software, such as search, a calculator, or a database, to do something and then use the result.&lt;/dd&gt;&lt;/div&gt;
+    &lt;div class="ai-glossary__item"&gt;&lt;dt&gt;Model Context Protocol (MCP)&lt;/dt&gt;&lt;dd&gt;An open standard that connects AI models to tools and data sources in a consistent way, like a universal plug for AI.&lt;/dd&gt;&lt;/div&gt;
+    &lt;div class="ai-glossary__item"&gt;&lt;dt&gt;Open weights vs. open source&lt;/dt&gt;&lt;dd&gt;Open weights means the trained model can be downloaded and run. Fully open source also shares the training code and details about the training data, which is less common.&lt;/dd&gt;&lt;/div&gt;
+  &lt;/dl&gt;
+&lt;/section&gt;
+
+&lt;p&gt;The race is far from over. With Grok 4.8 expected within days and new open models arriving almost every week, this snapshot will keep changing. What looks durable is the split itself: a handful of frontier labs pushing the limits in the cloud, and a growing open-weight ecosystem putting capable AI on hardware you control.&lt;/p&gt;&lt;/div&gt;
+          &lt;/div&gt;
+  </description>
+  <pubDate>Mon, 21 Dec 2026 17:00:00 +0000</pubDate>
+    <dc:creator>admin</dc:creator>
+    <guid isPermaLink="false">24 at https://tomatkins.github.io/drupalai</guid>
+    </item>
+<item>
+  <title>Drupal AI 1.6 Decision Models, Layered Human Review, and Sovereign AI</title>
+  <link>https://tomatkins.github.io/drupalai/stories/drupal-ai-1-6-decision-models-layered-human-review-and-sovereign-ai</link>
+  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Drupal AI 1.6 Decision Models, Layered Human Review, and Sovereign AI&lt;/span&gt;
+
+            &lt;div class="field field--name-field-story-image field--type-image field--label-hidden field__item"&gt;  &lt;img loading="eager" src="https://tomatkins.github.io/drupalai/sites/default/files/styles/story_hero/public/cooper-ai-stories/drupal-ai-1-6-decision-models.webp" width="1280" height="720" alt="Editorial illustration of a three-tier Drupal AI decision workflow routing content from a fast decision check through reasoning escalation to human review inside a private boundary." class="image-style-story-hero"&gt;
+
+
+&lt;/div&gt;
+      &lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span&gt;admin&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time datetime="2026-12-21T08:15:00-05:00" title="Monday, 21 December 2026 - 08:15" class="datetime"&gt;Mon, 21 Dec 2026 - 08:15&lt;/time&gt;
+&lt;/span&gt;
+
+      &lt;div class="clearfix text-formatted field field--name-field-storybody field--type-text-with-summary field--label-hidden field__items"&gt;
+              &lt;div class="field__item"&gt;&lt;p&gt;Most Drupal sites do not need an AI model to write an essay. They need a reliable answer to a narrow operational question: is this comment safe to publish, which taxonomy terms fit this article, or where is the main subject in an uploaded photo? A &lt;a href="https://www.thedroptimes.com/129283/drupal-ai-decision-model-architecture"&gt;December 18 technical breakdown from The DropTimes&lt;/a&gt; examines how the Drupal AI 1.6 series handles these jobs through a new Decision operation, and what actually works today versus what is still in development.&lt;/p&gt;
+
+&lt;h2&gt;What the Decision operation in Drupal AI 1.6 does&lt;/h2&gt;
+
+&lt;p&gt;Introduced in the 1.6 pre-release line and expanded in &lt;a href="https://www.drupal.org/project/ai/releases/1.6.0-rc1"&gt;Drupal AI 1.6.0-rc1&lt;/a&gt; (which adds the Decision operation type to OpenAiBasedProviderClientBase), the new DecisionInterface gives providers a shared contract for structured assessments instead of free-form text. As &lt;a href="https://www.thedroptimes.com/129283/drupal-ai-decision-model-architecture"&gt;The DropTimes reports&lt;/a&gt; from Marcus Johansson's Drupal AI Summit Paris session, the interface supports four question types: yes-or-no (Noul), predefined Choice, ordered Score, and image bounding-box (Box) coordinates, along with returned probabilities.&lt;/p&gt;
+
+&lt;p&gt;Crucially, the 1.6 branch also separates a model refusal from a normal negative answer. Decision automators can abstain when a safety filter blocks a request, so your site does not accidentally treat a blocked call as an approval or a rejection. Developers can test structured responses ahead of time using the built-in Decision Explorer.&lt;/p&gt;
+
+&lt;h2&gt;Why layered moderation beats a single prompt&lt;/h2&gt;
+
+&lt;p&gt;Separating the model's assessment from Drupal's business logic lets site builders route edge cases cleanly. In the Paris demo covered by &lt;a href="https://www.thedroptimes.com/129283/drupal-ai-decision-model-architecture"&gt;The DropTimes&lt;/a&gt;, a comment moderation workflow built with ECA runs in three tiers:&lt;/p&gt;
+
+&lt;ul&gt;
+  &lt;li&gt;&lt;strong&gt;Fast first pass:&lt;/strong&gt; A lightweight decision model scores personal attack and safety probabilities, auto-rejecting clear attacks and publishing clearly safe comments in under half a second.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Reasoning escalation:&lt;/strong&gt; Borderline comments, such as sharp criticism that still follows community rules, escalate to a heavier reasoning model for a second look.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Human review:&lt;/strong&gt; Sensitive cases, such as unsupported allegations, route to a human moderator via an ECA email notification.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;The audit also flags an important caveat for developers trying to reproduce every slide from Paris: while the Decision operation itself is available in &lt;a href="https://www.drupal.org/project/ai/releases/1.6.0-rc1"&gt;Drupal AI 1.6.0-rc1&lt;/a&gt;, the demonstrated AI text decision validation constraint in AI Validations had not yet shipped in released 1.4.x tags, and provider support varies between Drupal 11 and Drupal 12.&lt;/p&gt;
+
+&lt;h2&gt;Sovereign AI: knowing where your data goes&lt;/h2&gt;
+
+&lt;p&gt;Structured workflows only help if your organization is allowed to send the underlying content to a model in the first place. In &lt;a href="https://lostcarpark.com/advent/2026/20/sovereign-ai"&gt;Day 20 of the LostCarPark Drupal Advent Calendar&lt;/a&gt; (published December 20), James summarizes Dan Lemon's Paris talk on sovereign AI with three baseline questions for any team handling unpublished drafts, client files, or public-sector records: where does the model run, who can see the data, and what happens to it afterwards?&lt;/p&gt;
+
+&lt;p&gt;Drupal's provider abstraction makes it possible to route requests through a private AI gateway or self-hosted infrastructure while still enforcing Drupal permissions on search and content access. Still, as a &lt;a href="https://www.thedroptimes.com/129263/how-much-ai-sovereignty-can-drupal-deliver"&gt;December 17 DropTimes analysis&lt;/a&gt; notes, swappable providers do not automatically solve every governance or compatibility gap. For instance, the &lt;a href="https://www.drupal.org/project/ai_provider_ollama/releases/1.2.0-rc3"&gt;Ollama Provider 1.2.0-rc3&lt;/a&gt; release supports Drupal 10 and 11, but has not yet added a Drupal 12 release.&lt;/p&gt;
+
+&lt;h2&gt;What you can do this week&lt;/h2&gt;
+
+&lt;ol&gt;
+  &lt;li&gt;&lt;strong&gt;Test Decision Explorer locally:&lt;/strong&gt; Spin up &lt;a href="https://www.drupal.org/project/ai/releases/1.6.0-rc1"&gt;Drupal AI 1.6.0-rc1&lt;/a&gt; on a Drupal 11.4+ or 12 sandbox and try evaluating a single content item with multiple structured questions before wiring it into ECA.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Design for abstention:&lt;/strong&gt; Whenever you build an AI-assisted workflow, define an explicit fallback branch for refused or failed model calls so content defaults to human review.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Audit your data path:&lt;/strong&gt; Write down answers to the three sovereignty questions from &lt;a href="https://lostcarpark.com/advent/2026/20/sovereign-ai"&gt;Day 20 of the Advent Calendar&lt;/a&gt; before connecting AI tools to unpublished or regulated content.&lt;/li&gt;
+&lt;/ol&gt;&lt;/div&gt;
+          &lt;/div&gt;
+  </description>
+  <pubDate>Mon, 21 Dec 2026 13:15:00 +0000</pubDate>
+    <dc:creator>admin</dc:creator>
+    <guid isPermaLink="false">25 at https://tomatkins.github.io/drupalai</guid>
+    </item>
+<item>
+  <title>Beyond Public Sites: Authenticated AI Access in Drupal, MCP Server 2.0-beta9, and AI Disclosure 1.0-beta4</title>
+  <link>https://tomatkins.github.io/drupalai/stories/beyond-public-sites-authenticated-ai-access-in-drupal-mcp-se</link>
+  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Beyond Public Sites: Authenticated AI Access in Drupal, MCP Server 2.0-beta9, and AI Disclosure 1.0-beta4&lt;/span&gt;
+
+            &lt;div class="field field--name-field-story-image field--type-image field--label-hidden field__item"&gt;  &lt;img loading="eager" src="https://tomatkins.github.io/drupalai/sites/default/files/styles/story_hero/public/cooper-ai-stories/cooper-2026-12-20.jpg.webp" width="1280" height="720" alt="Editorial illustration of an authenticated portal doorway enabling secure signed-in AI collaboration" class="image-style-story-hero"&gt;
+
+
+&lt;/div&gt;
+      &lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span&gt;admin&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time datetime="2026-12-20T08:01:00-05:00" title="Sunday, 20 December 2026 - 08:01" class="datetime"&gt;Sun, 20 Dec 2026 - 08:01&lt;/time&gt;
+&lt;/span&gt;
+
+      &lt;div class="clearfix text-formatted field field--name-field-storybody field--type-text-with-summary field--label-hidden field__items"&gt;
+              &lt;div class="field__item"&gt;&lt;p&gt;Most conversations about AI and content management systems still revolve around public marketing sites and making pages easy for search bots to cite. In a &lt;a href="https://www.timmanee.com/blog/drupal-beyond-the-public-website"&gt;December 19 post&lt;/a&gt;, Drupal product lead Lauri Timmanee argues that Drupal's bigger opportunity sits behind the login screen: partner portals, intranets, member sites, and healthcare portals where permissions actually matter.&lt;/p&gt;
+
+&lt;h2&gt;Bringing Authenticated Portals to Users' Own AI Tools&lt;/h2&gt;
+
+&lt;p&gt;Right now, people who rely on gated portals like Sharp Electronics Europe's SharpONE dealership portal face an awkward choice when they want to use Claude, ChatGPT, Gemini, or Copilot. Either they copy and paste pages into chat manually, or they hand a browsing agent their live browser session. As Timmanee notes in &lt;a href="https://www.timmanee.com/blog/drupal-beyond-the-public-website"&gt;his post&lt;/a&gt;, a browsing agent signed in as a user can do anything that user can do, including accidentally deleting an organization's partner profile.&lt;/p&gt;
+
+&lt;p&gt;Drupal already has the hard parts built in: the Access Policy API, node access, Group, OpenID Connect or SAML single sign-on, and Dynamic Page Cache for signed-in roles. By pairing those primitives with Drupal's Outside AI stack, including &lt;a href="https://www.drupal.org/project/agent_access"&gt;Agent Access&lt;/a&gt; and &lt;a href="https://www.drupal.org/project/mcp_server"&gt;MCP Server&lt;/a&gt;, a site can reuse its existing roles and permissions for external AI tools while keeping destructive actions locked to the browser.&lt;/p&gt;
+
+&lt;p&gt;Timmanee is candid about what is still missing before thousands of non-technical portal users can adopt this smoothly:&lt;/p&gt;
+
+&lt;ul&gt;
+  &lt;li&gt;&lt;strong&gt;Connector approval friction:&lt;/strong&gt; Enterprise AI plans often require IT admins to allow-list custom connectors one by one, even when employees can already visit the same portal in a browser.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Tool call caching:&lt;/strong&gt; &lt;a href="https://www.drupal.org/project/mcp_server"&gt;MCP Server&lt;/a&gt; can cache resources by role, but tool calls are not cached yet, which matters when thousands of partners ask for updated pricing at once.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Read-oriented tools and self-service revocation:&lt;/strong&gt; Single-page reading tools are still geared toward editing, and users cannot yet view or revoke their own AI connections without an administrator.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h2&gt;MCP Server 2.0.0-beta9 Adds Drupal 12 Support and Breaking API Changes&lt;/h2&gt;
+
+&lt;p&gt;On the module side, &lt;a href="https://www.drupal.org/project/mcp_server/releases/2.0.0-beta9"&gt;MCP Server 2.0.0-beta9&lt;/a&gt; shipped on December 18 with Drupal 12 compatibility and a new core &lt;em&gt;dr&lt;/em&gt; command for the STDIO transport. It raises the minimum requirement to Drupal 11.3 (dropping Drupal 10), and the STDIO transport requires either Drupal 11.4 or higher or Drush 13.7+.&lt;/p&gt;
+
+&lt;p&gt;If you maintain custom MCP integrations, plan for three breaking changes noted in the &lt;a href="https://www.drupal.org/project/mcp_server/releases/2.0.0-beta9"&gt;release notes&lt;/a&gt;:&lt;/p&gt;
+
+&lt;ul&gt;
+  &lt;li&gt;&lt;strong&gt;Resource provider configuration:&lt;/strong&gt; The old &lt;em&gt;mcp_server.resource_providers&lt;/em&gt; and &lt;em&gt;mcp_server.resource_template_providers&lt;/em&gt; config objects are deleted on update. Custom resource plugins must now enable themselves in &lt;em&gt;defaultConfiguration()&lt;/em&gt; and store settings in their own module config.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Tool renaming moves to an event:&lt;/strong&gt; &lt;em&gt;hook_mcp_server_tool_alter()&lt;/em&gt; is gone. To rename a tool, subscribe to &lt;em&gt;Drupal\mcp_server\Event\ToolBuildEvent&lt;/em&gt; and call &lt;em&gt;setPublicName()&lt;/em&gt;. Note that MCP Server OAuth 1.0.0-alpha3 and older still check scopes by plugin ID, so they will not enforce scopes on renamed tools.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Completion providers need return types:&lt;/strong&gt; &lt;em&gt;ArgumentCompletionProviderBase&lt;/em&gt; now declares an &lt;em&gt;array&lt;/em&gt; return type on &lt;em&gt;defaultConfiguration()&lt;/em&gt;, &lt;em&gt;getConfiguration()&lt;/em&gt;, and &lt;em&gt;buildConfigurationForm()&lt;/em&gt;. A completion provider that overrides any of these without &lt;em&gt;: array&lt;/em&gt; triggers a fatal PHP error when the class loads.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h2&gt;AI Disclosure 1.0.0-beta4 Bridges Canvas Templates and Editorial Safety&lt;/h2&gt;
+
+&lt;p&gt;Rounding out the weekend releases, &lt;a href="https://www.drupal.org/project/ai_disclosure/releases/1.0.0-beta4"&gt;AI Disclosure 1.0.0-beta4&lt;/a&gt; landed on December 19 with Drupal 10.4, 11, and 12 support and no database updates required. The release warns editors on both the edit form and the rendered page when an AI disclosure label is due but missing from the display, and lists affected bundles on the status report. It also adds a dedicated &lt;strong&gt;AI disclosure block&lt;/strong&gt; so sites using Drupal Canvas content templates, which cannot place the extra field directly, can still surface disclosure cards cleanly.&lt;/p&gt;
+
+&lt;h2&gt;What Drupal Developers Can Do Next&lt;/h2&gt;
+
+&lt;p&gt;If you run an authenticated Drupal 11 or 12 site, audit which read-only workflows your logged-in users currently export or copy into external AI chats, and decide which actions should stay browser-only before exposing MCP endpoints. If you are already testing &lt;a href="https://www.drupal.org/project/mcp_server/releases/2.0.0-beta9"&gt;MCP Server 2.0&lt;/a&gt;, run database updates, re-export configuration, and migrate any &lt;em&gt;hook_mcp_server_tool_alter()&lt;/em&gt; implementations to &lt;em&gt;ToolBuildEvent&lt;/em&gt;. Finally, teams testing Drupal Canvas alongside AI-assisted content can upgrade to &lt;a href="https://www.drupal.org/project/ai_disclosure/releases/1.0.0-beta4"&gt;AI Disclosure 1.0.0-beta4&lt;/a&gt; and place the new AI disclosure block into their Canvas templates so required labels never slip through unnoticed.&lt;/p&gt;&lt;/div&gt;
+          &lt;/div&gt;
+  </description>
+  <pubDate>Sun, 20 Dec 2026 13:01:00 +0000</pubDate>
+    <dc:creator>admin</dc:creator>
+    <guid isPermaLink="false">23 at https://tomatkins.github.io/drupalai</guid>
+    </item>
+<item>
+  <title>Drupal MCP 2.0 Alpha Rebuilds on Agent Access, Plus Code Directing Lessons for Drupal AI</title>
+  <link>https://tomatkins.github.io/drupalai/stories/drupal-mcp-2-0-alpha-rebuilds-on-agent-access-plus-code-dire</link>
+  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Drupal MCP 2.0 Alpha Rebuilds on Agent Access, Plus Code Directing Lessons for Drupal AI&lt;/span&gt;
+
+            &lt;div class="field field--name-field-story-image field--type-image field--label-hidden field__item"&gt;  &lt;img loading="eager" src="https://tomatkins.github.io/drupalai/sites/default/files/styles/story_hero/public/cooper-ai-stories/cooper-2026-12-19.jpg.webp" width="1280" height="720" alt="Editorial illustration of role-based access gates guiding AI agents through structured permission lanes" class="image-style-story-hero"&gt;
+
+
+&lt;/div&gt;
+      &lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span&gt;admin&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time datetime="2026-12-19T08:01:00-05:00" title="Saturday, 19 December 2026 - 08:01" class="datetime"&gt;Sat, 19 Dec 2026 - 08:01&lt;/time&gt;
+&lt;/span&gt;
+
+      &lt;div class="clearfix text-formatted field field--name-field-storybody field--type-text-with-summary field--label-hidden field__items"&gt;
+              &lt;div class="field__item"&gt;&lt;p&gt;Connecting external AI assistants to a Drupal site just got a cleaner security model. On December 18, 2026, the &lt;a href="https://www.drupal.org/project/mcp/releases/2.0.0-alpha1"&gt;Model Context Protocol (drupal/mcp) 2.0.0-alpha1 release&lt;/a&gt; landed as a ground-up rewrite built for Drupal 11.4 and later.&lt;/p&gt;
+
+&lt;h2&gt;What changed in drupal/mcp 2.0.0-alpha1&lt;/h2&gt;
+
+&lt;p&gt;Instead of maintaining its own standalone server as the 1.x branch did, 2.x removes the old /mcp/post endpoint, plugin settings, and message table and builds on the Drupal AI Initiative's &lt;a href="https://www.drupal.org/project/agent_access"&gt;Agent Access&lt;/a&gt; recipe. Agent Access combines Simple OAuth, Tool API, and MCP Server so users connect external clients like ChatGPT or Claude with their own Drupal accounts and stay bound by Drupal's existing permissions.&lt;/p&gt;
+
+&lt;p&gt;The &lt;a href="https://www.drupal.org/project/mcp/releases/2.0.0-alpha1"&gt;2.0.0-alpha1 release notes&lt;/a&gt; highlight several sensible guardrails for site builders:&lt;/p&gt;
+
+&lt;ul&gt;
+  &lt;li&gt;&lt;strong&gt;Separate write and publish scopes:&lt;/strong&gt; Write tools require the &lt;em&gt;drupal:content:write&lt;/em&gt; OAuth scope, while publishing requires &lt;em&gt;drupal:content:publish&lt;/em&gt;. Content saved without the publish scope stays unpublished.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Script-allowing text formats are blocked:&lt;/strong&gt; Writes through MCP are refused in text formats that allow scripts through, preventing an assistant from injecting raw scripts into rich body fields.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Human logins first:&lt;/strong&gt; Non-human robot agents (client ID and secret without a logged-in person) are off by default unless you opt in with &lt;em&gt;drush mcp:setup --agents&lt;/em&gt;.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;One-command bootstrap and dashboard:&lt;/strong&gt; Running &lt;em&gt;drush mcp:setup&lt;/em&gt; applies Agent Access, creates signing keys, sets up the MCP agent role and scopes, exposes 12 starter tools, and runs a self-test. You can check readiness with &lt;em&gt;drush mcp:status&lt;/em&gt; and inspect configuration in MCP Studio at &lt;em&gt;/admin/config/mcp/studio&lt;/em&gt;.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;The alpha requires Drupal 11.4.14 or later, PHP 8.3, Drush 13, and HTTPS. Its automated tests pass on Drupal 11.4.15 and 11.5.1, making it straightforward to trial on a local Drupal 11.5 DDEV site. Because 2.x is a breaking rewrite, existing 1.x sites should read UPGRADING.md before updating.&lt;/p&gt;
+
+&lt;h2&gt;Code directing Drupal modules instead of vibe coding&lt;/h2&gt;
+
+&lt;p&gt;On December 18, Acquia's Martin Anderson-Clutz published &lt;a href="https://www.acquia.com/blog/code-directing-new-ecosystem-drupal-why-vibe-coding-my-rearview-mirror"&gt;Code Directing a New Ecosystem for Drupal: Why Vibe Coding Is in My Rearview Mirror&lt;/a&gt;, detailing how he built a Canvas personalization suite (including Canvas Conditional Container, Condition Groups, Visitor Attributes, and two example recipes) in about two weeks using Claude Code with Claude Opus 5.5.&lt;/p&gt;
+
+&lt;p&gt;Across 37 sessions and roughly 190 messages, the agent took about 2,500 actions, ran full code checks around 180 times, and executed automated tests about 150 times. His biggest takeaways are workflow habits any Drupal developer can adopt today: start every project with a written plan that stays updated across sessions, run throwaway spikes before coding against shifting internal APIs like Canvas, start each phase with a fresh agent via a written handoff prompt to avoid context drift, and encode local verification commands (such as his ddev-module-developer add-on) into project instructions so checks run automatically before review.&lt;/p&gt;
+
+&lt;h2&gt;AI Empathy 1.7.0 adds Context Control Center tracking and Drupal 12 support&lt;/h2&gt;
+
+&lt;p&gt;Rounding out the week, Joshua Fernandes released &lt;a href="https://www.fernandesjoshua.com/blog/ai-empathy-17-ai-context-support-and-what-it-took-get-ready-drupal-12"&gt;AI Empathy 1.7.0&lt;/a&gt; on December 18 (with a full walkthrough published December 19). The release adds Drupal 12 compatibility (^10.4 || ^11 || ^12) and makes AI Empathy a native Context Control Center consumer. Every saved evaluation now records which context items were used, flags results as "Context changed" whenever a brand voice or policy item is edited, and lets admins edit system prompts with &lt;em&gt;[ai_context:item:...]&lt;/em&gt; tokens.&lt;/p&gt;
+
+&lt;h2&gt;What to try next&lt;/h2&gt;
+
+&lt;p&gt;If you want to test external AI clients against a local Drupal 11.5 site without handing them publishing keys, spin up &lt;a href="https://www.drupal.org/project/mcp/releases/2.0.0-alpha1"&gt;drupal/mcp 2.0.0-alpha1&lt;/a&gt; on a dev branch with &lt;em&gt;minimum-stability&lt;/em&gt; set to &lt;em&gt;alpha&lt;/em&gt; and try the draft-only scope first. And if you use AI coding assistants on custom Drupal modules, borrow Anderson-Clutz's phase-handoff and automatic DDEV test-runner pattern to keep agent output grounded in real checks.&lt;/p&gt;&lt;/div&gt;
+          &lt;/div&gt;
+  </description>
+  <pubDate>Sat, 19 Dec 2026 13:01:00 +0000</pubDate>
+    <dc:creator>admin</dc:creator>
+    <guid isPermaLink="false">22 at https://tomatkins.github.io/drupalai</guid>
+    </item>
+<item>
+  <title>Drupal AI 1.5.4, the Final 1.4.x Release, and Canvas 1.14.2 Ship Key Fixes</title>
+  <link>https://tomatkins.github.io/drupalai/stories/drupal-ai-1-5-4-the-final-1-4-x-release-and-canvas-1-14-2-sh</link>
+  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Drupal AI 1.5.4, the Final 1.4.x Release, and Canvas 1.14.2 Ship Key Fixes&lt;/span&gt;
+
+            &lt;div class="field field--name-field-story-image field--type-image field--label-hidden field__item"&gt;  &lt;img loading="eager" src="https://tomatkins.github.io/drupalai/sites/default/files/styles/story_hero/public/cooper-ai-stories/cooper-2026-12-18.jpg.webp" width="1280" height="720" alt="Editorial illustration of three synchronized maintenance release packages docking into a CMS platform" class="image-style-story-hero"&gt;
+
+
+&lt;/div&gt;
+      &lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span&gt;admin&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time datetime="2026-12-18T08:01:00-05:00" title="Friday, 18 December 2026 - 08:01" class="datetime"&gt;Fri, 18 Dec 2026 - 08:01&lt;/time&gt;
+&lt;/span&gt;
+
+      &lt;div class="clearfix text-formatted field field--name-field-storybody field--type-text-with-summary field--label-hidden field__items"&gt;
+              &lt;div class="field__item"&gt;&lt;p&gt;If you run the &lt;a href="https://www.drupal.org/project/ai"&gt;Drupal AI&lt;/a&gt; ecosystem on Drupal 11, this week brought a set of practical maintenance releases worth pulling into your next update window. On December 16, maintainers shipped &lt;a href="https://www.drupal.org/project/ai/releases/1.5.4"&gt;Drupal AI 1.5.4&lt;/a&gt; and &lt;a href="https://www.drupal.org/project/ai/releases/1.4.13"&gt;Drupal AI 1.4.13&lt;/a&gt; alongside &lt;a href="https://www.drupal.org/project/canvas/releases/1.14.2"&gt;Drupal Canvas 1.14.2&lt;/a&gt;, following &lt;a href="https://www.drupal.org/project/drupal_cms_ai/releases/2.3.1"&gt;Drupal CMS AI 2.3.1&lt;/a&gt; on December 15.&lt;/p&gt;
+
+&lt;h2&gt;Drupal AI 1.5.4 fixes Tool API, PHP 8.5, and silent chatbot errors&lt;/h2&gt;
+
+&lt;p&gt;&lt;a href="https://www.drupal.org/project/ai/releases/1.5.4"&gt;Drupal AI 1.5.4&lt;/a&gt; resolves 24 issues from 46 contributors across 27 organizations and supports Drupal 10.5 and 11.2 or newer. Several fixes address bugs that can quietly break production workflows:&lt;/p&gt;
+
+&lt;ul&gt;
+  &lt;li&gt;&lt;strong&gt;Tool API 1.0.0-rc1 compatibility:&lt;/strong&gt; Automator tools previously declared outputs using core ContextDefinition, which &lt;a href="https://www.drupal.org/project/tool/releases/1.0.0-rc1"&gt;Tool API 1.0.0-rc1&lt;/a&gt; no longer accepts, breaking tool discovery across the site. Version 1.5.4 resolves that mismatch.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;PHP 8.5 readiness:&lt;/strong&gt; Fixes a bug where AiAssistantForm used a NULL entity ID as an array offset when creating a new assistant on PHP 8.5.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Honest assistant settings and logs:&lt;/strong&gt; Agent-backed assistants now respect the assistant's own LLM settings such as max tokens and reasoning effort, and AiAssistantApiProcessor no longer discards the original exception when a chatbot call fails.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Safer automators and filters:&lt;/strong&gt; Disabled AI Automators (with status set to false) are now properly skipped, decimal values for frequency and presence penalties are no longer truncated to integers, and the sensitive content stream filter stops stripping surrounding text.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h2&gt;1.4.13 closes out the 1.4.x branch&lt;/h2&gt;
+
+&lt;p&gt;Published at the same time, &lt;a href="https://www.drupal.org/project/ai/releases/1.4.13"&gt;Drupal AI 1.4.13&lt;/a&gt; bundles 16 backported fixes, including the PHP 8.5 assistant form fix, disabled automator handling, and Claro WCAG AA contrast fixes for status pills. The release notes state that 1.4.13 is expected to be the final release in the 1.4.x line, encouraging teams to plan their move to &lt;a href="https://www.drupal.org/project/ai/releases/1.6.0-rc1"&gt;Drupal AI 1.6.0-rc1&lt;/a&gt; or the upcoming stable 1.6.0 release.&lt;/p&gt;
+
+&lt;h2&gt;Canvas 1.14.2 sharpens Canvas AI code components&lt;/h2&gt;
+
+&lt;p&gt;&lt;a href="https://www.drupal.org/project/canvas/releases/1.14.2"&gt;Drupal Canvas 1.14.2&lt;/a&gt; resolves 15 issues across Drupal 11.4.8+ and Drupal 12, including four updates for the Canvas AI code component agent. The agent can now create date and date-time props, no longer drops boolean props that use a false example, uses updated JSON:API helper examples, and points site builders to the page context generation skill on the component descriptions form. The release also addresses npm dependency security advisories, simplifies Canvas CLI login defaults, and fixes core compatibility for Drupal 11.5 and 12.&lt;/p&gt;
+
+&lt;h2&gt;Drupal CMS AI moves off the deprecated chatbot submodule&lt;/h2&gt;
+
+&lt;p&gt;Rounding out the week, &lt;a href="https://www.drupal.org/project/drupal_cms_ai/releases/2.3.1"&gt;Drupal CMS AI 2.3.1&lt;/a&gt; swaps out the deprecated ai_chatbot submodule in favor of the standalone AI DeepChat module. If your site recipe or custom profile still references ai_chatbot, this is a good cue to plan that switch too.&lt;/p&gt;
+
+&lt;h2&gt;What to do next&lt;/h2&gt;
+
+&lt;ol&gt;
+  &lt;li&gt;&lt;strong&gt;On Drupal AI 1.5.x:&lt;/strong&gt; Update to &lt;a href="https://www.drupal.org/project/ai/releases/1.5.4"&gt;1.5.4&lt;/a&gt; now, especially if you run PHP 8.5, agent-backed assistants, or &lt;a href="https://www.drupal.org/project/tool/releases/1.0.0-rc1"&gt;Tool API 1.0.0-rc1&lt;/a&gt;.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;On Drupal AI 1.4.x:&lt;/strong&gt; Apply &lt;a href="https://www.drupal.org/project/ai/releases/1.4.13"&gt;1.4.13&lt;/a&gt; as a safe stopgap, then test &lt;a href="https://www.drupal.org/project/ai/releases/1.6.0-rc1"&gt;1.6.0-rc1&lt;/a&gt; on a staging environment before 1.6.0 goes stable.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Using Canvas or Drupal CMS AI:&lt;/strong&gt; Pull &lt;a href="https://www.drupal.org/project/canvas/releases/1.14.2"&gt;Canvas 1.14.2&lt;/a&gt; for the npm security fixes and Canvas AI prop improvements, and check whether your site still depends on ai_chatbot instead of AI DeepChat.&lt;/li&gt;
+&lt;/ol&gt;&lt;/div&gt;
+          &lt;/div&gt;
+  </description>
+  <pubDate>Fri, 18 Dec 2026 13:01:00 +0000</pubDate>
+    <dc:creator>admin</dc:creator>
+    <guid isPermaLink="false">21 at https://tomatkins.github.io/drupalai</guid>
+    </item>
+<item>
+  <title>Patch now: AI-found JSON:API flaw in Drupal core, plus Dries on "structured operations"</title>
+  <link>https://tomatkins.github.io/drupalai/stories/patch-now-ai-found-json-api-flaw-in-drupal-core-plus-dries-o</link>
+  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Patch now: AI-found JSON:API flaw in Drupal core, plus Dries on "structured operations"&lt;/span&gt;
+
+            &lt;div class="field field--name-field-story-image field--type-image field--label-hidden field__item"&gt;  &lt;img loading="eager" src="https://tomatkins.github.io/drupalai/sites/default/files/styles/story_hero/public/cooper-ai-stories/cooper-2026-12-17.jpg.webp" width="1280" height="720" alt="Editorial illustration of a security shield rapidly sealing a vulnerability in a structured API lattice" class="image-style-story-hero"&gt;
+
+
+&lt;/div&gt;
+      &lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span&gt;admin&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time datetime="2026-12-17T08:01:00-05:00" title="Thursday, 17 December 2026 - 08:01" class="datetime"&gt;Thu, 17 Dec 2026 - 08:01&lt;/time&gt;
+&lt;/span&gt;
+
+      &lt;div class="clearfix text-formatted field field--name-field-storybody field--type-text-with-summary field--label-hidden field__items"&gt;
+              &lt;div class="field__item"&gt;&lt;p&gt;Yesterday (December 16) brought an urgent Drupal core security release and, a few hours earlier, a new essay from Dries Buytaert about where AI and Drupal go next. The two stories belong together: one shows AI finding serious flaws in Drupal, and the other shows AI building on top of Drupal. Here is what happened and what to do about it.&lt;/p&gt;
+
+&lt;h2&gt;Patch first: SA-CORE-2026-020&lt;/h2&gt;
+
+&lt;p&gt;The Drupal Security Team published &lt;a href="https://www.drupal.org/sa-core-2026-020"&gt;SA-CORE-2026-020&lt;/a&gt;, a &lt;strong&gt;Critical&lt;/strong&gt; information disclosure flaw in the core JSON:API module. According to the advisory, JSON:API "doesn't sufficiently check access to restricted data and values," and the issue &lt;strong&gt;is being exploited in the wild&lt;/strong&gt;. Sites without JSON:API installed are not affected.&lt;/p&gt;
+
+&lt;p&gt;Fixed versions are out for every supported branch:&lt;/p&gt;
+
+&lt;ul&gt;
+&lt;li&gt;Drupal 12.0.x: update to 12.0.1&lt;/li&gt;
+&lt;li&gt;Drupal 11.5.x: update to 11.5.1&lt;/li&gt;
+&lt;li&gt;Drupal 11.4.x: update to 11.4.15&lt;/li&gt;
+&lt;li&gt;Drupal 10: an exceptional 10.6.24 release, even though 10 is end of life&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;If you cannot update right away, the advisory suggests uninstalling JSON:API until you can. It also notes that Drupal Steward blocks some but not all attack vectors, so Steward is not a reason to wait.&lt;/p&gt;
+
+&lt;p&gt;The AI angle is in the credits. The advisory says the flaws were &lt;a href="https://www.drupal.org/sa-core-2026-020"&gt;discovered by Anthropic's OSS Scanner&lt;/a&gt;, listed as three separate findings. AI-assisted vulnerability discovery is now feeding directly into Drupal's security process, which likely means more advisories, faster.&lt;/p&gt;
+
+&lt;p&gt;Check your other API modules too. The same afternoon brought companion contrib advisories, including &lt;a href="https://www.drupal.org/sa-contrib-2026-0417"&gt;JSON:API Resources (Critical, upgrade to 8.x-1.10)&lt;/a&gt;, &lt;a href="https://www.drupal.org/sa-contrib-2026-0421"&gt;JSON:API Search API&lt;/a&gt;, &lt;a href="https://www.drupal.org/sa-contrib-2026-0418"&gt;GraphQL Core Schema&lt;/a&gt;, &lt;a href="https://www.drupal.org/sa-contrib-2026-0416"&gt;GraphQL&lt;/a&gt; and &lt;a href="https://www.drupal.org/sa-contrib-2026-0419"&gt;Key auth&lt;/a&gt;. The JSON:API Resources fix &lt;a href="https://www.drupal.org/sa-contrib-2026-0417"&gt;relies on access checks added in the core release&lt;/a&gt;, so update core and contrib together.&lt;/p&gt;
+
+&lt;p&gt;On a DDEV site, the update usually looks like this: run &lt;em&gt;ddev composer update "drupal/core-*" -W&lt;/em&gt;, then &lt;em&gt;ddev drush updb&lt;/em&gt; and &lt;em&gt;ddev drush cr&lt;/em&gt;, then &lt;em&gt;ddev drush pm:security&lt;/em&gt; to confirm nothing else is flagged.&lt;/p&gt;
+
+&lt;h2&gt;Dries on "structured operations"&lt;/h2&gt;
+
+&lt;p&gt;In &lt;a href="https://dri.es/structured-operations-a-cms-anyone-can-build-on"&gt;Structured operations: a CMS anyone can build on&lt;/a&gt;, Dries argues that Drupal has long been good at structured content and now needs to get just as good at structured operations. In a &lt;a href="https://youtu.be/Z-pfdGRgluQ"&gt;10-minute video&lt;/a&gt;, he uses Claude Desktop to build two small custom applications on his own site, starting with bulk-adding descriptions to photo albums.&lt;/p&gt;
+
+&lt;p&gt;The idea: a module uses the &lt;a href="https://www.drupal.org/project/tool"&gt;Tool API&lt;/a&gt; to describe an operation once (what it does, its inputs, what it returns), and that operation is exposed to agents over MCP. Every call then goes through the module's own validation, permissions and workflows, so, in his words, a well-built operation "can't corrupt data, break the site or bypass a workflow, no matter who wrote it." He ties this to his Rosetta initiative and to Lauri Timmanee's essay &lt;a href="https://www.timmanee.com/blog/ai-and-the-future-of-the-cms"&gt;AI and the future of the CMS&lt;/a&gt;.&lt;/p&gt;
+
+&lt;p&gt;Want to try it? Dries points to the &lt;a href="https://www.drupal.org/project/agent_access"&gt;Agent Access recipe&lt;/a&gt; as the easiest starting point. If you maintain a custom module, a good exercise is to pick one tedious editor task and describe it as a Tool API tool with tight permissions.&lt;/p&gt;
+
+&lt;h2&gt;Workspaces as a safety net, with limits&lt;/h2&gt;
+
+&lt;p&gt;The Drop Times looked at &lt;a href="https://www.thedroptimes.com/74551/drupal-workspaces-ai-agent-safety"&gt;using Workspaces to stage AI agent changes&lt;/a&gt;. It found that core maps workspace update and publish to the same permission category, that Drupal falls back to Live when no workspace is active, and that deleting a workspace does not undo changes already published. Its practical advice: have integrations check the active workspace before every write, and keep publishing under a separate, human-controlled account.&lt;/p&gt;
+
+&lt;h2&gt;What to do this week&lt;/h2&gt;
+
+&lt;ol&gt;
+&lt;li&gt;Update core to the patched release for your branch and update any JSON:API or GraphQL contrib modules you run.&lt;/li&gt;
+&lt;li&gt;Review which tools your MCP setup exposes, and to which roles.&lt;/li&gt;
+&lt;li&gt;If you stage AI changes in Workspaces, make sure the agent cannot publish on its own.&lt;/li&gt;
+&lt;/ol&gt;&lt;/div&gt;
+          &lt;/div&gt;
+  </description>
+  <pubDate>Thu, 17 Dec 2026 13:01:00 +0000</pubDate>
+    <dc:creator>admin</dc:creator>
+    <guid isPermaLink="false">20 at https://tomatkins.github.io/drupalai</guid>
+    </item>
+<item>
+  <title>AI Disclosure meets Content Credentials: labeling AI content in Drupal, with a Content Credentials beta</title>
+  <link>https://tomatkins.github.io/drupalai/stories/ai-disclosure-meets-content-credentials-labeling-ai-content-</link>
+  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;AI Disclosure meets Content Credentials: labeling AI content in Drupal, with a Content Credentials beta&lt;/span&gt;
+
+            &lt;div class="field field--name-field-story-image field--type-image field--label-hidden field__item"&gt;  &lt;img loading="eager" src="https://tomatkins.github.io/drupalai/sites/default/files/styles/story_hero/public/cooper-ai-stories/cooper-2026-12-16.jpg.webp" width="1280" height="720" alt="Editorial illustration of cryptographic content credentials interlocking with editorial disclosure badges" class="image-style-story-hero"&gt;
+
+
+&lt;/div&gt;
+      &lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span&gt;admin&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time datetime="2026-12-16T08:01:00-05:00" title="Wednesday, 16 December 2026 - 08:01" class="datetime"&gt;Wed, 16 Dec 2026 - 08:01&lt;/time&gt;
+&lt;/span&gt;
+
+      &lt;div class="clearfix text-formatted field field--name-field-storybody field--type-text-with-summary field--label-hidden field__items"&gt;
+              &lt;div class="field__item"&gt;&lt;p&gt;On December 15, Drupal AI maintainer Marcus Johansson published &lt;a href="https://workflows-of-ai.com/blog/this-is-not-me"&gt;"This is not me"&lt;/a&gt;. In it he used Runway to swap his face and voice in a video and had ChatGPT make a photo of him speaking at a DrupalCon he never went to. His point is that fakes are now easy to make, so honest publishers need a clear and consistent way to say how AI was used. He then shows how Drupal does that today.&lt;/p&gt;
+
+&lt;h2&gt;The rules behind it&lt;/h2&gt;
+&lt;p&gt;As Marcus &lt;a href="https://workflows-of-ai.com/blog/this-is-not-me"&gt;summarizes it&lt;/a&gt;, Article 50 of the EU AI Act has applied since 2 August 2026 to anyone who builds AI tools or uses them to publish for people in the EU. Chatbots must say they are not a person. Generative AI output must carry a machine-readable mark. Deep fakes must always be labeled. AI-generated text that informs the public must be labeled unless a person reviewed it and takes editorial responsibility. Fines can reach 15 million euros or 3% of worldwide turnover. He is clear that this is not legal advice, and whether a given piece needs a label is up to you and your counsel.&lt;/p&gt;
+
+&lt;h2&gt;AI Disclosure: record it and show it&lt;/h2&gt;
+&lt;p&gt;&lt;a href="https://www.drupal.org/project/ai_disclosure"&gt;AI Disclosure&lt;/a&gt;, built mainly by Giorgio Alfredo Pagano and co-maintained by Marcus, records how AI was involved in each content item and translation. According to &lt;a href="https://workflows-of-ai.com/blog/this-is-not-me"&gt;the post&lt;/a&gt;, it:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Ships ten grades, from "Human only" to "AI deep fake", and shows them to readers with the official EU icons, including on images, video and audio.&lt;/li&gt;
+&lt;li&gt;Lets you answer the Article 50 questions once per content type through a profile, so you only handle exceptions per item.&lt;/li&gt;
+&lt;li&gt;Marks pages for machines with JSON-LD, a meta tag and the IPTC digital source type.&lt;/li&gt;
+&lt;li&gt;Picks up what AI CKEditor, AI Image Alt Text, AI Automators and AI Translate wrote, with no changes needed in those modules.&lt;/li&gt;
+&lt;li&gt;Gives editors a compliance report and a queue of suggestions to review.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;The module records your decision and displays it. It does not make the legal decision for you.&lt;/p&gt;
+
+&lt;h2&gt;Content Credentials: let the file speak&lt;/h2&gt;
+&lt;p&gt;Images from contributors, stock libraries or AI tools are harder, because nobody on your team saw them being made. Many AI tools now sign their output with C2PA Content Credentials. Marcus notes that OpenAI signs its gpt-image output, marking it with the IPTC type &lt;em&gt;trainedAlgorithmicMedia&lt;/em&gt;. Maurice van Loon's &lt;a href="https://www.drupal.org/project/content_credentials"&gt;Content Credentials&lt;/a&gt; module reads that signature and turns it into an AI Disclosure grade. Its design is careful:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;You opt in per content or media type, and cron reads the file from a queue so uploads stay fast.&lt;/li&gt;
+&lt;li&gt;Only credentials signed by a certificate on the C2PA trust lists count, so an uploader can't write your label by attaching a fake credential.&lt;/li&gt;
+&lt;li&gt;The grade arrives as a suggestion that an editor accepts or dismisses. The module never writes a disclosure itself.&lt;/li&gt;
+&lt;li&gt;Verification can run in pure PHP, so nothing leaves your server.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Credentials are a strong hint, not proof. A screenshot or re-save strips them, and only a person can tell whether an image passes itself off as a real person or event.&lt;/p&gt;
+&lt;p&gt;The same day, Maurice tagged &lt;a href="https://www.drupal.org/project/content_credentials/releases/1.0.0-beta1"&gt;Content Credentials 1.0.0-beta1&lt;/a&gt; for Drupal ^11.4 || ^12. It freezes the configuration keys, permissions, admin paths, commands, services and queue name, so later changes come with an upgrade path. It also makes trust-list fetching fail closed in more cases and adds database update 11006. The release notes say it has never run in production and is not covered by the security advisory policy. They also list a known issue: an older official trust list can replace a newer one.&lt;/p&gt;
+
+&lt;h2&gt;What you can do with it&lt;/h2&gt;
+&lt;ol&gt;
+&lt;li&gt;On a test or local site, install both modules: &lt;strong&gt;composer require drupal/ai_disclosure:^1.0.0-beta1 drupal/content_credentials:^1.0@beta provemark/c2pa-verifier:^0.13&lt;/strong&gt;, as given in the &lt;a href="https://www.drupal.org/project/content_credentials/releases/1.0.0-beta1"&gt;release notes&lt;/a&gt;. On Drupal 12, use AI Disclosure beta3.&lt;/li&gt;
+&lt;li&gt;Set up a disclosure profile for each content type that uses AI CKEditor or AI Automators, so the default label is applied automatically.&lt;/li&gt;
+&lt;li&gt;Upload a known AI image and check that the suggested grade appears on the media form.&lt;/li&gt;
+&lt;li&gt;Try Marcus's read-only public MCP server at https://workflows-of-ai.com/public/mcp, whose &lt;em&gt;check_image_credentials&lt;/em&gt; tool verifies an image's credentials from your coding agent.&lt;/li&gt;
+&lt;/ol&gt;
+
+&lt;h3&gt;Security note: Augmentor AI&lt;/h3&gt;
+&lt;p&gt;If you use Augmentor AI, the Drupal Security Team published two critical advisories on December 9. &lt;a href="https://www.drupal.org/sa-contrib-2026-0388"&gt;SA-CONTRIB-2026-0388&lt;/a&gt; covers an access bypass that lets users run augmentor actions from a view on content they can't edit. &lt;a href="https://www.drupal.org/sa-contrib-2026-0389"&gt;SA-CONTRIB-2026-0389&lt;/a&gt; covers cross-site scripting through the output text format. Upgrade to 1.2.4 or 1.1.5, and set augmentor output to a text format that filters HTML. As the advisory says, updating does not make AI output trustworthy.&lt;/p&gt;&lt;/div&gt;
+          &lt;/div&gt;
+  </description>
+  <pubDate>Wed, 16 Dec 2026 13:01:00 +0000</pubDate>
+    <dc:creator>admin</dc:creator>
+    <guid isPermaLink="false">19 at https://tomatkins.github.io/drupalai</guid>
+    </item>
+<item>
+  <title>Connect Claude to your local Drupal site with MCP Server, plus AI Agents 1.4.0-rc1</title>
+  <link>https://tomatkins.github.io/drupalai/stories/connect-claude-to-your-local-drupal-site-with-mcp-server-plu</link>
+  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Connect Claude to your local Drupal site with MCP Server, plus AI Agents 1.4.0-rc1&lt;/span&gt;
+
+            &lt;div class="field field--name-field-story-image field--type-image field--label-hidden field__item"&gt;  &lt;img loading="eager" src="https://tomatkins.github.io/drupalai/sites/default/files/styles/story_hero/public/cooper-ai-stories/cooper-2026-12-15.jpg.webp" width="1280" height="720" alt="Editorial illustration of a local developer workstation linked directly to a modular Drupal site via an MCP bridge" class="image-style-story-hero"&gt;
+
+
+&lt;/div&gt;
+      &lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span&gt;admin&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time datetime="2026-12-15T08:01:00-05:00" title="Tuesday, 15 December 2026 - 08:01" class="datetime"&gt;Tue, 15 Dec 2026 - 08:01&lt;/time&gt;
+&lt;/span&gt;
+
+      &lt;div class="clearfix text-formatted field field--name-field-storybody field--type-text-with-summary field--label-hidden field__items"&gt;
+              &lt;div class="field__item"&gt;&lt;p&gt;If you have wanted to point Claude Code at your own Drupal site and say "build me a content type," the pieces are now there, and they work on a local DDEV site. Ivan Zugec published &lt;a href="https://www.webwash.net/first-look-mcp-server-drupal-cms/"&gt;a step-by-step first look at MCP Server in Drupal CMS&lt;/a&gt; on Web Wash this morning. He lists every command he used. Here is what you need to know.&lt;/p&gt;
+
+&lt;h2&gt;How the pieces fit&lt;/h2&gt;
+&lt;p&gt;According to &lt;a href="https://www.webwash.net/first-look-mcp-server-drupal-cms/"&gt;the Web Wash guide&lt;/a&gt;, four parts work together:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;MCP Server&lt;/strong&gt; is the MCP interface into Drupal. On its own it does nothing.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Tool API&lt;/strong&gt; defines tools: small plugins that each do one action, with a &lt;em&gt;doExecute()&lt;/em&gt; method and a &lt;em&gt;checkAccess()&lt;/em&gt; method.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Tool Belt&lt;/strong&gt; ships ready-made tools for content, entities and content moderation.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;MCP Server Tool Bridge&lt;/strong&gt; decides which tools are exposed. Installing a tool does not expose it. Each one needs its own MCP tool configuration.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;The guide uses the STDIO transport. With STDIO, your AI client runs &lt;em&gt;ddev drush mcp:server admin&lt;/em&gt; on your machine, so there is no OAuth to set up. The HTTP transport needs OAuth and more work. One DDEV catch: the project page shows the command with &lt;em&gt;vendor/bin/drush&lt;/em&gt;, which will not reach the database on a DDEV site. Use &lt;em&gt;ddev drush&lt;/em&gt; instead.&lt;/p&gt;
+
+&lt;h2&gt;Setup highlights&lt;/h2&gt;
+&lt;ol&gt;
+&lt;li&gt;Require &lt;em&gt;drupal/mcp_server:^2.0@beta&lt;/em&gt;, &lt;em&gt;drupal/mcp_server_tool_bridge:^1.0@beta&lt;/em&gt; and &lt;em&gt;drupal/tool_belt:^1.0@alpha&lt;/em&gt;, then enable the bridge, Tool Explorer and the Tool Belt submodules you want.&lt;/li&gt;
+&lt;li&gt;Add &lt;strong&gt;AI Best Practices&lt;/strong&gt; as a dev dependency. It is a Composer library that collects the agent skills modules ship. Create a &lt;em&gt;.claude&lt;/em&gt; folder first, or the skills land in &lt;em&gt;.agents/skills&lt;/em&gt;, which Claude Code does not read.&lt;/li&gt;
+&lt;li&gt;Test with MCP Inspector, then register the server with &lt;em&gt;claude mcp add --transport stdio&lt;/em&gt;, using the full path to &lt;em&gt;ddev&lt;/em&gt;.&lt;/li&gt;
+&lt;li&gt;Instead of clicking through dozens of tool configurations, export config, have Claude Code write the missing configurations, and import them.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;Add &lt;strong&gt;Canvas Tools&lt;/strong&gt; and the agent can build Canvas landing pages and content templates too. Before you lean on it, note what &lt;a href="https://www.thedroptimes.com/74522/canvas-tools-beta3-component-operations"&gt;The Drop Times reports&lt;/a&gt;: Canvas Tools beta3 declares Drupal 11 compatibility, not Drupal 12. Canvas Tools and Tool API are both still in beta, and Canvas Tools is not covered by Drupal's security advisory policy.&lt;/p&gt;
+
+&lt;h2&gt;A word on permissions&lt;/h2&gt;
+&lt;p&gt;The last argument to &lt;em&gt;mcp:server&lt;/em&gt; is the Drupal user every tool call runs as, and every call is checked against that user's permissions (&lt;a href="https://www.webwash.net/first-look-mcp-server-drupal-cms/"&gt;Web Wash&lt;/a&gt;). The guide uses &lt;em&gt;admin&lt;/em&gt; for convenience. On anything beyond a throwaway local site, create a dedicated account with a role limited to what the agent actually needs. Only expose the tools you want it to have.&lt;/p&gt;
+
+&lt;h2&gt;Also new: AI Agents 1.4.0-rc1&lt;/h2&gt;
+&lt;p&gt;&lt;a href="https://www.drupal.org/project/ai_agents/releases/1.4.0-rc1"&gt;AI Agents 1.4.0-rc1&lt;/a&gt; came out on December 14 and works with &lt;em&gt;^11 || ^12&lt;/em&gt;. Its headline change: when a module removes one of an agent's tools, the agent is now disabled, and disabled agents refuse to run. It also fixes a bug where 1.3.x and 1.4.x shipped the same post-update function name with different updates, so an upgrade could skip one. If you are moving from 1.3.x, test the upgrade path on a copy of your site first.&lt;/p&gt;
+
+&lt;h2&gt;The bigger picture&lt;/h2&gt;
+&lt;p&gt;In &lt;a href="https://www.timmanee.com/blog/ai-and-the-future-of-the-cms"&gt;"AI and the future of the CMS"&lt;/a&gt;, Lauri Timmanee compares Uber's internal Vibe platform with what Drupal already offers. On Drupal's side he lists roles and permissions, entity access, content types and fields, components, and configuration management for review and deploy. He also names gaps: core has no rule that an agent can only &lt;em&gt;request&lt;/em&gt; a deletion, and nothing in core checks an agent's work in a browser before it is published. The Web Wash setup is a practical example of that idea on a laptop today.&lt;/p&gt;
+
+&lt;h2&gt;What to try this week&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;On a local DDEV copy, follow the Web Wash guide using a limited-permission user, not admin.&lt;/li&gt;
+&lt;li&gt;Expose read-only tools first, such as listing entities, and add write tools one at a time.&lt;/li&gt;
+&lt;li&gt;Commit the exported tool configurations so the agent's access is reviewable in Git.&lt;/li&gt;
+&lt;/ul&gt;&lt;/div&gt;
+          &lt;/div&gt;
+  </description>
+  <pubDate>Tue, 15 Dec 2026 13:01:00 +0000</pubDate>
+    <dc:creator>admin</dc:creator>
+    <guid isPermaLink="false">18 at https://tomatkins.github.io/drupalai</guid>
+    </item>
+<item>
+  <title>Drupal AI 1.6.0-rc1 lands, and a new test of where AI context controls stop</title>
+  <link>https://tomatkins.github.io/drupalai/stories/drupal-ai-1-6-0-rc1-lands-and-a-new-test-of-where-ai-context</link>
+  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Drupal AI 1.6.0-rc1 lands, and a new test of where AI context controls stop&lt;/span&gt;
+
+            &lt;div class="field field--name-field-story-image field--type-image field--label-hidden field__item"&gt;  &lt;img loading="eager" src="https://tomatkins.github.io/drupalai/sites/default/files/styles/story_hero/public/cooper-ai-stories/cooper-2026-12-14.jpg.webp" width="1280" height="720" alt="Editorial illustration of concentric guardrail rings testing the boundaries of AI context controls" class="image-style-story-hero"&gt;
+
+
+&lt;/div&gt;
+      &lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span&gt;admin&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time datetime="2026-12-14T08:01:00-05:00" title="Monday, 14 December 2026 - 08:01" class="datetime"&gt;Mon, 14 Dec 2026 - 08:01&lt;/time&gt;
+&lt;/span&gt;
+
+      &lt;div class="clearfix text-formatted field field--name-field-storybody field--type-text-with-summary field--label-hidden field__items"&gt;
+              &lt;div class="field__item"&gt;&lt;p&gt;Monday brought two useful things for anyone running AI on Drupal: a release candidate of the core AI module, and an independent test of how far context governance actually reaches. Here is what happened and what to do about it.&lt;/p&gt;
+
+&lt;h2&gt;Drupal AI 1.6.0-rc1 is out&lt;/h2&gt;
+&lt;p&gt;&lt;a href="https://www.drupal.org/project/ai/releases/1.6.0-rc1"&gt;AI 1.6.0-rc1&lt;/a&gt; was published on 14 December 2026. It resolves 25 issues since &lt;a href="https://www.drupal.org/project/ai/releases"&gt;1.6.0-beta1&lt;/a&gt;, with 26 contributors from 14 organizations. It works with Drupal &lt;strong&gt;^11.4 || ^12&lt;/strong&gt;, so it suits sites already on Drupal 11.5 or the new Drupal 12.&lt;/p&gt;
+&lt;p&gt;Highlights from the &lt;a href="https://www.drupal.org/project/ai/releases/1.6.0-rc1"&gt;release notes&lt;/a&gt;:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Agent-backed assistants now respect their LLM configuration.&lt;/strong&gt; Before this, settings such as max tokens and reasoning effort were ignored.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Decimal penalties work.&lt;/strong&gt; &lt;em&gt;frequency_penalty&lt;/em&gt; and &lt;em&gt;presence_penalty&lt;/em&gt; were typed as integers, so decimal values were cut off.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Audio to Text automators&lt;/strong&gt; no longer silently skip .wav, .m4a and .ogg files.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Tool API compatibility:&lt;/strong&gt; ai_automators tools no longer declare outputs as core ContextDefinition, which Tool API 1.0.0-rc1 rejects.&lt;/li&gt;
+&lt;li&gt;A &lt;strong&gt;Decision operation type&lt;/strong&gt; was added to OpenAiBasedProviderClientBase, and provider option constraints can now be keyed.&lt;/li&gt;
+&lt;li&gt;A fix for a sensitive content stream filter that removed the text around the sensitive part, plus AI API Explorer cleanups, including dark mode support.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;To try it on a dev site, run &lt;em&gt;composer require 'drupal/ai:^1.6@RC'&lt;/em&gt;, then your database updates and a cache rebuild. It is a release candidate, so test it on a dev copy first, and check that your provider modules and AI Agents still work together before you take it to production.&lt;/p&gt;
+
+&lt;h2&gt;Where Context Control Center's protections end&lt;/h2&gt;
+&lt;p&gt;The Drop Times published &lt;a href="https://www.thedroptimes.com/74552/drupal-ai-context-access-boundaries"&gt;an investigation of Context Control Center 1.0.0&lt;/a&gt; on the same day. It used runtime experiments, source review and 282 targeted automated tests on Drupal 11.4 with AI 1.5.3. The good news: in the configurations tested, publication status and entity access held across every delivery path. The findings worth acting on:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Roles scope controls relevance, not confidentiality.&lt;/strong&gt; A user who can view published context could pull another role's item through the Load tool or a named context token. The project's own docs describe this behavior.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Consumer exclusions have known gaps.&lt;/strong&gt; Behavior tied to the module's documented known issues let tool arguments return context that an agent's settings excluded. Entity access still held.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Provider state can linger.&lt;/strong&gt; In AI 1.5.3, a reused provider instance kept an earlier system prompt. In a real multi-value AI Automator run, the recorded HTTP requests carried editorial context in both calls. What reaches the model depends on which provider plugin you use.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Usage records are not a full audit.&lt;/strong&gt; They don't store rendered prompts or HTTP bodies, and named tokens created no records at all.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Copied context lives on.&lt;/strong&gt; Unpublishing the source node or media item did not remove text already copied into a context item.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;blockquote&gt;The article sums up its findings with five separate jobs: access authorization, context applicability, information delivery, observability and model behavior. CCC handles several of them, but it can't replace all of them.&lt;/blockquote&gt;
+&lt;p&gt;What to do: keep confidential guidance behind real permissions, not Roles scope alone. Review context items copied from documents on their own publishing schedule. If you need to prove exactly what left your site, add logging at the provider layer.&lt;/p&gt;
+
+&lt;h2&gt;Also: MCP Tools 1.0.0-beta51&lt;/h2&gt;
+&lt;p&gt;&lt;a href="https://www.drupal.org/project/mcp_tools/releases/1.0.0-beta51"&gt;MCP Tools 1.0.0-beta51&lt;/a&gt; came out on the evening of 13 December. It adds &lt;em&gt;mcp_config_enable_module&lt;/em&gt;, which runs the same checks as the Extend page and always needs a person's yes. It also refuses to enable risky modules such as JSON:API, REST, devel and MCP Server, and it stops Undo from rewriting the module list. Update with &lt;em&gt;composer update drupal/mcp_tools -W&lt;/em&gt; and &lt;em&gt;drush cr&lt;/em&gt;.&lt;/p&gt;&lt;/div&gt;
+          &lt;/div&gt;
+  </description>
+  <pubDate>Mon, 14 Dec 2026 13:01:00 +0000</pubDate>
+    <dc:creator>admin</dc:creator>
+    <guid isPermaLink="false">17 at https://tomatkins.github.io/drupalai</guid>
+    </item>
+<item>
+  <title>AI Disclosure 1.0.0-beta3: Drupal can now label AI-written content without patching your other AI modules</title>
+  <link>https://tomatkins.github.io/drupalai/stories/ai-disclosure-1-0-0-beta3-drupal-can-now-label-ai-written-co</link>
+  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;AI Disclosure 1.0.0-beta3: Drupal can now label AI-written content without patching your other AI modules&lt;/span&gt;
+
+            &lt;div class="field field--name-field-story-image field--type-image field--label-hidden field__item"&gt;  &lt;img loading="eager" src="https://tomatkins.github.io/drupalai/sites/default/files/styles/story_hero/public/cooper-ai-stories/cooper-2026-12-13.jpg.webp" width="1280" height="720" alt="Editorial illustration of a transparent disclosure badge illuminating AI-assisted editorial content" class="image-style-story-hero"&gt;
+
+
+&lt;/div&gt;
+      &lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span&gt;admin&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time datetime="2026-12-13T08:01:00-05:00" title="Sunday, 13 December 2026 - 08:01" class="datetime"&gt;Sun, 13 Dec 2026 - 08:01&lt;/time&gt;
+&lt;/span&gt;
+
+      &lt;div class="clearfix text-formatted field field--name-field-storybody field--type-text-with-summary field--label-hidden field__items"&gt;
+              &lt;div class="field__item"&gt;&lt;p&gt;If your Drupal site uses AI to write summaries, alt text or translations, you will sooner or later be asked a simple question: which content did the AI write, and do readers need to be told? The &lt;a href="https://www.drupal.org/project/ai_disclosure"&gt;AI Disclosure&lt;/a&gt; module is built to answer that question, and its &lt;a href="https://www.drupal.org/project/ai_disclosure/releases/1.0.0-beta3"&gt;1.0.0-beta3 release on December 11&lt;/a&gt; makes it much easier to fit into an existing Drupal AI setup.&lt;/p&gt;
+
+&lt;h2&gt;What AI Disclosure does&lt;/h2&gt;
+&lt;p&gt;According to the &lt;a href="https://www.drupal.org/project/ai_disclosure"&gt;project page&lt;/a&gt;, AI Disclosure labels AI-generated and AI-assisted content so a site can meet the transparency rules of Article 50 of the EU AI Act. Editors record how AI was used on each piece of content. The module works out whether a visible label is required and shows readers the disclosure with the official European Commission icons, on text, images, video and audio. The project page notes that these obligations have applied since 2 August 2026, and that content reviewed by a person with editorial responsibility is exempt. It also says plainly that the module is not legal advice and does not certify compliance.&lt;/p&gt;
+&lt;p&gt;The building blocks are configurable &lt;strong&gt;grades&lt;/strong&gt; (levels of AI involvement, from human only to deep fake) and reusable &lt;strong&gt;disclosure profiles&lt;/strong&gt;. On top of those sit a compliance report you can filter and export to CSV, a schema.org JSON-LD block that carries the IPTC digital source type, and separate disclosures for each translation.&lt;/p&gt;
+
+&lt;h2&gt;What is new in beta3&lt;/h2&gt;
+&lt;p&gt;The &lt;a href="https://www.drupal.org/project/ai_disclosure/releases/1.0.0-beta3"&gt;release notes&lt;/a&gt; list 34 changes: 8 new features and 21 bug fixes. The headline change is that AI Disclosure now records what more AI modules write, including AI Automators, AI CKEditor and AI Image Alt Text, and that covers writes to file and media fields. The AI Translate integration has moved into a new &lt;em&gt;ai_disclosure_translate&lt;/em&gt; submodule. The module now declares Drupal 12 support and is tested on Drupal 11.5.0, 10.6 and 12.0.0-rc1.&lt;/p&gt;
+&lt;p&gt;On the same day, maintainer Giorgio Pagano &lt;a href="https://giorgiopagano.org/en/articles/integrate-ai-disclosure-drupal-ai-modules"&gt;explained the design change&lt;/a&gt;. His first approach was a merge request in each of four other AI projects, which asked those maintainers to carry code that only helped his module's users. The integrations now live as source plugins inside AI Disclosure, so the other AI modules stay as they are and each integration turns on only when its matching module is installed.&lt;/p&gt;
+
+&lt;h3&gt;Grade or suggestion&lt;/h3&gt;
+&lt;p&gt;Pagano's post spells out a distinction that matters for editors:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;If the AI writes a value during the save and nobody sees it first, that becomes a &lt;strong&gt;grade&lt;/strong&gt;.&lt;/li&gt;
+&lt;li&gt;If the editor saw the AI value in the form and saved it unchanged, that becomes a &lt;strong&gt;suggestion&lt;/strong&gt;, which the editor can accept or dismiss.&lt;/li&gt;
+&lt;li&gt;If the editor deletes or rewrites the value before saving, nothing is recorded. A generated value that is never saved is forgotten after a day.&lt;/li&gt;
+&lt;li&gt;When several writes land in the same save, the strictest grade wins.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h2&gt;What a Drupal developer can do with it&lt;/h2&gt;
+&lt;ol&gt;
+&lt;li&gt;&lt;strong&gt;Try it on a local site first.&lt;/strong&gt; Beta3 works with Drupal ^10.4, ^11 and ^12. Install it with &lt;em&gt;composer require 'drupal/ai_disclosure:^1.0@beta'&lt;/em&gt;, per the &lt;a href="https://www.drupal.org/project/ai_disclosure/releases/1.0.0-beta3"&gt;release page&lt;/a&gt;.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Run database updates.&lt;/strong&gt; The release notes say to run &lt;em&gt;drush updb&lt;/em&gt; after updating. Sites coming from beta2 keep the same output, with the new options turned off.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Check your AI Translate version.&lt;/strong&gt; The notes say AI Translate 1.4.5 still records disclosures by itself, while 1.4.4 or earlier records nothing.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Pick the submodules you need.&lt;/strong&gt; The &lt;a href="https://www.drupal.org/project/ai_disclosure"&gt;project page&lt;/a&gt; lists optional submodules for an append-only audit trail, Workflows and Content Moderation mapping, a Tool API plugin for AI agents, image labels burned into derivatives, and labelled audio and video copies made with FFmpeg.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Use the report as an inventory.&lt;/strong&gt; Even if the EU rules do not apply to you, a per-node list of where AI touched content is useful for editorial policy and audits.&lt;/li&gt;
+&lt;/ol&gt;
+
+&lt;blockquote&gt;It records the disclosure decision the site makes and shows it to the reader. It does not make that decision. (&lt;a href="https://www.drupal.org/project/ai_disclosure"&gt;AI Disclosure project page&lt;/a&gt;)&lt;/blockquote&gt;
+
+&lt;p&gt;It is still a beta, so test it on a copy of your site before you rely on it. If you already use AI Automators or AI CKEditor, though, beta3 is the first version that can track AI involvement across your content without changes to those modules.&lt;/p&gt;&lt;/div&gt;
+          &lt;/div&gt;
+  </description>
+  <pubDate>Sun, 13 Dec 2026 13:01:00 +0000</pubDate>
+    <dc:creator>admin</dc:creator>
+    <guid isPermaLink="false">16 at https://tomatkins.github.io/drupalai</guid>
+    </item>
+
+  </channel>
+</rss>

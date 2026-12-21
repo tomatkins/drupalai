@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+  <head>
+        <script data-drupalai-theme>
+      (function () {
+        var theme = null;
+        try { theme = window.localStorage.getItem('drupalai-theme'); } catch (e) {}
+        if (theme !== 'dark' && theme !== 'light') {
+          theme = (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) ? 'dark' : 'light';
+        }
+        document.documentElement.setAttribute('data-theme', theme);
+      })();
+    </script>
+    <meta charset="utf-8" />
+<meta name="Generator" content="Drupal 11 (https://www.drupal.org)" />
+<meta name="MobileOptimized" content="width" />
+<meta name="HandheldFriendly" content="true" />
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+<meta http-equiv="x-ua-compatible" content="ie=edge" />
+<link rel="icon" href="/drupalai/core/misc/favicon.ico" type="image/vnd.microsoft.icon" />
+<link rel="alternate" hreflang="en" href="https://tomatkins.github.io/drupalai/stories/ai-disclosure-meets-content-credentials-labeling-ai-content-/" />
+<link rel="canonical" href="https://tomatkins.github.io/drupalai/stories/ai-disclosure-meets-content-credentials-labeling-ai-content-/" />
+<title>AI Disclosure meets Content Credentials: labeling AI content in Drupal, with a Content Credentials beta | drupalai</title>
+    <link rel="stylesheet" media="all" href="/drupalai/sites/default/files/css/css_dfp9zv_ubk51XDsPqul8c4dWqy_-LLPlmqDntoO4U8g.css" />
+<link rel="stylesheet" media="all" href="/drupalai/sites/default/files/css/css_NYbFw2AEQ9BvzdIsDkInch_OhINqxchUlu4j0QT1REc.css" />
+<link rel="stylesheet" media="all" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&amp;family=Source+Serif+4:ital,opsz,wght@0,8..60,400..700;1,8..60,400..700&amp;display=swap" />
+<link rel="stylesheet" media="all" href="/drupalai/sites/default/files/css/css_8C3uHmhmcj7wrP-ud1WWxIvf1KOBxV8sYZe5BRgTFdA.css" />
+<link rel="stylesheet" media="print" href="/drupalai/sites/default/files/css/css_ioltIifbHTyWUCfvZ4MV1tjCBIHrcxMoMHOFyDm2Nlk.css" />
+
+    
+  </head>
+  <body class="layout-no-sidebars page-node-19 path-node node--type-story">
+    <a href="#main-content" class="visually-hidden-focusable">
+      Skip to main content
+    </a>
+    
+      <div class="dialog-off-canvas-main-canvas" data-off-canvas-main-canvas>
+    <div class="site">
+  <header class="site-header" role="banner">
+<div class="wrap site-header__inner">
+      <a class="site-name" href="/drupalai/" rel="home">drupalai</a>
+              <p class="site-slogan">AI, Drupal AI integration and the Modern Web</p>
+                    <a class="site-header__link" href="/drupalai/">All stories</a>
+          </div>
+    <div class="site-nav">
+      <div class="wrap site-nav__inner">
+                    <nav id="block-signal-main-menu" class="block block-menu navigation menu--main" aria-label="Main navigation">
+  
+  
+  
+              <ul class="menu signal-nav__list">
+                    <li class="menu-item signal-nav__item">
+                  <a href="/drupalai/" class="signal-nav__link" data-drupal-link-system-path="&lt;front&gt;">Home</a>
+                      </li>
+                <li class="menu-item signal-nav__item">
+                  <a href="/drupalai/daily-drupal-ai-stories/" class="signal-nav__link" data-drupal-link-system-path="daily-drupal-ai-stories">Daily Drupal AI Stories</a>
+                      </li>
+                <li class="menu-item signal-nav__item">
+                  <a href="/drupalai/search/" class="signal-nav__link" data-drupal-link-system-path="search">Search</a>
+                      </li>
+        </ul>
+  
+
+
+</nav>
+
+
+              <button type="button" class="theme-toggle" id="theme-toggle" aria-pressed="false" aria-label="Switch to dark mode">
+        <svg class="theme-toggle__icon theme-toggle__icon--moon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><path d="M20.5 14.6A8.6 8.6 0 0 1 9.4 3.5a8.6 8.6 0 1 0 11.1 11.1Z" fill="currentColor"/></svg>
+        <svg class="theme-toggle__icon theme-toggle__icon--sun" viewBox="0 0 24 24" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><circle cx="12" cy="12" r="4.4" fill="currentColor"/><g stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2.2v2.4M12 19.4v2.4M2.2 12h2.4M19.4 12h2.4M5.1 5.1l1.7 1.7M17.2 17.2l1.7 1.7M5.1 18.9l1.7-1.7M17.2 6.8l1.7-1.7"/></g></svg>
+        <span class="theme-toggle__text">Dark</span>
+      </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="site-main" role="main" tabindex="-1">
+                <div class="wrap">
+        <div data-drupal-messages-fallback class="hidden"></div>
+
+
+              <div class="page-content">  <div id="block-signal-page-title" class="block block-core block-page-title-block">
+  
+    
+      <div class="content">
+      
+  <h1 class="title"><span class="field field--name-title field--type-string field--label-hidden">AI Disclosure meets Content Credentials: labeling AI content in Drupal, with a Content Credentials beta</span>
+</h1>
+
+
+    </div>
+  </div>
+<div id="block-signal-content" class="block block-system block-system-main-block">
+  
+    
+      <div class="content">
+      <article class="story">
+  
+  <header class="story__header">
+          <p class="story__date"><time datetime="2026-12-16">December 16, 2026</time></p>
+        <p class="story__dek">Marcus Johansson shows how AI Disclosure and the new Content Credentials 1.0.0-beta1 module let Drupal record, show, and verify how AI was used on your content. There&#039;s also a short security note for Augmentor AI users.</p>    <p class="story__meta">3 minute read</p>
+  </header>
+      <figure class="story-figure story__image">
+      
+            <div class="field field--name-field-story-image field--type-image field--label-hidden field__item">  <img loading="eager" src="/drupalai/sites/default/files/styles/story_hero/public/cooper-ai-stories/cooper-2026-12-16.jpg.webp" width="1280" height="720" alt="Editorial illustration of cryptographic content credentials interlocking with editorial disclosure badges" class="image-style-story-hero" />
+
+
+</div>
+      
+              <figcaption class="story-figcaption">Editorial illustration: Cryptographic Content Credentials interlocking with AI disclosure badges.</figcaption>
+          </figure>
+    <div class="story__body">
+    
+      <div class="clearfix text-formatted field field--name-field-storybody field--type-text-with-summary field--label-hidden field__items">
+              <div class="field__item"><p>On December 15, Drupal AI maintainer Marcus Johansson published <a href="https://workflows-of-ai.com/blog/this-is-not-me">"This is not me"</a>. In it he used Runway to swap his face and voice in a video and had ChatGPT make a photo of him speaking at a DrupalCon he never went to. His point is that fakes are now easy to make, so honest publishers need a clear and consistent way to say how AI was used. He then shows how Drupal does that today.</p>
+
+<h2>The rules behind it</h2>
+<p>As Marcus <a href="https://workflows-of-ai.com/blog/this-is-not-me">summarizes it</a>, Article 50 of the EU AI Act has applied since 2 August 2026 to anyone who builds AI tools or uses them to publish for people in the EU. Chatbots must say they are not a person. Generative AI output must carry a machine-readable mark. Deep fakes must always be labeled. AI-generated text that informs the public must be labeled unless a person reviewed it and takes editorial responsibility. Fines can reach 15 million euros or 3% of worldwide turnover. He is clear that this is not legal advice, and whether a given piece needs a label is up to you and your counsel.</p>
+
+<h2>AI Disclosure: record it and show it</h2>
+<p><a href="https://www.drupal.org/project/ai_disclosure">AI Disclosure</a>, built mainly by Giorgio Alfredo Pagano and co-maintained by Marcus, records how AI was involved in each content item and translation. According to <a href="https://workflows-of-ai.com/blog/this-is-not-me">the post</a>, it:</p>
+<ul>
+<li>Ships ten grades, from "Human only" to "AI deep fake", and shows them to readers with the official EU icons, including on images, video and audio.</li>
+<li>Lets you answer the Article 50 questions once per content type through a profile, so you only handle exceptions per item.</li>
+<li>Marks pages for machines with JSON-LD, a meta tag and the IPTC digital source type.</li>
+<li>Picks up what AI CKEditor, AI Image Alt Text, AI Automators and AI Translate wrote, with no changes needed in those modules.</li>
+<li>Gives editors a compliance report and a queue of suggestions to review.</li>
+</ul>
+<p>The module records your decision and displays it. It does not make the legal decision for you.</p>
+
+<h2>Content Credentials: let the file speak</h2>
+<p>Images from contributors, stock libraries or AI tools are harder, because nobody on your team saw them being made. Many AI tools now sign their output with C2PA Content Credentials. Marcus notes that OpenAI signs its gpt-image output, marking it with the IPTC type <em>trainedAlgorithmicMedia</em>. Maurice van Loon's <a href="https://www.drupal.org/project/content_credentials">Content Credentials</a> module reads that signature and turns it into an AI Disclosure grade. Its design is careful:</p>
+<ul>
+<li>You opt in per content or media type, and cron reads the file from a queue so uploads stay fast.</li>
+<li>Only credentials signed by a certificate on the C2PA trust lists count, so an uploader can't write your label by attaching a fake credential.</li>
+<li>The grade arrives as a suggestion that an editor accepts or dismisses. The module never writes a disclosure itself.</li>
+<li>Verification can run in pure PHP, so nothing leaves your server.</li>
+</ul>
+<p>Credentials are a strong hint, not proof. A screenshot or re-save strips them, and only a person can tell whether an image passes itself off as a real person or event.</p>
+<p>The same day, Maurice tagged <a href="https://www.drupal.org/project/content_credentials/releases/1.0.0-beta1">Content Credentials 1.0.0-beta1</a> for Drupal ^11.4 || ^12. It freezes the configuration keys, permissions, admin paths, commands, services and queue name, so later changes come with an upgrade path. It also makes trust-list fetching fail closed in more cases and adds database update 11006. The release notes say it has never run in production and is not covered by the security advisory policy. They also list a known issue: an older official trust list can replace a newer one.</p>
+
+<h2>What you can do with it</h2>
+<ol>
+<li>On a test or local site, install both modules: <strong>composer require drupal/ai_disclosure:^1.0.0-beta1 drupal/content_credentials:^1.0@beta provemark/c2pa-verifier:^0.13</strong>, as given in the <a href="https://www.drupal.org/project/content_credentials/releases/1.0.0-beta1">release notes</a>. On Drupal 12, use AI Disclosure beta3.</li>
+<li>Set up a disclosure profile for each content type that uses AI CKEditor or AI Automators, so the default label is applied automatically.</li>
+<li>Upload a known AI image and check that the suggested grade appears on the media form.</li>
+<li>Try Marcus's read-only public MCP server at https://workflows-of-ai.com/public/mcp, whose <em>check_image_credentials</em> tool verifies an image's credentials from your coding agent.</li>
+</ol>
+
+<h3>Security note: Augmentor AI</h3>
+<p>If you use Augmentor AI, the Drupal Security Team published two critical advisories on December 9. <a href="https://www.drupal.org/sa-contrib-2026-0388">SA-CONTRIB-2026-0388</a> covers an access bypass that lets users run augmentor actions from a view on content they can't edit. <a href="https://www.drupal.org/sa-contrib-2026-0389">SA-CONTRIB-2026-0389</a> covers cross-site scripting through the output text format. Upgrade to 1.2.4 or 1.1.5, and set augmentor output to a text format that filters HTML. As the advisory says, updating does not make AI output trustworthy.</p></div>
+          </div>
+  
+    <div class="ten-dots" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+  </div>
+</article>
+
+    </div>
+  </div>
+
+</div>
+          </div>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="wrap">
+      <div class="ten-dots" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+      <p>drupalai — independent notes on Drupal and artificial intelligence. Built on Drupal 11.</p>
+      <nav class="site-footer__brands" aria-label="AI tools and platforms">
+        <ul class="site-footer__brand-list">
+          <li><a class="site-footer__brand" href="https://grok.com/product/bot" rel="noopener"><svg class="site-footer__brand-icon" viewBox="-15 -15 259 259" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><g transform="translate(114.2705 114.2705) scale(1.0403973220146152) translate(-114.2705 -114.2705)" fill-rule="evenodd"><path d="M221.23 74.07C226.83 88.96 229.26 104.98 228.35 120.86C227.48 135.80 223.65 150.55 217.14 164.02C194.82 210.17 144.19 235.89 93.76 226.68C81.80 224.50 70.20 220.40 59.53 214.58C48.04 208.31 37.64 200.05 28.94 190.27C19.60 179.80 12.24 167.61 7.30 154.47C1.70 139.58 -0.73 123.56 0.19 107.68C1.05 92.74 4.88 77.99 11.39 64.52C33.71 18.37 84.34 -7.35 134.77 1.86C146.73 4.04 158.33 8.14 169.00 13.96C180.49 20.23 190.89 28.49 199.59 38.27C208.93 48.74 216.29 60.94 221.23 74.07Z"/><path d="M114.40 49.45L117.68 49.47L120.89 50.12L123.90 51.40L126.58 53.29L128.75 55.74L130.74 58.36L132.67 61.01L134.59 63.67L136.49 66.35L138.35 69.06L140.18 71.78L142.00 74.52L143.78 77.26L145.55 80.03L147.28 82.82L148.81 85.72L149.71 88.87L149.89 92.13L149.32 95.36L148.01 98.37L146.02 100.97L143.47 103.02L140.51 104.41L137.29 105.07L134.02 104.98L130.85 104.17L127.92 102.70L125.36 100.64L123.30 98.10L121.55 95.33L119.76 92.57L117.96 89.83L116.15 87.09L114.30 84.37L112.46 81.67L110.58 78.97L108.68 76.29L106.77 73.62L104.84 70.97L102.97 68.27L101.76 65.23L101.43 61.98L101.99 58.76L103.39 55.80L105.52 53.30L108.17 51.38L111.18 50.09Z"/><path d="M162.75 26.43L165.71 26.73L168.56 27.58L171.28 28.83L173.81 30.37L176.18 32.19L178.32 34.27L180.29 36.51L182.20 38.81L184.06 41.14L185.86 43.52L187.60 45.92L189.30 48.39L190.93 50.88L192.51 53.41L194.03 55.98L195.50 58.58L196.90 61.20L198.23 63.86L199.23 66.68L199.80 69.60L199.77 72.58L198.95 75.42L197.05 77.70L194.30 78.76L191.34 78.55L188.56 77.49L186.06 75.88L183.84 73.88L181.92 71.60L180.29 69.11L178.90 66.47L177.46 63.87L175.98 61.27L174.43 58.72L172.84 56.20L171.20 53.71L169.51 51.25L167.76 48.85L165.96 46.47L164.11 44.12L162.20 41.84L160.24 39.58L158.50 37.16L157.21 34.48L156.69 31.56L157.51 28.74L159.83 26.94Z"/></g></svg><span>Grokbot</span></a></li>
+          <li><a class="site-footer__brand" href="https://www.anthropic.com/" rel="noopener"><svg class="site-footer__brand-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><path d="M17.3041 3.541h-3.6718l6.696 16.918H24Zm-10.6082 0L0 20.459h3.7442l1.3693-3.5527h7.0052l1.3693 3.5528h3.7442L10.5363 3.5409Zm-.3712 10.2232 2.2914-5.9456 2.2914 5.9456Z"/></svg><span>Anthropic</span></a></li>
+          <li><a class="site-footer__brand" href="https://openai.com/" rel="noopener"><svg class="site-footer__brand-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><path d="M22.2819 9.8211a5.9847 5.9847 0 0 0-.5157-4.9108 6.0462 6.0462 0 0 0-6.5098-2.9A6.0651 6.0651 0 0 0 4.9807 4.1818a5.9847 5.9847 0 0 0-3.9977 2.9 6.0462 6.0462 0 0 0 .7427 7.0966 5.98 5.98 0 0 0 .511 4.9107 6.051 6.051 0 0 0 6.5146 2.9001A5.9847 5.9847 0 0 0 13.2599 24a6.0557 6.0557 0 0 0 5.7718-4.2058 5.9894 5.9894 0 0 0 3.9977-2.9001 6.0557 6.0557 0 0 0-.7475-7.0729zm-9.022 12.6081a4.4755 4.4755 0 0 1-2.8764-1.0408l.1419-.0804 4.7783-2.7582a.7948.7948 0 0 0 .3927-.6813v-6.7369l2.02 1.1686a.071.071 0 0 1 .038.052v5.5826a4.504 4.504 0 0 1-4.4945 4.4944zm-9.6607-4.1254a4.4708 4.4708 0 0 1-.5346-3.0137l.142.0852 4.783 2.7582a.7712.7712 0 0 0 .7806 0l5.8428-3.3685v2.3324a.0804.0804 0 0 1-.0332.0615L9.74 19.9502a4.4992 4.4992 0 0 1-6.1408-1.6464zM2.3408 7.8956a4.485 4.485 0 0 1 2.3655-1.9728V11.6a.7664.7664 0 0 0 .3879.6765l5.8144 3.3543-2.0201 1.1685a.0757.0757 0 0 1-.071 0l-4.8303-2.7865A4.504 4.504 0 0 1 2.3408 7.872zm16.5963 3.8558L13.1038 8.364 15.1192 7.2a.0757.0757 0 0 1 .071 0l4.8303 2.7913a4.4944 4.4944 0 0 1-.6765 8.1042v-5.6772a.79.79 0 0 0-.407-.667zm2.0107-3.0231l-.142-.0852-4.7735-2.7818a.7759.7759 0 0 0-.7854 0L9.409 9.2297V6.8974a.0662.0662 0 0 1 .0284-.0615l4.8303-2.7866a4.4992 4.4992 0 0 1 6.6802 4.66zM8.3065 12.863l-2.02-1.1638a.0804.0804 0 0 1-.038-.0567V6.0742a4.4992 4.4992 0 0 1 7.3757-3.4537l-.142.0805L8.704 5.459a.7948.7948 0 0 0-.3927.6813zm1.0976-2.3654l2.602-1.4998 2.6069 1.4998v2.9994l-2.5974 1.4997-2.6067-1.4997Z"/></svg><span>OpenAI</span></a></li>
+          <li><a class="site-footer__brand" href="https://antigravity.google/" rel="noopener"><svg class="site-footer__brand-icon" viewBox="0 0 136 136" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><path transform="translate(12 10)" d="M89.6992 93.695C94.3659 97.195 101.366 94.8617 94.9492 88.445C75.6992 69.7783 79.7825 18.445 55.8659 18.445C31.9492 18.445 36.0325 69.7783 16.7825 88.445C9.78251 95.445 17.3658 97.195 22.0325 93.695C40.1159 81.445 38.9492 59.8617 55.8659 59.8617C72.7825 59.8617 71.6159 81.445 89.6992 93.695Z"/></svg><span>Antigravity</span></a></li>
+        </ul>
+      </nav>
+      
+    </div>
+  </footer>
+</div>
+
+  </div>
+
+    
+    
+
+<script src="/drupalai/themes/custom/signal/js/theme-toggle.js"></script>
+
+
+
+
+
+  </body>
+</html>
