@@ -49,7 +49,7 @@
   function search(q) {
     var ts = terms(q);
     if (!ts.length) {
-      return stories.map(function (s) { return { story: s, score: 0 }; });
+      return [];
     }
     var phrase = q.trim().toLowerCase();
     var out = [];
@@ -83,14 +83,18 @@
     var ts = terms(q);
     var found = search(q);
     var n = found.length;
+    clearBtn.hidden = !q.trim();
     if (!ts.length) {
-      status.textContent = n === 1 ? '1 story in the archive.' : n + ' stories in the archive.';
-      heading.textContent = 'All stories';
-    } else {
-      status.textContent = (n === 1 ? '1 story matches' : n + ' stories match') + ' “' + q.trim() + '”.';
-      heading.textContent = 'Results';
+      // Empty search: keep the page to just the search box.
+      status.textContent = '';
+      heading.textContent = '';
+      heading.hidden = true;
+      results.innerHTML = '';
+      return;
     }
-    clearBtn.hidden = !q;
+    heading.hidden = false;
+    status.textContent = (n === 1 ? '1 story matches' : n + ' stories match') + ' “' + q.trim() + '”.';
+    heading.textContent = 'Results';
     if (!n) {
       results.innerHTML = '<p class="search-empty">No stories matched. Try a shorter or different word, or <a href="' + escapeHtml(form.getAttribute('data-daily')) + '">browse Daily Drupal AI Stories</a>.</p>';
       return;
