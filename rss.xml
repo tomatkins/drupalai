@@ -112,6 +112,57 @@
     <guid isPermaLink="false">24 at https://tomatkins.github.io/drupalai</guid>
     </item>
 <item>
+  <title>Drupal AI 1.6.0 Ships Stable with Rebuilt Explorers, AI-Built JSON Schemas, and Drupal 12 Support</title>
+  <link>https://tomatkins.github.io/drupalai/stories/drupal-ai-1-6-0-ships-stable-with-rebuilt-explorers-ai-built-json-schemas-and-drupal-12-support</link>
+  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Drupal AI 1.6.0 Ships Stable with Rebuilt Explorers, AI-Built JSON Schemas, and Drupal 12 Support&lt;/span&gt;
+
+            &lt;div class="field field--name-field-story-image field--type-image field--label-hidden field__item"&gt;  &lt;img loading="eager" src="https://tomatkins.github.io/drupalai/sites/default/files/styles/story_hero/public/cooper-ai-stories/drupal-ai-1-6-0-stable-explorers.webp" width="1280" height="720" alt="Editorial illustration of a glowing cobalt glass hub connected by light threads to five clusters of grouped operation cards on the left and a floating panel of abstract code lines on the right, with a small faceted schema cube and a stack of skill tiles beside it." class="image-style-story-hero"&gt;
+
+
+&lt;/div&gt;
+      &lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span&gt;admin&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time datetime="2026-12-22T08:15:00-05:00" title="Tuesday, 22 December 2026 - 08:15" class="datetime"&gt;Tue, 22 Dec 2026 - 08:15&lt;/time&gt;
+&lt;/span&gt;
+
+      &lt;div class="clearfix text-formatted field field--name-field-storybody field--type-text-with-summary field--label-hidden field__items"&gt;
+              &lt;div class="field__item"&gt;&lt;p&gt;The stable release of &lt;a href="https://www.drupal.org/project/ai/releases/1.6.0"&gt;Drupal AI 1.6.0&lt;/a&gt; landed on December 21, resolving 88 issues since 1.5.4 and marking the first release in the module's history that requires Drupal 11.4 or newer while declaring full compatibility with Drupal 12. Alongside the release, maintainer Marcus Johansson published a full developer walkthrough in &lt;a href="https://workflows-of-ai.com/blog/drupal-ai-1-6"&gt;What's new in Drupal AI 1.6.0&lt;/a&gt;, and the Drupal AI Initiative followed on December 22 with an overview of &lt;a href="https://www.drupal.org/about/ai/initiatives/blog/let-ai-make-the-everyday-calls-drupal-ai-16-for-marketing-and-digital-teams"&gt;Drupal AI 1.6 for marketing and digital teams&lt;/a&gt;.&lt;/p&gt;
+
+&lt;p&gt;While the new probabilistic Decision operation type drew early attention during the release candidate window, the bulk of the engineering work in 1.6.0 went into day-to-day tools that speed up building and debugging AI features inside Drupal.&lt;/p&gt;
+
+&lt;h2&gt;A Rebuilt AI API Explorer Across All 20 Operations&lt;/h2&gt;
+
+&lt;p&gt;In &lt;a href="https://workflows-of-ai.com/blog/drupal-ai-1-6"&gt;Johansson's release guide&lt;/a&gt;, the rebuilt AI API Explorer is the centerpiece for site builders and engineers. All 20 operation explorers now share one unified hub grouped into Text, Search and ranking, Image, Audio and video, and Tools and more, with built-in search and isolated error reporting so one misconfigured provider no longer breaks the screen. Instead of generic access-denied errors when a provider is missing, each explorer tells you which provider supports that operation, where to add its key, and where to pick a default model.&lt;/p&gt;
+
+&lt;p&gt;Two additions make the explorer immediately useful for team handoffs, as highlighted in both &lt;a href="https://workflows-of-ai.com/blog/drupal-ai-1-6"&gt;Workflows of AI&lt;/a&gt; and the &lt;a href="https://www.drupal.org/about/ai/initiatives/blog/let-ai-make-the-everyday-calls-drupal-ai-16-for-marketing-and-digital-teams"&gt;Drupal AI Initiative announcement&lt;/a&gt;:&lt;/p&gt;
+
+&lt;ul&gt;
+  &lt;li&gt;&lt;strong&gt;Saved runs per user:&lt;/strong&gt; You can store test runs along with their inputs, settings, outputs, and files, then export or import them to share evidence with teammates.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Copy-ready PHP code:&lt;/strong&gt; Every explorer generates properly escaped PHP code using a shared builder so developers can move a tested prompt straight into a custom module.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h2&gt;Plain-English JSON Schemas and Coding Agent Skills&lt;/h2&gt;
+
+&lt;p&gt;Strict structured output from language models is notoriously picky, requiring every property to be listed as required, disallowing extra properties, and forcing optional fields to accept null. &lt;a href="https://workflows-of-ai.com/blog/drupal-ai-1-6"&gt;Drupal AI 1.6.0&lt;/a&gt; adds a &lt;strong&gt;Create with AI&lt;/strong&gt; button directly to the JSON schema form element. You can describe the structure you want in plain words, or seed it from an existing schema, an example response, or a content type's fields, then refine the result in a dialog until it matches your workflow.&lt;/p&gt;
+
+&lt;p&gt;For developers using coding agents, &lt;a href="https://workflows-of-ai.com/blog/drupal-ai-1-6"&gt;the module repository now ships Agent Skills&lt;/a&gt; covering providers, operation types, automator types, guardrail plugins, field widget actions, and FunctionalJavascript tests, installable via the skills CLI against the Drupal.org git repository. Under the hood, 1.6.0 also normalizes OpenAI rate limits into &lt;em&gt;AiRateLimitException&lt;/em&gt;, tags vector search embeddings with &lt;em&gt;search_query&lt;/em&gt;, adds &lt;em&gt;setForceSynchronous(TRUE)&lt;/em&gt; for OpenAI-based providers inside Fibers when streaming endpoints misbehave, and lets the Restrict to Topic guardrail log flagged requests.&lt;/p&gt;
+
+&lt;h2&gt;What to Do Before Upgrading&lt;/h2&gt;
+
+&lt;p&gt;Because 1.6.0 is a minor release, existing code and configuration keep working, and Drupal 11.5 sites can upgrade directly with &lt;em&gt;composer require 'drupal/ai:^1.6'&lt;/em&gt; per the &lt;a href="https://www.drupal.org/project/ai/releases/1.6.0"&gt;1.6.0 release notes&lt;/a&gt;. Keep three practical notes in mind:&lt;/p&gt;
+
+&lt;ol&gt;
+  &lt;li&gt;&lt;strong&gt;Move off AI Chatbot now:&lt;/strong&gt; AI Chatbot is deprecated and slated for removal in 2.0.0. &lt;a href="https://workflows-of-ai.com/blog/drupal-ai-1-6"&gt;AI DeepChat 1.6&lt;/a&gt; is a drop-in replacement with the same machine name (require &lt;em&gt;drupal/ai_deepchat:^1.6&lt;/em&gt;) and drops the heavy jQuery UI dialog stack from every page.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Watch Drupal 12 CKEditor constraints:&lt;/strong&gt; If you are testing on Drupal 12, the &lt;a href="https://www.drupal.org/project/ai/releases/1.6.0"&gt;release notes&lt;/a&gt; advise requiring &lt;em&gt;drupal/ai_ckeditor:^1.5@beta&lt;/em&gt; alongside &lt;em&gt;drupal/ai:^1.6&lt;/em&gt; until AI CKEditor tags a stable Drupal 12 release.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Try the new Explorers on real content:&lt;/strong&gt; Enable run saving in the rebuilt AI API Explorer, test a structured output schema with Create with AI, and export the generated PHP snippet before writing custom service code.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;/div&gt;
+          &lt;/div&gt;
+  </description>
+  <pubDate>Tue, 22 Dec 2026 13:15:00 +0000</pubDate>
+    <dc:creator>admin</dc:creator>
+    <guid isPermaLink="false">26 at https://tomatkins.github.io/drupalai</guid>
+    </item>
+<item>
   <title>Drupal AI 1.6 Decision Models, Layered Human Review, and Sovereign AI</title>
   <link>https://tomatkins.github.io/drupalai/stories/drupal-ai-1-6-decision-models-layered-human-review-and-sovereign-ai</link>
   <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Drupal AI 1.6 Decision Models, Layered Human Review, and Sovereign AI&lt;/span&gt;
@@ -544,57 +595,6 @@
   <pubDate>Mon, 14 Dec 2026 13:01:00 +0000</pubDate>
     <dc:creator>admin</dc:creator>
     <guid isPermaLink="false">17 at https://tomatkins.github.io/drupalai</guid>
-    </item>
-<item>
-  <title>AI Disclosure 1.0.0-beta3: Drupal can now label AI-written content without patching your other AI modules</title>
-  <link>https://tomatkins.github.io/drupalai/stories/ai-disclosure-1-0-0-beta3-drupal-can-now-label-ai-written-co</link>
-  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;AI Disclosure 1.0.0-beta3: Drupal can now label AI-written content without patching your other AI modules&lt;/span&gt;
-
-            &lt;div class="field field--name-field-story-image field--type-image field--label-hidden field__item"&gt;  &lt;img loading="eager" src="https://tomatkins.github.io/drupalai/sites/default/files/styles/story_hero/public/cooper-ai-stories/cooper-2026-12-13.jpg.webp" width="1280" height="720" alt="Editorial illustration of a transparent disclosure badge illuminating AI-assisted editorial content" class="image-style-story-hero"&gt;
-
-
-&lt;/div&gt;
-      &lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span&gt;admin&lt;/span&gt;&lt;/span&gt;
-&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time datetime="2026-12-13T08:01:00-05:00" title="Sunday, 13 December 2026 - 08:01" class="datetime"&gt;Sun, 13 Dec 2026 - 08:01&lt;/time&gt;
-&lt;/span&gt;
-
-      &lt;div class="clearfix text-formatted field field--name-field-storybody field--type-text-with-summary field--label-hidden field__items"&gt;
-              &lt;div class="field__item"&gt;&lt;p&gt;If your Drupal site uses AI to write summaries, alt text or translations, you will sooner or later be asked a simple question: which content did the AI write, and do readers need to be told? The &lt;a href="https://www.drupal.org/project/ai_disclosure"&gt;AI Disclosure&lt;/a&gt; module is built to answer that question, and its &lt;a href="https://www.drupal.org/project/ai_disclosure/releases/1.0.0-beta3"&gt;1.0.0-beta3 release on December 11&lt;/a&gt; makes it much easier to fit into an existing Drupal AI setup.&lt;/p&gt;
-
-&lt;h2&gt;What AI Disclosure does&lt;/h2&gt;
-&lt;p&gt;According to the &lt;a href="https://www.drupal.org/project/ai_disclosure"&gt;project page&lt;/a&gt;, AI Disclosure labels AI-generated and AI-assisted content so a site can meet the transparency rules of Article 50 of the EU AI Act. Editors record how AI was used on each piece of content. The module works out whether a visible label is required and shows readers the disclosure with the official European Commission icons, on text, images, video and audio. The project page notes that these obligations have applied since 2 August 2026, and that content reviewed by a person with editorial responsibility is exempt. It also says plainly that the module is not legal advice and does not certify compliance.&lt;/p&gt;
-&lt;p&gt;The building blocks are configurable &lt;strong&gt;grades&lt;/strong&gt; (levels of AI involvement, from human only to deep fake) and reusable &lt;strong&gt;disclosure profiles&lt;/strong&gt;. On top of those sit a compliance report you can filter and export to CSV, a schema.org JSON-LD block that carries the IPTC digital source type, and separate disclosures for each translation.&lt;/p&gt;
-
-&lt;h2&gt;What is new in beta3&lt;/h2&gt;
-&lt;p&gt;The &lt;a href="https://www.drupal.org/project/ai_disclosure/releases/1.0.0-beta3"&gt;release notes&lt;/a&gt; list 34 changes: 8 new features and 21 bug fixes. The headline change is that AI Disclosure now records what more AI modules write, including AI Automators, AI CKEditor and AI Image Alt Text, and that covers writes to file and media fields. The AI Translate integration has moved into a new &lt;em&gt;ai_disclosure_translate&lt;/em&gt; submodule. The module now declares Drupal 12 support and is tested on Drupal 11.5.0, 10.6 and 12.0.0-rc1.&lt;/p&gt;
-&lt;p&gt;On the same day, maintainer Giorgio Pagano &lt;a href="https://giorgiopagano.org/en/articles/integrate-ai-disclosure-drupal-ai-modules"&gt;explained the design change&lt;/a&gt;. His first approach was a merge request in each of four other AI projects, which asked those maintainers to carry code that only helped his module's users. The integrations now live as source plugins inside AI Disclosure, so the other AI modules stay as they are and each integration turns on only when its matching module is installed.&lt;/p&gt;
-
-&lt;h3&gt;Grade or suggestion&lt;/h3&gt;
-&lt;p&gt;Pagano's post spells out a distinction that matters for editors:&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;If the AI writes a value during the save and nobody sees it first, that becomes a &lt;strong&gt;grade&lt;/strong&gt;.&lt;/li&gt;
-&lt;li&gt;If the editor saw the AI value in the form and saved it unchanged, that becomes a &lt;strong&gt;suggestion&lt;/strong&gt;, which the editor can accept or dismiss.&lt;/li&gt;
-&lt;li&gt;If the editor deletes or rewrites the value before saving, nothing is recorded. A generated value that is never saved is forgotten after a day.&lt;/li&gt;
-&lt;li&gt;When several writes land in the same save, the strictest grade wins.&lt;/li&gt;
-&lt;/ul&gt;
-
-&lt;h2&gt;What a Drupal developer can do with it&lt;/h2&gt;
-&lt;ol&gt;
-&lt;li&gt;&lt;strong&gt;Try it on a local site first.&lt;/strong&gt; Beta3 works with Drupal ^10.4, ^11 and ^12. Install it with &lt;em&gt;composer require 'drupal/ai_disclosure:^1.0@beta'&lt;/em&gt;, per the &lt;a href="https://www.drupal.org/project/ai_disclosure/releases/1.0.0-beta3"&gt;release page&lt;/a&gt;.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Run database updates.&lt;/strong&gt; The release notes say to run &lt;em&gt;drush updb&lt;/em&gt; after updating. Sites coming from beta2 keep the same output, with the new options turned off.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Check your AI Translate version.&lt;/strong&gt; The notes say AI Translate 1.4.5 still records disclosures by itself, while 1.4.4 or earlier records nothing.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Pick the submodules you need.&lt;/strong&gt; The &lt;a href="https://www.drupal.org/project/ai_disclosure"&gt;project page&lt;/a&gt; lists optional submodules for an append-only audit trail, Workflows and Content Moderation mapping, a Tool API plugin for AI agents, image labels burned into derivatives, and labelled audio and video copies made with FFmpeg.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Use the report as an inventory.&lt;/strong&gt; Even if the EU rules do not apply to you, a per-node list of where AI touched content is useful for editorial policy and audits.&lt;/li&gt;
-&lt;/ol&gt;
-
-&lt;blockquote&gt;It records the disclosure decision the site makes and shows it to the reader. It does not make that decision. (&lt;a href="https://www.drupal.org/project/ai_disclosure"&gt;AI Disclosure project page&lt;/a&gt;)&lt;/blockquote&gt;
-
-&lt;p&gt;It is still a beta, so test it on a copy of your site before you rely on it. If you already use AI Automators or AI CKEditor, though, beta3 is the first version that can track AI involvement across your content without changes to those modules.&lt;/p&gt;&lt;/div&gt;
-          &lt;/div&gt;
-  </description>
-  <pubDate>Sun, 13 Dec 2026 13:01:00 +0000</pubDate>
-    <dc:creator>admin</dc:creator>
-    <guid isPermaLink="false">16 at https://tomatkins.github.io/drupalai</guid>
     </item>
 
   </channel>
