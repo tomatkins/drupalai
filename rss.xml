@@ -112,6 +112,55 @@
     <guid isPermaLink="false">24 at https://tomatkins.github.io/drupalai</guid>
     </item>
 <item>
+  <title>Matt Glaman Open Sources mstack: Six AI Agent Skills Built for Drupal Development</title>
+  <link>https://tomatkins.github.io/drupalai/stories/matt-glaman-open-sources-mstack-six-ai-agent-skills-built-for-drupal-development</link>
+  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Matt Glaman Open Sources mstack: Six AI Agent Skills Built for Drupal Development&lt;/span&gt;
+
+            &lt;div class="field field--name-field-story-image field--type-image field--label-hidden field__item"&gt;  &lt;img loading="eager" src="https://tomatkins.github.io/drupalai/sites/default/files/styles/story_hero/public/cooper-ai-stories/mstack-six-agent-skills.webp" width="1280" height="720" alt="Editorial illustration of six glowing cobalt glass skill cards arranged in a grid, each marked with a small gold icon, linked by light threads to a floating translucent panel of abstract code lines." class="image-style-story-hero"&gt;
+
+
+&lt;/div&gt;
+      &lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span&gt;admin&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time datetime="2026-12-23T08:15:00-05:00" title="Wednesday, 23 December 2026 - 08:15" class="datetime"&gt;Wed, 23 Dec 2026 - 08:15&lt;/time&gt;
+&lt;/span&gt;
+
+      &lt;div class="clearfix text-formatted field field--name-field-storybody field--type-text-with-summary field--label-hidden field__items"&gt;
+              &lt;div class="field__item"&gt;&lt;p&gt;On December 22, Drupal core and contrib maintainer Matt Glaman &lt;a href="https://mglaman.dev/blog/mstack-my-agent-skills-drupal-and-drupalorg"&gt;announced the open-source release of mstack&lt;/a&gt;, a set of six Markdown-based AI agent skills available under the MIT license on &lt;a href="https://github.com/mglaman/mstack"&gt;GitHub&lt;/a&gt;. Glaman built the skills from project memories gathered while working on Rosetta, Tool API, MCP Server, and Canvas Tools for the Drupal AI Initiative's Outside AI workstream. Developers can install the pack directly in Claude Code through its plugin marketplace or add it to GitHub Copilot and OpenCode using the npx skills command.&lt;/p&gt;
+
+&lt;h2&gt;What is inside the six skills&lt;/h2&gt;
+&lt;p&gt;Rather than relying on one massive prompt file, &lt;a href="https://mglaman.dev/blog/mstack-my-agent-skills-drupal-and-drupalorg"&gt;mstack splits Drupal work into six focused skills&lt;/a&gt; that an agent loads on demand:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;drupal-engineer&lt;/strong&gt; holds Drupal-specific engineering rules that shape how an agent writes and reviews code.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;drupalorg-mr-review&lt;/strong&gt; reads the issue, diff, and discussion thread, checks out the branch, and presents findings before posting approved inline comments as pending GitLab drafts via a bundled Python script so nothing goes public until you submit the review.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;drupalorg-release&lt;/strong&gt; pulls changelogs from the drupal-mrn API, inspects the actual merged code behind each item to catch breaking changes, minimum version bumps, and manual configuration updates, and copies finished release-note HTML to your clipboard.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;drupalorg-workflow&lt;/strong&gt;, &lt;strong&gt;drupal-core-mr&lt;/strong&gt;, and &lt;strong&gt;drupalorg-writing&lt;/strong&gt; handle contrib issue forks, triage, CI pipelines, Drupal core testing, and formatting differences between legacy Drupal.org HTML and GitLab Markdown.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h2&gt;Encoding Drupal gotchas that models keep missing&lt;/h2&gt;
+&lt;p&gt;General-purpose coding models often stumble on subtle Drupal architecture details. Glaman notes in &lt;a href="https://mglaman.dev/blog/mstack-my-agent-skills-drupal-and-drupalorg"&gt;his launch post&lt;/a&gt; that every time he had to correct an agent, that correction became a line in &lt;em&gt;drupal-engineer&lt;/em&gt;. One rule came directly from an MCP Server merge request that risked marking authenticated responses as publicly cacheable:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Cache contexts say how Drupal keys its own cache, not whether a result can be shared.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Other rules baked into &lt;a href="https://github.com/mglaman/mstack"&gt;mstack&lt;/a&gt; address mistakes that catch both humans and AI assistants off guard:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;State API caching:&lt;/strong&gt; Drupal State became a cache collector in Drupal 10.3 and permanently in Drupal 11, so repeated reads in the same request return a cached copy rather than hitting storage. When cross-request freshness matters, use a key-value collection instead.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Config import validation:&lt;/strong&gt; Configuration import skips schema constraints unless the config entity is marked &lt;em&gt;FullyValidatable&lt;/em&gt;; rules that must hold on import need a &lt;em&gt;ConfigEvents::IMPORT_VALIDATE&lt;/em&gt; event subscriber.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Optional module dependencies:&lt;/strong&gt; Kernel tests load classes from uninstalled modules, so they cannot prove a dependency is truly optional. The skill includes commands to verify optional dependencies against a scratch SQLite site instead.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h2&gt;Guardrails and Drupal core's LLM guidelines&lt;/h2&gt;
+&lt;p&gt;Glaman reports using &lt;a href="https://mglaman.dev/blog/mstack-my-agent-skills-drupal-and-drupalorg"&gt;mstack&lt;/a&gt; across six December releases already, including Tool API 1.0.0-rc1, Canvas Tools 1.0.0-beta3, and MCP Server 2.0.0-beta9. The skills are designed to keep maintainers in control: they instruct the agent never to merge a merge request, enable auto-merge, or squash and rewrite another contributor's commits. For Drupal core contributions, &lt;em&gt;drupal-core-mr&lt;/em&gt; keeps the disclosure line requested by Drupal core's &lt;em&gt;core/AGENTS.md&lt;/em&gt; policy ("Generated with the help of an LLM.") while letting reviewers write actionable recommendations in their own voice instead of core's facts-only prose restriction.&lt;/p&gt;
+
+&lt;h2&gt;What you can do with it today&lt;/h2&gt;
+&lt;p&gt;If you use Claude Code, GitHub Copilot, or OpenCode on Drupal projects, you can install &lt;a href="https://github.com/mglaman/mstack"&gt;mglaman/mstack&lt;/a&gt; alongside the prerequisite CLI tools (&lt;em&gt;drupalorg&lt;/em&gt;, &lt;em&gt;glab&lt;/em&gt;, &lt;em&gt;jq&lt;/em&gt;, and Python 3) and point it to your own writing and engineering preferences in your global &lt;em&gt;CLAUDE.md&lt;/em&gt; or &lt;em&gt;AGENTS.md&lt;/em&gt; file. Even if you do not maintain contrib modules on Drupal.org, reviewing the rules inside &lt;em&gt;drupal-engineer&lt;/em&gt; is a practical way to tighten your team's local agent instructions for Drupal 11 and Drupal 12 work.&lt;/p&gt;
+&lt;/div&gt;
+          &lt;/div&gt;
+  </description>
+  <pubDate>Wed, 23 Dec 2026 13:15:00 +0000</pubDate>
+    <dc:creator>admin</dc:creator>
+    <guid isPermaLink="false">27 at https://tomatkins.github.io/drupalai</guid>
+    </item>
+<item>
   <title>Drupal AI 1.6.0 Ships Stable with Rebuilt Explorers, AI-Built JSON Schemas, and Drupal 12 Support</title>
   <link>https://tomatkins.github.io/drupalai/stories/drupal-ai-1-6-0-ships-stable-with-rebuilt-explorers-ai-built-json-schemas-and-drupal-12-support</link>
   <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Drupal AI 1.6.0 Ships Stable with Rebuilt Explorers, AI-Built JSON Schemas, and Drupal 12 Support&lt;/span&gt;
@@ -546,55 +595,6 @@
   <pubDate>Tue, 15 Dec 2026 13:01:00 +0000</pubDate>
     <dc:creator>admin</dc:creator>
     <guid isPermaLink="false">18 at https://tomatkins.github.io/drupalai</guid>
-    </item>
-<item>
-  <title>Drupal AI 1.6.0-rc1 lands, and a new test of where AI context controls stop</title>
-  <link>https://tomatkins.github.io/drupalai/stories/drupal-ai-1-6-0-rc1-lands-and-a-new-test-of-where-ai-context</link>
-  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Drupal AI 1.6.0-rc1 lands, and a new test of where AI context controls stop&lt;/span&gt;
-
-            &lt;div class="field field--name-field-story-image field--type-image field--label-hidden field__item"&gt;  &lt;img loading="eager" src="https://tomatkins.github.io/drupalai/sites/default/files/styles/story_hero/public/cooper-ai-stories/cooper-2026-12-14.jpg.webp" width="1280" height="720" alt="Editorial illustration of concentric guardrail rings testing the boundaries of AI context controls" class="image-style-story-hero"&gt;
-
-
-&lt;/div&gt;
-      &lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span&gt;admin&lt;/span&gt;&lt;/span&gt;
-&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time datetime="2026-12-14T08:01:00-05:00" title="Monday, 14 December 2026 - 08:01" class="datetime"&gt;Mon, 14 Dec 2026 - 08:01&lt;/time&gt;
-&lt;/span&gt;
-
-      &lt;div class="clearfix text-formatted field field--name-field-storybody field--type-text-with-summary field--label-hidden field__items"&gt;
-              &lt;div class="field__item"&gt;&lt;p&gt;Monday brought two useful things for anyone running AI on Drupal: a release candidate of the core AI module, and an independent test of how far context governance actually reaches. Here is what happened and what to do about it.&lt;/p&gt;
-
-&lt;h2&gt;Drupal AI 1.6.0-rc1 is out&lt;/h2&gt;
-&lt;p&gt;&lt;a href="https://www.drupal.org/project/ai/releases/1.6.0-rc1"&gt;AI 1.6.0-rc1&lt;/a&gt; was published on 14 December 2026. It resolves 25 issues since &lt;a href="https://www.drupal.org/project/ai/releases"&gt;1.6.0-beta1&lt;/a&gt;, with 26 contributors from 14 organizations. It works with Drupal &lt;strong&gt;^11.4 || ^12&lt;/strong&gt;, so it suits sites already on Drupal 11.5 or the new Drupal 12.&lt;/p&gt;
-&lt;p&gt;Highlights from the &lt;a href="https://www.drupal.org/project/ai/releases/1.6.0-rc1"&gt;release notes&lt;/a&gt;:&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;Agent-backed assistants now respect their LLM configuration.&lt;/strong&gt; Before this, settings such as max tokens and reasoning effort were ignored.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Decimal penalties work.&lt;/strong&gt; &lt;em&gt;frequency_penalty&lt;/em&gt; and &lt;em&gt;presence_penalty&lt;/em&gt; were typed as integers, so decimal values were cut off.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Audio to Text automators&lt;/strong&gt; no longer silently skip .wav, .m4a and .ogg files.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Tool API compatibility:&lt;/strong&gt; ai_automators tools no longer declare outputs as core ContextDefinition, which Tool API 1.0.0-rc1 rejects.&lt;/li&gt;
-&lt;li&gt;A &lt;strong&gt;Decision operation type&lt;/strong&gt; was added to OpenAiBasedProviderClientBase, and provider option constraints can now be keyed.&lt;/li&gt;
-&lt;li&gt;A fix for a sensitive content stream filter that removed the text around the sensitive part, plus AI API Explorer cleanups, including dark mode support.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;To try it on a dev site, run &lt;em&gt;composer require 'drupal/ai:^1.6@RC'&lt;/em&gt;, then your database updates and a cache rebuild. It is a release candidate, so test it on a dev copy first, and check that your provider modules and AI Agents still work together before you take it to production.&lt;/p&gt;
-
-&lt;h2&gt;Where Context Control Center's protections end&lt;/h2&gt;
-&lt;p&gt;The Drop Times published &lt;a href="https://www.thedroptimes.com/74552/drupal-ai-context-access-boundaries"&gt;an investigation of Context Control Center 1.0.0&lt;/a&gt; on the same day. It used runtime experiments, source review and 282 targeted automated tests on Drupal 11.4 with AI 1.5.3. The good news: in the configurations tested, publication status and entity access held across every delivery path. The findings worth acting on:&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;Roles scope controls relevance, not confidentiality.&lt;/strong&gt; A user who can view published context could pull another role's item through the Load tool or a named context token. The project's own docs describe this behavior.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Consumer exclusions have known gaps.&lt;/strong&gt; Behavior tied to the module's documented known issues let tool arguments return context that an agent's settings excluded. Entity access still held.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Provider state can linger.&lt;/strong&gt; In AI 1.5.3, a reused provider instance kept an earlier system prompt. In a real multi-value AI Automator run, the recorded HTTP requests carried editorial context in both calls. What reaches the model depends on which provider plugin you use.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Usage records are not a full audit.&lt;/strong&gt; They don't store rendered prompts or HTTP bodies, and named tokens created no records at all.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Copied context lives on.&lt;/strong&gt; Unpublishing the source node or media item did not remove text already copied into a context item.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;blockquote&gt;The article sums up its findings with five separate jobs: access authorization, context applicability, information delivery, observability and model behavior. CCC handles several of them, but it can't replace all of them.&lt;/blockquote&gt;
-&lt;p&gt;What to do: keep confidential guidance behind real permissions, not Roles scope alone. Review context items copied from documents on their own publishing schedule. If you need to prove exactly what left your site, add logging at the provider layer.&lt;/p&gt;
-
-&lt;h2&gt;Also: MCP Tools 1.0.0-beta51&lt;/h2&gt;
-&lt;p&gt;&lt;a href="https://www.drupal.org/project/mcp_tools/releases/1.0.0-beta51"&gt;MCP Tools 1.0.0-beta51&lt;/a&gt; came out on the evening of 13 December. It adds &lt;em&gt;mcp_config_enable_module&lt;/em&gt;, which runs the same checks as the Extend page and always needs a person's yes. It also refuses to enable risky modules such as JSON:API, REST, devel and MCP Server, and it stops Undo from rewriting the module list. Update with &lt;em&gt;composer update drupal/mcp_tools -W&lt;/em&gt; and &lt;em&gt;drush cr&lt;/em&gt;.&lt;/p&gt;&lt;/div&gt;
-          &lt;/div&gt;
-  </description>
-  <pubDate>Mon, 14 Dec 2026 13:01:00 +0000</pubDate>
-    <dc:creator>admin</dc:creator>
-    <guid isPermaLink="false">17 at https://tomatkins.github.io/drupalai</guid>
     </item>
 
   </channel>
