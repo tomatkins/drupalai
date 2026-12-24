@@ -112,6 +112,43 @@
     <guid isPermaLink="false">24 at https://tomatkins.github.io/drupalai</guid>
     </item>
 <item>
+  <title>MCP Tools 1.0.0-beta52 Adds Core Console Support and Drupal 12 Testing with Drupal AI 1.6</title>
+  <link>https://tomatkins.github.io/drupalai/stories/mcp-tools-1-0-0-beta52-adds-core-console-support-and-drupal-12-testing-with-drupal-ai-1-6</link>
+  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;MCP Tools 1.0.0-beta52 Adds Core Console Support and Drupal 12 Testing with Drupal AI 1.6&lt;/span&gt;
+
+            &lt;div class="field field--name-field-story-image field--type-image field--label-hidden field__item"&gt;  &lt;img loading="eager" src="https://tomatkins.github.io/drupalai/sites/default/files/styles/story_hero/public/cooper-ai-stories/mcp-tools-beta52-console.webp" width="1280" height="720" alt="Editorial illustration of a grid of glowing cobalt glass command tiles linked by light threads to a floating translucent console panel of abstract code lines, with a small stack of layered glass version blocks beside the tiles and a small glass decision panel with branching outputs on the right." class="image-style-story-hero"&gt;
+
+
+&lt;/div&gt;
+      &lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span&gt;admin&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time datetime="2026-12-24T08:15:00-05:00" title="Thursday, 24 December 2026 - 08:15" class="datetime"&gt;Thu, 24 Dec 2026 - 08:15&lt;/time&gt;
+&lt;/span&gt;
+
+      &lt;div class="clearfix text-formatted field field--name-field-storybody field--type-text-with-summary field--label-hidden field__items"&gt;
+              &lt;div class="field__item"&gt;&lt;p&gt;If you use &lt;a href="https://www.drupal.org/project/mcp_tools"&gt;MCP Tools&lt;/a&gt; to let AI assistants inspect or build Drupal sites over the Model Context Protocol, yesterday's &lt;a href="https://www.drupal.org/project/mcp_tools/releases/1.0.0-beta52"&gt;MCP Tools 1.0.0-beta52 release&lt;/a&gt; (December 23, 2026) is a meaningful step forward for modern Drupal 11 and Drupal 12 stacks.&lt;/p&gt;
+&lt;h2&gt;Symfony Console Commands and a Clean Drupal 11.4+ Floor&lt;/h2&gt;
+&lt;p&gt;The headline change in &lt;a href="https://www.drupal.org/project/mcp_tools/releases/1.0.0-beta52"&gt;beta52&lt;/a&gt; is that all 17 commands, including &lt;em&gt;mcp:status&lt;/em&gt;, &lt;em&gt;mcp:tools&lt;/em&gt;, &lt;em&gt;mcp-tools:setup&lt;/em&gt;, and &lt;em&gt;mcp-tools:serve&lt;/em&gt;, are now Symfony Console commands. Drush still runs them with the same names, aliases, options, and exit codes, and they now also work directly on Drupal core's own &lt;em&gt;vendor/bin/dr&lt;/em&gt; console. One small catch for automation scripts: if any of your scripts pass Drush-only flags like &lt;em&gt;--notify&lt;/em&gt; or &lt;em&gt;--xh-link&lt;/em&gt; to an MCP Tools command, remove those flags.&lt;/p&gt;
+&lt;p&gt;The release also raises the core requirement to Drupal 11.4 or later and Drupal 12 (&lt;em&gt;^11.4 || ^12&lt;/em&gt;), matching the Drupal 11 minors that still receive security support. Legacy hook functions in &lt;em&gt;.module&lt;/em&gt; and &lt;em&gt;.install&lt;/em&gt; files and older-core fallbacks are gone. Sites still on Drupal 11.0 through 11.3 will stay on beta51 until they upgrade core.&lt;/p&gt;
+&lt;h2&gt;Zero Drupal 12 Update Bot Blockers, Tested with Drupal AI 1.6.0&lt;/h2&gt;
+&lt;p&gt;On the Drupal 12 front, the &lt;a href="https://www.drupal.org/project/mcp_tools/releases/1.0.0-beta52"&gt;beta52 release notes&lt;/a&gt; report that Drupal.org's Project Update Bot is down from 172 errors on beta50 to zero required fixes, leaving only the expected deprecation notice for the legacy &lt;em&gt;mcp_tools_mcp_server&lt;/em&gt; bridge. The maintainers also verified &lt;em&gt;mcp_tools_ai&lt;/em&gt; running on Drupal 12.0.1 alongside the stable &lt;a href="https://www.drupal.org/project/ai/releases/1.6.0"&gt;Drupal AI 1.6.0&lt;/a&gt; release, together with &lt;em&gt;mcp_tools_redirect&lt;/em&gt; (Redirect 1.14.0) and &lt;em&gt;mcp_tools_policy&lt;/em&gt; (MCP Server 2.0.0-beta9 and Tool Bridge 1.0.0-beta7).&lt;/p&gt;
+&lt;p&gt;Other cleanup items include removing a deprecated &lt;em&gt;NodeStorage::revisionIds()&lt;/em&gt; call and updating &lt;em&gt;mcp_tools_oauth&lt;/em&gt; to use Simple OAuth's &lt;em&gt;getClient()&lt;/em&gt; method, which now requires Simple OAuth 6.1.5 or later. Keep in mind that MCP Tools is still not covered by Drupal's security advisory policy, so review updates carefully before promoting them.&lt;/p&gt;
+&lt;h3&gt;What to Do on Your Site&lt;/h3&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;strong&gt;Upgrade Simple OAuth first&lt;/strong&gt; if you enable &lt;em&gt;mcp_tools_oauth&lt;/em&gt;, making sure you are on Simple OAuth 6.1.5 or newer.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Update with Composer&lt;/strong&gt; on Drupal 11.4, 11.5, or 12 using &lt;em&gt;composer update drupal/mcp_tools -W&lt;/em&gt; followed by &lt;em&gt;drush cr&lt;/em&gt;.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Check custom DI code&lt;/strong&gt; if you instantiate the &lt;em&gt;mcp_tools.user_analysis&lt;/em&gt; service directly, as it now takes the current user as a third argument.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Also Worth Watching: NVIDIA's Nemotron 3.5 Decision Model and Drupal AI&lt;/h2&gt;
+&lt;p&gt;On December 22, &lt;a href="https://www.thedroptimes.com/129371/what-nvidias-nemotron-decision-model-could-bring-drupal-ai"&gt;The Drop Times published a technical look&lt;/a&gt; at how NVIDIA's open-weight Nemotron 3.5 Decision model (8.49 billion parameters, up to 131,072 tokens per read, released December 15) lines up with the Decision operation in &lt;a href="https://www.drupal.org/project/ai/releases/1.6.0"&gt;Drupal AI 1.6.0&lt;/a&gt;. Nemotron handles Boolean, multiple-choice, and ordered-score assessments through &lt;em&gt;/v1/decisions&lt;/em&gt; or &lt;em&gt;/v1/systemone&lt;/em&gt; endpoints rather than chat completions.&lt;/p&gt;
+&lt;p&gt;According to &lt;a href="https://www.thedroptimes.com/129371/what-nvidias-nemotron-decision-model-could-bring-drupal-ai"&gt;The Drop Times' source inspection&lt;/a&gt;, the current Nvidia Provider module (1.0.0-alpha1) does not expose the Decision operation yet, while Universal AI Provider (1.0.0-rc2) already has configurable System One endpoints and an experimental Decision submodule. Live compatibility is still untested, and NVIDIA explicitly notes that Nemotron's confidence values are not calibrated probabilities of correctness. Even so, it is a strong sign that Drupal AI's Decision interface can accommodate specialized open-weight models without handing workflow control over to the model.&lt;/p&gt;
+&lt;/div&gt;
+          &lt;/div&gt;
+  </description>
+  <pubDate>Thu, 24 Dec 2026 13:15:00 +0000</pubDate>
+    <dc:creator>admin</dc:creator>
+    <guid isPermaLink="false">28 at https://tomatkins.github.io/drupalai</guid>
+    </item>
+<item>
   <title>Matt Glaman Open Sources mstack: Six AI Agent Skills Built for Drupal Development</title>
   <link>https://tomatkins.github.io/drupalai/stories/matt-glaman-open-sources-mstack-six-ai-agent-skills-built-for-drupal-development</link>
   <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Matt Glaman Open Sources mstack: Six AI Agent Skills Built for Drupal Development&lt;/span&gt;
@@ -539,62 +576,6 @@
   <pubDate>Wed, 16 Dec 2026 13:01:00 +0000</pubDate>
     <dc:creator>admin</dc:creator>
     <guid isPermaLink="false">19 at https://tomatkins.github.io/drupalai</guid>
-    </item>
-<item>
-  <title>Connect Claude to your local Drupal site with MCP Server, plus AI Agents 1.4.0-rc1</title>
-  <link>https://tomatkins.github.io/drupalai/stories/connect-claude-to-your-local-drupal-site-with-mcp-server-plu</link>
-  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Connect Claude to your local Drupal site with MCP Server, plus AI Agents 1.4.0-rc1&lt;/span&gt;
-
-            &lt;div class="field field--name-field-story-image field--type-image field--label-hidden field__item"&gt;  &lt;img loading="eager" src="https://tomatkins.github.io/drupalai/sites/default/files/styles/story_hero/public/cooper-ai-stories/cooper-2026-12-15.jpg.webp" width="1280" height="720" alt="Editorial illustration of a local developer workstation linked directly to a modular Drupal site via an MCP bridge" class="image-style-story-hero"&gt;
-
-
-&lt;/div&gt;
-      &lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span&gt;admin&lt;/span&gt;&lt;/span&gt;
-&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time datetime="2026-12-15T08:01:00-05:00" title="Tuesday, 15 December 2026 - 08:01" class="datetime"&gt;Tue, 15 Dec 2026 - 08:01&lt;/time&gt;
-&lt;/span&gt;
-
-      &lt;div class="clearfix text-formatted field field--name-field-storybody field--type-text-with-summary field--label-hidden field__items"&gt;
-              &lt;div class="field__item"&gt;&lt;p&gt;If you have wanted to point Claude Code at your own Drupal site and say "build me a content type," the pieces are now there, and they work on a local DDEV site. Ivan Zugec published &lt;a href="https://www.webwash.net/first-look-mcp-server-drupal-cms/"&gt;a step-by-step first look at MCP Server in Drupal CMS&lt;/a&gt; on Web Wash this morning. He lists every command he used. Here is what you need to know.&lt;/p&gt;
-
-&lt;h2&gt;How the pieces fit&lt;/h2&gt;
-&lt;p&gt;According to &lt;a href="https://www.webwash.net/first-look-mcp-server-drupal-cms/"&gt;the Web Wash guide&lt;/a&gt;, four parts work together:&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;MCP Server&lt;/strong&gt; is the MCP interface into Drupal. On its own it does nothing.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Tool API&lt;/strong&gt; defines tools: small plugins that each do one action, with a &lt;em&gt;doExecute()&lt;/em&gt; method and a &lt;em&gt;checkAccess()&lt;/em&gt; method.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Tool Belt&lt;/strong&gt; ships ready-made tools for content, entities and content moderation.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;MCP Server Tool Bridge&lt;/strong&gt; decides which tools are exposed. Installing a tool does not expose it. Each one needs its own MCP tool configuration.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;The guide uses the STDIO transport. With STDIO, your AI client runs &lt;em&gt;ddev drush mcp:server admin&lt;/em&gt; on your machine, so there is no OAuth to set up. The HTTP transport needs OAuth and more work. One DDEV catch: the project page shows the command with &lt;em&gt;vendor/bin/drush&lt;/em&gt;, which will not reach the database on a DDEV site. Use &lt;em&gt;ddev drush&lt;/em&gt; instead.&lt;/p&gt;
-
-&lt;h2&gt;Setup highlights&lt;/h2&gt;
-&lt;ol&gt;
-&lt;li&gt;Require &lt;em&gt;drupal/mcp_server:^2.0@beta&lt;/em&gt;, &lt;em&gt;drupal/mcp_server_tool_bridge:^1.0@beta&lt;/em&gt; and &lt;em&gt;drupal/tool_belt:^1.0@alpha&lt;/em&gt;, then enable the bridge, Tool Explorer and the Tool Belt submodules you want.&lt;/li&gt;
-&lt;li&gt;Add &lt;strong&gt;AI Best Practices&lt;/strong&gt; as a dev dependency. It is a Composer library that collects the agent skills modules ship. Create a &lt;em&gt;.claude&lt;/em&gt; folder first, or the skills land in &lt;em&gt;.agents/skills&lt;/em&gt;, which Claude Code does not read.&lt;/li&gt;
-&lt;li&gt;Test with MCP Inspector, then register the server with &lt;em&gt;claude mcp add --transport stdio&lt;/em&gt;, using the full path to &lt;em&gt;ddev&lt;/em&gt;.&lt;/li&gt;
-&lt;li&gt;Instead of clicking through dozens of tool configurations, export config, have Claude Code write the missing configurations, and import them.&lt;/li&gt;
-&lt;/ol&gt;
-&lt;p&gt;Add &lt;strong&gt;Canvas Tools&lt;/strong&gt; and the agent can build Canvas landing pages and content templates too. Before you lean on it, note what &lt;a href="https://www.thedroptimes.com/74522/canvas-tools-beta3-component-operations"&gt;The Drop Times reports&lt;/a&gt;: Canvas Tools beta3 declares Drupal 11 compatibility, not Drupal 12. Canvas Tools and Tool API are both still in beta, and Canvas Tools is not covered by Drupal's security advisory policy.&lt;/p&gt;
-
-&lt;h2&gt;A word on permissions&lt;/h2&gt;
-&lt;p&gt;The last argument to &lt;em&gt;mcp:server&lt;/em&gt; is the Drupal user every tool call runs as, and every call is checked against that user's permissions (&lt;a href="https://www.webwash.net/first-look-mcp-server-drupal-cms/"&gt;Web Wash&lt;/a&gt;). The guide uses &lt;em&gt;admin&lt;/em&gt; for convenience. On anything beyond a throwaway local site, create a dedicated account with a role limited to what the agent actually needs. Only expose the tools you want it to have.&lt;/p&gt;
-
-&lt;h2&gt;Also new: AI Agents 1.4.0-rc1&lt;/h2&gt;
-&lt;p&gt;&lt;a href="https://www.drupal.org/project/ai_agents/releases/1.4.0-rc1"&gt;AI Agents 1.4.0-rc1&lt;/a&gt; came out on December 14 and works with &lt;em&gt;^11 || ^12&lt;/em&gt;. Its headline change: when a module removes one of an agent's tools, the agent is now disabled, and disabled agents refuse to run. It also fixes a bug where 1.3.x and 1.4.x shipped the same post-update function name with different updates, so an upgrade could skip one. If you are moving from 1.3.x, test the upgrade path on a copy of your site first.&lt;/p&gt;
-
-&lt;h2&gt;The bigger picture&lt;/h2&gt;
-&lt;p&gt;In &lt;a href="https://www.timmanee.com/blog/ai-and-the-future-of-the-cms"&gt;"AI and the future of the CMS"&lt;/a&gt;, Lauri Timmanee compares Uber's internal Vibe platform with what Drupal already offers. On Drupal's side he lists roles and permissions, entity access, content types and fields, components, and configuration management for review and deploy. He also names gaps: core has no rule that an agent can only &lt;em&gt;request&lt;/em&gt; a deletion, and nothing in core checks an agent's work in a browser before it is published. The Web Wash setup is a practical example of that idea on a laptop today.&lt;/p&gt;
-
-&lt;h2&gt;What to try this week&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;On a local DDEV copy, follow the Web Wash guide using a limited-permission user, not admin.&lt;/li&gt;
-&lt;li&gt;Expose read-only tools first, such as listing entities, and add write tools one at a time.&lt;/li&gt;
-&lt;li&gt;Commit the exported tool configurations so the agent's access is reviewable in Git.&lt;/li&gt;
-&lt;/ul&gt;&lt;/div&gt;
-          &lt;/div&gt;
-  </description>
-  <pubDate>Tue, 15 Dec 2026 13:01:00 +0000</pubDate>
-    <dc:creator>admin</dc:creator>
-    <guid isPermaLink="false">18 at https://tomatkins.github.io/drupalai</guid>
     </item>
 
   </channel>
