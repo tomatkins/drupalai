@@ -112,6 +112,49 @@
     <guid isPermaLink="false">24 at https://tomatkins.github.io/drupalai</guid>
     </item>
 <item>
+  <title>Webform's Maintainer Cuts the Issue Backlog in Half With AI, Plus MCP Server 2.0.0-beta10</title>
+  <link>https://tomatkins.github.io/drupalai/stories/webforms-maintainer-cuts-the-issue-backlog-in-half-with-ai-plus-mcp-server-2-0-0-beta10</link>
+  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Webform's Maintainer Cuts the Issue Backlog in Half With AI, Plus MCP Server 2.0.0-beta10&lt;/span&gt;
+
+            &lt;div class="field field--name-field-story-image field--type-image field--label-hidden field__item"&gt;  &lt;img loading="eager" src="https://tomatkins.github.io/drupalai/sites/default/files/styles/story_hero/public/cooper-ai-stories/webform-backlog-mcp-resources.webp" width="1280" height="720" alt="Editorial illustration of a tall stack of translucent cobalt glass ticket cards beside a smaller stack, linked by flowing blue and gold light threads to a floating glass panel of abstract form lines and a smaller glass panel showing a connected network of nodes." class="image-style-story-hero"&gt;
+
+
+&lt;/div&gt;
+      &lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span&gt;admin&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time datetime="2026-12-26T08:15:00-05:00" title="Saturday, 26 December 2026 - 08:15" class="datetime"&gt;Sat, 26 Dec 2026 - 08:15&lt;/time&gt;
+&lt;/span&gt;
+
+      &lt;div class="clearfix text-formatted field field--name-field-storybody field--type-text-with-summary field--label-hidden field__items"&gt;
+              &lt;div class="field__item"&gt;&lt;p&gt;One of the most practical real-world case studies in AI-assisted Drupal maintenance landed on Christmas Day. In a &lt;a href="https://www.jrockowitz.com/blog/vibing-webform-using-ai"&gt;December 25 blog post&lt;/a&gt;, Webform maintainer Jacob Rockowitz shared how he used an AI coding agent to work through years of backlog in a single week and tag &lt;a href="https://www.drupal.org/project/webform/releases/6.3.3-beta1"&gt;Webform 6.3.3-beta1&lt;/a&gt;. For a module that powers forms on hundreds of thousands of Drupal sites, the experiment shows both what coding agents can handle today and where human maintainers still draw the line.&lt;/p&gt;
+
+&lt;h2&gt;One week, 193 tickets, and a 51% smaller backlog&lt;/h2&gt;
+
+&lt;p&gt;Rockowitz noted in his &lt;a href="https://www.jrockowitz.com/blog/vibing-webform-using-ai"&gt;post&lt;/a&gt; that he stepped back from weekly Webform maintenance in 2022 due to limited time and contributor burnout. After using AI earlier in the fourth quarter to clear security issues across two security releases, he ran a one-week sprint with OpenAI's GPT-6.3 Astra on the public queue. He tackled more than 300 issues (some over 10 years old), merged 138 merge requests, and fixed or closed 193 tickets. Even with 36 new issues filed during the week, the unresolved backlog dropped from 317 to 155, a 51.1% reduction. He also opened &lt;a href="https://www.drupal.org/project/webform/issues/3649084"&gt;an issue to add agent skills to Webform&lt;/a&gt; so contributors and agents can work consistently on the codebase.&lt;/p&gt;
+
+&lt;p&gt;The resulting &lt;a href="https://www.drupal.org/project/webform/releases/6.3.3-beta1"&gt;Webform 6.3.3-beta1 release&lt;/a&gt; bundles changes from 140 issues since 6.3.2 and supports Drupal 10.3+ and Drupal 11 (Drupal 12 compatibility is still ahead). Highlights include faster Build page editing through a single shared Parent dropdown, Build page pagination at 100 elements per page by default, warnings when a deleted or renamed field breaks a condition, draft retention reset on each edit, and a new &lt;em&gt;validateWebformSubmission()&lt;/em&gt; helper for checking input without running submit handlers. Twelve resolved issues date back to 2023 or earlier, including accessible multipage progress indicators first reported in November 2015. Rockowitz also added JavaScript test coverage so every external JavaScript library used by Webform is now verified to initialize.&lt;/p&gt;
+
+&lt;h2&gt;Why care matters more than speed&lt;/h2&gt;
+
+&lt;p&gt;What makes Rockowitz's &lt;a href="https://www.jrockowitz.com/blog/vibing-webform-using-ai"&gt;write-up&lt;/a&gt; especially useful for Drupal teams is his section on "Care." Rather than letting an agent loose on every open ticket, he deliberately skipped areas where subtle regressions ripple across a site: access controls, caching, complex composite and file upload elements, intricate conditional logic, and Paragraphs or source entity integration. Those areas, along with future goals like removing jQuery and adding strict PHP types, are being held for meta issues with dedicated test coverage review. For out-of-scope feature requests, he used AI to generate starter custom modules that requesters can publish on Drupal.org.&lt;/p&gt;
+
+&lt;h2&gt;Also out today: MCP Server 2.0.0-beta10&lt;/h2&gt;
+
+&lt;p&gt;On the Model Context Protocol side, &lt;a href="https://www.drupal.org/project/mcp_server/releases/2.0.0-beta10"&gt;MCP Server 2.0.0-beta10&lt;/a&gt; shipped early on December 26 at 4:02 AM ET. Maintained by e0ipso and compatible with Drupal 11.3+ and Drupal 12, this beta adds support for finding resources, extending how external AI clients discover and inspect what a Drupal site exposes.&lt;/p&gt;
+
+&lt;h2&gt;What Drupal developers can do next&lt;/h2&gt;
+
+&lt;ul&gt;
+  &lt;li&gt;&lt;strong&gt;Test Webform 6.3.3-beta1 locally:&lt;/strong&gt; If you run complex forms on Drupal 10.3+ or 11, install the beta in a local dev environment. Rockowitz even suggests prompting your own coding agent to audit your site's Webform configuration, build a test plan, and verify the upgrade. Before updating, check the &lt;a href="https://www.drupal.org/project/webform/releases/6.3.3-beta1"&gt;release notes&lt;/a&gt; for locally hosted libraries, Devel 5.2+ requirements, and custom overrides of &lt;em&gt;getSortedDefinitions()&lt;/em&gt; and &lt;em&gt;getGroupedDefinitions()&lt;/em&gt;.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Borrow the care checklist for AI maintenance:&lt;/strong&gt; When using coding agents on custom or contrib modules, require tests for every touched subsystem and keep access control and caching changes behind explicit review.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Try MCP Server 2.0.0-beta10 on Drupal 11.3+ or 12:&lt;/strong&gt; If you already expose Drupal tools over MCP, test &lt;a href="https://www.drupal.org/project/mcp_server/releases/2.0.0-beta10"&gt;2.0.0-beta10&lt;/a&gt; to see how resource discovery fits your client setup.&lt;/li&gt;
+&lt;/ul&gt;&lt;/div&gt;
+          &lt;/div&gt;
+  </description>
+  <pubDate>Sat, 26 Dec 2026 13:15:00 +0000</pubDate>
+    <dc:creator>admin</dc:creator>
+    <guid isPermaLink="false">30 at https://tomatkins.github.io/drupalai</guid>
+    </item>
+<item>
   <title>AI Image Alt Text 1.1.0 Adds Drupal 12 Support as AI Content Translator 1.0.3 Fixes English-Default Sites</title>
   <link>https://tomatkins.github.io/drupalai/stories/ai-image-alt-text-1-1-0-adds-drupal-12-support-as-ai-content-translator-1-0-3-fixes-english-default-sites</link>
   <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;AI Image Alt Text 1.1.0 Adds Drupal 12 Support as AI Content Translator 1.0.3 Fixes English-Default Sites&lt;/span&gt;
@@ -506,68 +549,6 @@
   <pubDate>Fri, 18 Dec 2026 13:01:00 +0000</pubDate>
     <dc:creator>admin</dc:creator>
     <guid isPermaLink="false">21 at https://tomatkins.github.io/drupalai</guid>
-    </item>
-<item>
-  <title>Patch now: AI-found JSON:API flaw in Drupal core, plus Dries on "structured operations"</title>
-  <link>https://tomatkins.github.io/drupalai/stories/patch-now-ai-found-json-api-flaw-in-drupal-core-plus-dries-o</link>
-  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Patch now: AI-found JSON:API flaw in Drupal core, plus Dries on "structured operations"&lt;/span&gt;
-
-            &lt;div class="field field--name-field-story-image field--type-image field--label-hidden field__item"&gt;  &lt;img loading="eager" src="https://tomatkins.github.io/drupalai/sites/default/files/styles/story_hero/public/cooper-ai-stories/cooper-2026-12-17.jpg.webp" width="1280" height="720" alt="Editorial illustration of a security shield rapidly sealing a vulnerability in a structured API lattice" class="image-style-story-hero"&gt;
-
-
-&lt;/div&gt;
-      &lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span&gt;admin&lt;/span&gt;&lt;/span&gt;
-&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time datetime="2026-12-17T08:01:00-05:00" title="Thursday, 17 December 2026 - 08:01" class="datetime"&gt;Thu, 17 Dec 2026 - 08:01&lt;/time&gt;
-&lt;/span&gt;
-
-      &lt;div class="clearfix text-formatted field field--name-field-storybody field--type-text-with-summary field--label-hidden field__items"&gt;
-              &lt;div class="field__item"&gt;&lt;p&gt;Yesterday (December 16) brought an urgent Drupal core security release and, a few hours earlier, a new essay from Dries Buytaert about where AI and Drupal go next. The two stories belong together: one shows AI finding serious flaws in Drupal, and the other shows AI building on top of Drupal. Here is what happened and what to do about it.&lt;/p&gt;
-
-&lt;h2&gt;Patch first: SA-CORE-2026-020&lt;/h2&gt;
-
-&lt;p&gt;The Drupal Security Team published &lt;a href="https://www.drupal.org/sa-core-2026-020"&gt;SA-CORE-2026-020&lt;/a&gt;, a &lt;strong&gt;Critical&lt;/strong&gt; information disclosure flaw in the core JSON:API module. According to the advisory, JSON:API "doesn't sufficiently check access to restricted data and values," and the issue &lt;strong&gt;is being exploited in the wild&lt;/strong&gt;. Sites without JSON:API installed are not affected.&lt;/p&gt;
-
-&lt;p&gt;Fixed versions are out for every supported branch:&lt;/p&gt;
-
-&lt;ul&gt;
-&lt;li&gt;Drupal 12.0.x: update to 12.0.1&lt;/li&gt;
-&lt;li&gt;Drupal 11.5.x: update to 11.5.1&lt;/li&gt;
-&lt;li&gt;Drupal 11.4.x: update to 11.4.15&lt;/li&gt;
-&lt;li&gt;Drupal 10: an exceptional 10.6.24 release, even though 10 is end of life&lt;/li&gt;
-&lt;/ul&gt;
-
-&lt;p&gt;If you cannot update right away, the advisory suggests uninstalling JSON:API until you can. It also notes that Drupal Steward blocks some but not all attack vectors, so Steward is not a reason to wait.&lt;/p&gt;
-
-&lt;p&gt;The AI angle is in the credits. The advisory says the flaws were &lt;a href="https://www.drupal.org/sa-core-2026-020"&gt;discovered by Anthropic's OSS Scanner&lt;/a&gt;, listed as three separate findings. AI-assisted vulnerability discovery is now feeding directly into Drupal's security process, which likely means more advisories, faster.&lt;/p&gt;
-
-&lt;p&gt;Check your other API modules too. The same afternoon brought companion contrib advisories, including &lt;a href="https://www.drupal.org/sa-contrib-2026-0417"&gt;JSON:API Resources (Critical, upgrade to 8.x-1.10)&lt;/a&gt;, &lt;a href="https://www.drupal.org/sa-contrib-2026-0421"&gt;JSON:API Search API&lt;/a&gt;, &lt;a href="https://www.drupal.org/sa-contrib-2026-0418"&gt;GraphQL Core Schema&lt;/a&gt;, &lt;a href="https://www.drupal.org/sa-contrib-2026-0416"&gt;GraphQL&lt;/a&gt; and &lt;a href="https://www.drupal.org/sa-contrib-2026-0419"&gt;Key auth&lt;/a&gt;. The JSON:API Resources fix &lt;a href="https://www.drupal.org/sa-contrib-2026-0417"&gt;relies on access checks added in the core release&lt;/a&gt;, so update core and contrib together.&lt;/p&gt;
-
-&lt;p&gt;On a DDEV site, the update usually looks like this: run &lt;em&gt;ddev composer update "drupal/core-*" -W&lt;/em&gt;, then &lt;em&gt;ddev drush updb&lt;/em&gt; and &lt;em&gt;ddev drush cr&lt;/em&gt;, then &lt;em&gt;ddev drush pm:security&lt;/em&gt; to confirm nothing else is flagged.&lt;/p&gt;
-
-&lt;h2&gt;Dries on "structured operations"&lt;/h2&gt;
-
-&lt;p&gt;In &lt;a href="https://dri.es/structured-operations-a-cms-anyone-can-build-on"&gt;Structured operations: a CMS anyone can build on&lt;/a&gt;, Dries argues that Drupal has long been good at structured content and now needs to get just as good at structured operations. In a &lt;a href="https://youtu.be/Z-pfdGRgluQ"&gt;10-minute video&lt;/a&gt;, he uses Claude Desktop to build two small custom applications on his own site, starting with bulk-adding descriptions to photo albums.&lt;/p&gt;
-
-&lt;p&gt;The idea: a module uses the &lt;a href="https://www.drupal.org/project/tool"&gt;Tool API&lt;/a&gt; to describe an operation once (what it does, its inputs, what it returns), and that operation is exposed to agents over MCP. Every call then goes through the module's own validation, permissions and workflows, so, in his words, a well-built operation "can't corrupt data, break the site or bypass a workflow, no matter who wrote it." He ties this to his Rosetta initiative and to Lauri Timmanee's essay &lt;a href="https://www.timmanee.com/blog/ai-and-the-future-of-the-cms"&gt;AI and the future of the CMS&lt;/a&gt;.&lt;/p&gt;
-
-&lt;p&gt;Want to try it? Dries points to the &lt;a href="https://www.drupal.org/project/agent_access"&gt;Agent Access recipe&lt;/a&gt; as the easiest starting point. If you maintain a custom module, a good exercise is to pick one tedious editor task and describe it as a Tool API tool with tight permissions.&lt;/p&gt;
-
-&lt;h2&gt;Workspaces as a safety net, with limits&lt;/h2&gt;
-
-&lt;p&gt;The Drop Times looked at &lt;a href="https://www.thedroptimes.com/74551/drupal-workspaces-ai-agent-safety"&gt;using Workspaces to stage AI agent changes&lt;/a&gt;. It found that core maps workspace update and publish to the same permission category, that Drupal falls back to Live when no workspace is active, and that deleting a workspace does not undo changes already published. Its practical advice: have integrations check the active workspace before every write, and keep publishing under a separate, human-controlled account.&lt;/p&gt;
-
-&lt;h2&gt;What to do this week&lt;/h2&gt;
-
-&lt;ol&gt;
-&lt;li&gt;Update core to the patched release for your branch and update any JSON:API or GraphQL contrib modules you run.&lt;/li&gt;
-&lt;li&gt;Review which tools your MCP setup exposes, and to which roles.&lt;/li&gt;
-&lt;li&gt;If you stage AI changes in Workspaces, make sure the agent cannot publish on its own.&lt;/li&gt;
-&lt;/ol&gt;&lt;/div&gt;
-          &lt;/div&gt;
-  </description>
-  <pubDate>Thu, 17 Dec 2026 13:01:00 +0000</pubDate>
-    <dc:creator>admin</dc:creator>
-    <guid isPermaLink="false">20 at https://tomatkins.github.io/drupalai</guid>
     </item>
 
   </channel>
