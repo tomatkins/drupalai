@@ -168,6 +168,47 @@
     <guid isPermaLink="false">31 at https://tomatkins.github.io/drupalai</guid>
     </item>
 <item>
+  <title>Don't Be a Meat Proxy: Keeping Human Judgment in Your Drupal AI Workflow</title>
+  <link>https://tomatkins.github.io/drupalai/stories/dont-be-a-meat-proxy-keeping-human-judgment-in-your-drupal-ai-workflow</link>
+  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Don't Be a Meat Proxy: Keeping Human Judgment in Your Drupal AI Workflow&lt;/span&gt;
+
+            &lt;div class="field field--name-field-story-image field--type-image field--label-hidden field__item"&gt;  &lt;img loading="eager" src="https://tomatkins.github.io/drupalai/sites/default/files/styles/story_hero/public/cooper-ai-stories/meat-proxy-human-judgment.webp" width="1280" height="720" alt="Editorial illustration of a translucent cobalt glass panel of abstract text lines linked by flowing blue and gold light threads that pass through a gold-rimmed magnifying glass to a second glass panel showing a checklist with gold check marks beside a simple human figure." class="image-style-story-hero"&gt;
+
+
+&lt;/div&gt;
+      &lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span&gt;admin&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time datetime="2026-12-27T08:40:00-05:00" title="Sunday, 27 December 2026 - 08:40" class="datetime"&gt;Sun, 27 Dec 2026 - 08:40&lt;/time&gt;
+&lt;/span&gt;
+
+      &lt;div class="clearfix text-formatted field field--name-field-storybody field--type-text-with-summary field--label-hidden field__items"&gt;
+              &lt;div class="field__item"&gt;&lt;p&gt;The week between Christmas and New Year is quiet for Drupal AI releases, which makes it a good moment to step back from version numbers. One of the more useful reads from the holiday stretch is &lt;a href="https://www.freelock.com/advent/2026/23-dont-be-meat-proxy"&gt;"Don't Be a Meat Proxy"&lt;/a&gt;, the December 23 entry in Freelock's Advent series. It is written for site owners, but it lands squarely on how Drupal developers and site builders should be using AI right now.&lt;/p&gt;
+&lt;h2&gt;What a meat proxy is&lt;/h2&gt;
+&lt;p&gt;Freelock &lt;a href="https://www.freelock.com/advent/2026/23-dont-be-meat-proxy"&gt;defines a meat proxy&lt;/a&gt; as a person who takes an answer from an AI and passes it along without reading it, checking it, or adding any judgment of their own. The post credits developer Niklas Gruhn with popularizing the term and notes that the Thoughtworks Technology Radar and KDE's draft AI guidelines have picked it up. The core argument is simple: AI is a powerful tool, and the risk Freelock sees most often is not the AI taking over but &lt;a href="https://www.freelock.com/advent/2026/23-dont-be-meat-proxy"&gt;"people stepping out."&lt;/a&gt;&lt;/p&gt;
+&lt;h2&gt;How Freelock actually works with agents&lt;/h2&gt;
+&lt;p&gt;This is not an anti-AI piece. Freelock describes putting &lt;a href="https://www.freelock.com/advent/2026/23-dont-be-meat-proxy"&gt;one lead agent on a problem&lt;/a&gt; that spins up helpers to draft a plan, write tests, implement, and cross-check, followed by a person reviewing the result before anything is deployed. A few details stand out for Drupal teams:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Start from existing components.&lt;/strong&gt; Freelock says its Switchboard Drupal phone system module had a large amount working &lt;a href="https://www.freelock.com/advent/2026/23-dont-be-meat-proxy"&gt;after about four days&lt;/a&gt;, because the time went into finding existing pieces (Asterisk, NixOS, Matrix, Element, and its CRM) and having the AI wire them together, not into adding more agents.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Push back on scope.&lt;/strong&gt; The author says much of the feedback to agents was &lt;a href="https://www.freelock.com/advent/2026/23-dont-be-meat-proxy"&gt;"No, we don't need that,"&lt;/a&gt; because left alone, AI keeps adding options, settings, and features.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Accountability stays human.&lt;/strong&gt; Freelock updated its AI Use Policy: &lt;a href="https://www.freelock.com/advent/2026/23-dont-be-meat-proxy"&gt;"AI may write the first draft. It never gets the last word."&lt;/a&gt; The post also admits AI wrote about 60% of the words in the Advent series, while stressing that is not the same as 60% of the work.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Building review into Drupal AI features&lt;/h2&gt;
+&lt;p&gt;The same principle applies to what you ship to editors, not just how you write code. Drupal AI 1.6 is a good example. As &lt;a href="https://tomorrowspublisher.today/news/drupal-ai-1-6-adds-typed-decisions-to-automate-content-checks-a4977ad4ee96/"&gt;Tomorrow's Publisher summarizes&lt;/a&gt;, its decision features can ask a model for a yes or no, a label, or a score, and a site can send an uncertain answer to a stronger model or to a person. The developer guidance it cites notes that confidence scores vary between models, so picking a cut-off requires examples where your team already knows the right answer.&lt;/p&gt;
+&lt;p&gt;A practical approach for your own site:&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;&lt;strong&gt;Route, do not auto-publish.&lt;/strong&gt; Have AI-generated or AI-classified content land in a draft or review state in your editorial workflow, so a person signs off before it goes live.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Calibrate on real history.&lt;/strong&gt; Use the AI API Explorers to run checks against content your editors have already moderated and see &lt;a href="https://tomorrowspublisher.today/news/drupal-ai-1-6-adds-typed-decisions-to-automate-content-checks-a4977ad4ee96/"&gt;how many items would land back on an editor's desk&lt;/a&gt; at different thresholds.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Treat different mistakes differently.&lt;/strong&gt; A wrong topic tag is cheap; a missed problem comment is not. Set stricter review rules where errors cost more.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Review agent-written code like a colleague's.&lt;/strong&gt; Whatever agent setup you use, read the diff, run the tests, and be able to explain the change without going back to the AI.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h2&gt;A quick self-check&lt;/h2&gt;
+&lt;p&gt;Freelock closes with questions that work well in a code review or an editorial meeting. Among them: &lt;a href="https://www.freelock.com/advent/2026/23-dont-be-meat-proxy"&gt;Does it answer your question, or one nearby? Can they tell you what they cut, and why? Can they defend it without going back to the AI for a new answer?&lt;/a&gt; If you can answer those about your own AI-assisted Drupal work, you are using the tool, not forwarding it.&lt;/p&gt;&lt;/div&gt;
+          &lt;/div&gt;
+  </description>
+  <pubDate>Sun, 27 Dec 2026 13:40:00 +0000</pubDate>
+    <dc:creator>admin</dc:creator>
+    <guid isPermaLink="false">32 at https://tomatkins.github.io/drupalai</guid>
+    </item>
+<item>
   <title>Webform's Maintainer Cuts the Issue Backlog in Half With AI, Plus MCP Server 2.0.0-beta10</title>
   <link>https://tomatkins.github.io/drupalai/stories/webforms-maintainer-cuts-the-issue-backlog-in-half-with-ai-plus-mcp-server-2-0-0-beta10</link>
   <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Webform's Maintainer Cuts the Issue Backlog in Half With AI, Plus MCP Server 2.0.0-beta10&lt;/span&gt;
@@ -503,56 +544,6 @@
   <pubDate>Sun, 20 Dec 2026 13:01:00 +0000</pubDate>
     <dc:creator>admin</dc:creator>
     <guid isPermaLink="false">23 at https://tomatkins.github.io/drupalai</guid>
-    </item>
-<item>
-  <title>Drupal MCP 2.0 Alpha Rebuilds on Agent Access, Plus Code Directing Lessons for Drupal AI</title>
-  <link>https://tomatkins.github.io/drupalai/stories/drupal-mcp-2-0-alpha-rebuilds-on-agent-access-plus-code-dire</link>
-  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Drupal MCP 2.0 Alpha Rebuilds on Agent Access, Plus Code Directing Lessons for Drupal AI&lt;/span&gt;
-
-            &lt;div class="field field--name-field-story-image field--type-image field--label-hidden field__item"&gt;  &lt;img loading="eager" src="https://tomatkins.github.io/drupalai/sites/default/files/styles/story_hero/public/cooper-ai-stories/cooper-2026-12-19.jpg.webp" width="1280" height="720" alt="Editorial illustration of role-based access gates guiding AI agents through structured permission lanes" class="image-style-story-hero"&gt;
-
-
-&lt;/div&gt;
-      &lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span&gt;admin&lt;/span&gt;&lt;/span&gt;
-&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time datetime="2026-12-19T08:01:00-05:00" title="Saturday, 19 December 2026 - 08:01" class="datetime"&gt;Sat, 19 Dec 2026 - 08:01&lt;/time&gt;
-&lt;/span&gt;
-
-      &lt;div class="clearfix text-formatted field field--name-field-storybody field--type-text-with-summary field--label-hidden field__items"&gt;
-              &lt;div class="field__item"&gt;&lt;p&gt;Connecting external AI assistants to a Drupal site just got a cleaner security model. On December 18, 2026, the &lt;a href="https://www.drupal.org/project/mcp/releases/2.0.0-alpha1"&gt;Model Context Protocol (drupal/mcp) 2.0.0-alpha1 release&lt;/a&gt; landed as a ground-up rewrite built for Drupal 11.4 and later.&lt;/p&gt;
-
-&lt;h2&gt;What changed in drupal/mcp 2.0.0-alpha1&lt;/h2&gt;
-
-&lt;p&gt;Instead of maintaining its own standalone server as the 1.x branch did, 2.x removes the old /mcp/post endpoint, plugin settings, and message table and builds on the Drupal AI Initiative's &lt;a href="https://www.drupal.org/project/agent_access"&gt;Agent Access&lt;/a&gt; recipe. Agent Access combines Simple OAuth, Tool API, and MCP Server so users connect external clients like ChatGPT or Claude with their own Drupal accounts and stay bound by Drupal's existing permissions.&lt;/p&gt;
-
-&lt;p&gt;The &lt;a href="https://www.drupal.org/project/mcp/releases/2.0.0-alpha1"&gt;2.0.0-alpha1 release notes&lt;/a&gt; highlight several sensible guardrails for site builders:&lt;/p&gt;
-
-&lt;ul&gt;
-  &lt;li&gt;&lt;strong&gt;Separate write and publish scopes:&lt;/strong&gt; Write tools require the &lt;em&gt;drupal:content:write&lt;/em&gt; OAuth scope, while publishing requires &lt;em&gt;drupal:content:publish&lt;/em&gt;. Content saved without the publish scope stays unpublished.&lt;/li&gt;
-  &lt;li&gt;&lt;strong&gt;Script-allowing text formats are blocked:&lt;/strong&gt; Writes through MCP are refused in text formats that allow scripts through, preventing an assistant from injecting raw scripts into rich body fields.&lt;/li&gt;
-  &lt;li&gt;&lt;strong&gt;Human logins first:&lt;/strong&gt; Non-human robot agents (client ID and secret without a logged-in person) are off by default unless you opt in with &lt;em&gt;drush mcp:setup --agents&lt;/em&gt;.&lt;/li&gt;
-  &lt;li&gt;&lt;strong&gt;One-command bootstrap and dashboard:&lt;/strong&gt; Running &lt;em&gt;drush mcp:setup&lt;/em&gt; applies Agent Access, creates signing keys, sets up the MCP agent role and scopes, exposes 12 starter tools, and runs a self-test. You can check readiness with &lt;em&gt;drush mcp:status&lt;/em&gt; and inspect configuration in MCP Studio at &lt;em&gt;/admin/config/mcp/studio&lt;/em&gt;.&lt;/li&gt;
-&lt;/ul&gt;
-
-&lt;p&gt;The alpha requires Drupal 11.4.14 or later, PHP 8.3, Drush 13, and HTTPS. Its automated tests pass on Drupal 11.4.15 and 11.5.1, making it straightforward to trial on a local Drupal 11.5 DDEV site. Because 2.x is a breaking rewrite, existing 1.x sites should read UPGRADING.md before updating.&lt;/p&gt;
-
-&lt;h2&gt;Code directing Drupal modules instead of vibe coding&lt;/h2&gt;
-
-&lt;p&gt;On December 18, Acquia's Martin Anderson-Clutz published &lt;a href="https://www.acquia.com/blog/code-directing-new-ecosystem-drupal-why-vibe-coding-my-rearview-mirror"&gt;Code Directing a New Ecosystem for Drupal: Why Vibe Coding Is in My Rearview Mirror&lt;/a&gt;, detailing how he built a Canvas personalization suite (including Canvas Conditional Container, Condition Groups, Visitor Attributes, and two example recipes) in about two weeks using Claude Code with Claude Opus 5.5.&lt;/p&gt;
-
-&lt;p&gt;Across 37 sessions and roughly 190 messages, the agent took about 2,500 actions, ran full code checks around 180 times, and executed automated tests about 150 times. His biggest takeaways are workflow habits any Drupal developer can adopt today: start every project with a written plan that stays updated across sessions, run throwaway spikes before coding against shifting internal APIs like Canvas, start each phase with a fresh agent via a written handoff prompt to avoid context drift, and encode local verification commands (such as his ddev-module-developer add-on) into project instructions so checks run automatically before review.&lt;/p&gt;
-
-&lt;h2&gt;AI Empathy 1.7.0 adds Context Control Center tracking and Drupal 12 support&lt;/h2&gt;
-
-&lt;p&gt;Rounding out the week, Joshua Fernandes released &lt;a href="https://www.fernandesjoshua.com/blog/ai-empathy-17-ai-context-support-and-what-it-took-get-ready-drupal-12"&gt;AI Empathy 1.7.0&lt;/a&gt; on December 18 (with a full walkthrough published December 19). The release adds Drupal 12 compatibility (^10.4 || ^11 || ^12) and makes AI Empathy a native Context Control Center consumer. Every saved evaluation now records which context items were used, flags results as "Context changed" whenever a brand voice or policy item is edited, and lets admins edit system prompts with &lt;em&gt;[ai_context:item:...]&lt;/em&gt; tokens.&lt;/p&gt;
-
-&lt;h2&gt;What to try next&lt;/h2&gt;
-
-&lt;p&gt;If you want to test external AI clients against a local Drupal 11.5 site without handing them publishing keys, spin up &lt;a href="https://www.drupal.org/project/mcp/releases/2.0.0-alpha1"&gt;drupal/mcp 2.0.0-alpha1&lt;/a&gt; on a dev branch with &lt;em&gt;minimum-stability&lt;/em&gt; set to &lt;em&gt;alpha&lt;/em&gt; and try the draft-only scope first. And if you use AI coding assistants on custom Drupal modules, borrow Anderson-Clutz's phase-handoff and automatic DDEV test-runner pattern to keep agent output grounded in real checks.&lt;/p&gt;&lt;/div&gt;
-          &lt;/div&gt;
-  </description>
-  <pubDate>Sat, 19 Dec 2026 13:01:00 +0000</pubDate>
-    <dc:creator>admin</dc:creator>
-    <guid isPermaLink="false">22 at https://tomatkins.github.io/drupalai</guid>
     </item>
 
   </channel>
