@@ -112,6 +112,55 @@
     <guid isPermaLink="false">24 at https://tomatkins.github.io/drupalai</guid>
     </item>
 <item>
+  <title>Catch Slow AI Report Pages Before Users Do With Gander Performance Tests</title>
+  <link>https://tomatkins.github.io/drupalai/stories/catch-slow-ai-report-pages-before-users-do-with-gander-performance-tests</link>
+  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Catch Slow AI Report Pages Before Users Do With Gander Performance Tests&lt;/span&gt;
+
+            &lt;div class="field field--name-field-story-image field--type-image field--label-hidden field__item"&gt;  &lt;img loading="eager" src="https://tomatkins.github.io/drupalai/sites/default/files/styles/story_hero/public/cooper-ai-stories/gander-performance-tests.webp" width="1280" height="720" alt="Editorial illustration of a translucent cobalt glass report panel with abstract list lines and a small bar chart, linked by flowing blue and gold light threads through a glass stopwatch to a glass panel showing a shield with a check mark." class="image-style-story-hero"&gt;
+
+
+&lt;/div&gt;
+      &lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span&gt;admin&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time datetime="2026-12-29T08:15:00-05:00" title="Tuesday, 29 December 2026 - 08:15" class="datetime"&gt;Tue, 29 Dec 2026 - 08:15&lt;/time&gt;
+&lt;/span&gt;
+
+      &lt;div class="clearfix text-formatted field field--name-field-storybody field--type-text-with-summary field--label-hidden field__items"&gt;
+              &lt;div class="field__item"&gt;&lt;p&gt;It is a quiet holiday week for Drupal AI releases, so today's post is a practical one. Joshua Fernandes, who maintains the AI Empathy Evaluation module, &lt;a href="https://www.fernandesjoshua.com/blog/one-message-reader-got-me-add-performance-tests"&gt;published a short write-up on adding Gander performance tests&lt;/a&gt; to that module, and the pattern fits almost any Drupal AI site that stores results, logs or scores and shows them on admin pages.&lt;/p&gt;
+
+&lt;h2&gt;What happened&lt;/h2&gt;
+&lt;p&gt;In his &lt;a href="https://www.fernandesjoshua.com/blog/upgrading-three-live-sites-drupal-12-steps-options-and-what-i-learned"&gt;post on upgrading three live sites to Drupal 12&lt;/a&gt;, Fernandes admitted he had never measured his own sites. A reader pointed him to Gander, and on December 28 he tried it. As he explains in &lt;a href="https://www.fernandesjoshua.com/blog/one-message-reader-got-me-add-performance-tests"&gt;the new post&lt;/a&gt;, Gander is Tag1's performance testing tool for Drupal, and its main part has been in core since Drupal 10.2 as the &lt;strong&gt;PerformanceTestBase&lt;/strong&gt; test class. A test opens a page in a real browser and reports what the page cost: database queries, cache reads, and CSS and JavaScript loaded. You then write normal PHPUnit assertions about those numbers.&lt;/p&gt;
+
+&lt;h2&gt;Why it matters for AI modules&lt;/h2&gt;
+&lt;p&gt;AI Empathy scores AI responses and stores the results, with a dashboard, a results list and a rating analysis page. &lt;a href="https://www.fernandesjoshua.com/blog/one-message-reader-got-me-add-performance-tests"&gt;As Fernandes puts it&lt;/a&gt;, pages like these "can go wrong slowly." With ten results everything feels fast, but one extra query per result only shows up once a site has thousands. That is exactly the shape of many AI features: generation logs, evaluation results, moderation decisions and usage reports all grow quietly over time.&lt;/p&gt;
+
+&lt;h3&gt;The test pattern&lt;/h3&gt;
+&lt;p&gt;Instead of asserting an exact query count, which changes between Drupal versions, &lt;a href="https://www.fernandesjoshua.com/blog/one-message-reader-got-me-add-performance-tests"&gt;his test compares each page with itself&lt;/a&gt;:&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;Create 12 results and count the queries on the page.&lt;/li&gt;
+&lt;li&gt;Add 24 more results and count again.&lt;/li&gt;
+&lt;li&gt;Fail if the second count is more than 2 higher than the first.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;A query per result would add at least 24, so the test catches it. He also proved the test works by adding a per-result query on purpose, watching it fail, and removing it again. That is a good habit for any new test.&lt;/p&gt;
+
+&lt;h3&gt;A CI surprise&lt;/h3&gt;
+&lt;p&gt;The first CI run &lt;a href="https://www.fernandesjoshua.com/blog/one-message-reader-got-me-add-performance-tests"&gt;passed on Drupal 11 and failed on Drupal 10&lt;/a&gt;. The module was fine; the dashboard loads Chart.js from a CDN, and the Drupal 10 version of the test class expects every script to be on local disk. He skipped that page on Drupal 10 with a comment explaining why. The change was merged on December 29 and will be in the next release.&lt;/p&gt;
+
+&lt;h3&gt;Measuring a real site&lt;/h3&gt;
+&lt;p&gt;Because Gander installs a fresh test site per test, Fernandes also &lt;a href="https://www.fernandesjoshua.com/blog/one-message-reader-got-me-add-performance-tests"&gt;wrote a small script that uses core's collector against a throwaway copy of his local database&lt;/a&gt;, never the live site. Those numbers are now his baseline, checked weekly, with a task raised if a page goes more than about 10% over. His main lesson: measure before an upgrade, so you have a real "before."&lt;/p&gt;
+
+&lt;h2&gt;What you can do with it&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Pick one listing page in your custom AI code&lt;/strong&gt;, such as a log or results view, and add the "count, add more, count again" test.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Record a baseline now&lt;/strong&gt; on a local copy of your site, before your next core or AI module update.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Watch for external assets&lt;/strong&gt; like CDN-loaded chart libraries if you test across Drupal 10 and 11.&lt;/li&gt;
+&lt;/ul&gt;&lt;/div&gt;
+          &lt;/div&gt;
+  </description>
+  <pubDate>Tue, 29 Dec 2026 13:15:00 +0000</pubDate>
+    <dc:creator>admin</dc:creator>
+    <guid isPermaLink="false">33 at https://tomatkins.github.io/drupalai</guid>
+    </item>
+<item>
   <title>AI Disclosure 1.0.0-beta5 Adds Personal Data Controls, Plus a Privacy Test for Your Own AI Modules</title>
   <link>https://tomatkins.github.io/drupalai/stories/ai-disclosure-1-0-0-beta5-adds-personal-data-controls-plus-a-privacy-test-for-your-own-ai-modules</link>
   <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;AI Disclosure 1.0.0-beta5 Adds Personal Data Controls, Plus a Privacy Test for Your Own AI Modules&lt;/span&gt;
@@ -489,61 +538,6 @@
   <pubDate>Mon, 21 Dec 2026 13:15:00 +0000</pubDate>
     <dc:creator>admin</dc:creator>
     <guid isPermaLink="false">25 at https://tomatkins.github.io/drupalai</guid>
-    </item>
-<item>
-  <title>Beyond Public Sites: Authenticated AI Access in Drupal, MCP Server 2.0-beta9, and AI Disclosure 1.0-beta4</title>
-  <link>https://tomatkins.github.io/drupalai/stories/beyond-public-sites-authenticated-ai-access-in-drupal-mcp-se</link>
-  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Beyond Public Sites: Authenticated AI Access in Drupal, MCP Server 2.0-beta9, and AI Disclosure 1.0-beta4&lt;/span&gt;
-
-            &lt;div class="field field--name-field-story-image field--type-image field--label-hidden field__item"&gt;  &lt;img loading="eager" src="https://tomatkins.github.io/drupalai/sites/default/files/styles/story_hero/public/cooper-ai-stories/cooper-2026-12-20.jpg.webp" width="1280" height="720" alt="Editorial illustration of an authenticated portal doorway enabling secure signed-in AI collaboration" class="image-style-story-hero"&gt;
-
-
-&lt;/div&gt;
-      &lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span&gt;admin&lt;/span&gt;&lt;/span&gt;
-&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time datetime="2026-12-20T08:01:00-05:00" title="Sunday, 20 December 2026 - 08:01" class="datetime"&gt;Sun, 20 Dec 2026 - 08:01&lt;/time&gt;
-&lt;/span&gt;
-
-      &lt;div class="clearfix text-formatted field field--name-field-storybody field--type-text-with-summary field--label-hidden field__items"&gt;
-              &lt;div class="field__item"&gt;&lt;p&gt;Most conversations about AI and content management systems still revolve around public marketing sites and making pages easy for search bots to cite. In a &lt;a href="https://www.timmanee.com/blog/drupal-beyond-the-public-website"&gt;December 19 post&lt;/a&gt;, Drupal product lead Lauri Timmanee argues that Drupal's bigger opportunity sits behind the login screen: partner portals, intranets, member sites, and healthcare portals where permissions actually matter.&lt;/p&gt;
-
-&lt;h2&gt;Bringing Authenticated Portals to Users' Own AI Tools&lt;/h2&gt;
-
-&lt;p&gt;Right now, people who rely on gated portals like Sharp Electronics Europe's SharpONE dealership portal face an awkward choice when they want to use Claude, ChatGPT, Gemini, or Copilot. Either they copy and paste pages into chat manually, or they hand a browsing agent their live browser session. As Timmanee notes in &lt;a href="https://www.timmanee.com/blog/drupal-beyond-the-public-website"&gt;his post&lt;/a&gt;, a browsing agent signed in as a user can do anything that user can do, including accidentally deleting an organization's partner profile.&lt;/p&gt;
-
-&lt;p&gt;Drupal already has the hard parts built in: the Access Policy API, node access, Group, OpenID Connect or SAML single sign-on, and Dynamic Page Cache for signed-in roles. By pairing those primitives with Drupal's Outside AI stack, including &lt;a href="https://www.drupal.org/project/agent_access"&gt;Agent Access&lt;/a&gt; and &lt;a href="https://www.drupal.org/project/mcp_server"&gt;MCP Server&lt;/a&gt;, a site can reuse its existing roles and permissions for external AI tools while keeping destructive actions locked to the browser.&lt;/p&gt;
-
-&lt;p&gt;Timmanee is candid about what is still missing before thousands of non-technical portal users can adopt this smoothly:&lt;/p&gt;
-
-&lt;ul&gt;
-  &lt;li&gt;&lt;strong&gt;Connector approval friction:&lt;/strong&gt; Enterprise AI plans often require IT admins to allow-list custom connectors one by one, even when employees can already visit the same portal in a browser.&lt;/li&gt;
-  &lt;li&gt;&lt;strong&gt;Tool call caching:&lt;/strong&gt; &lt;a href="https://www.drupal.org/project/mcp_server"&gt;MCP Server&lt;/a&gt; can cache resources by role, but tool calls are not cached yet, which matters when thousands of partners ask for updated pricing at once.&lt;/li&gt;
-  &lt;li&gt;&lt;strong&gt;Read-oriented tools and self-service revocation:&lt;/strong&gt; Single-page reading tools are still geared toward editing, and users cannot yet view or revoke their own AI connections without an administrator.&lt;/li&gt;
-&lt;/ul&gt;
-
-&lt;h2&gt;MCP Server 2.0.0-beta9 Adds Drupal 12 Support and Breaking API Changes&lt;/h2&gt;
-
-&lt;p&gt;On the module side, &lt;a href="https://www.drupal.org/project/mcp_server/releases/2.0.0-beta9"&gt;MCP Server 2.0.0-beta9&lt;/a&gt; shipped on December 18 with Drupal 12 compatibility and a new core &lt;em&gt;dr&lt;/em&gt; command for the STDIO transport. It raises the minimum requirement to Drupal 11.3 (dropping Drupal 10), and the STDIO transport requires either Drupal 11.4 or higher or Drush 13.7+.&lt;/p&gt;
-
-&lt;p&gt;If you maintain custom MCP integrations, plan for three breaking changes noted in the &lt;a href="https://www.drupal.org/project/mcp_server/releases/2.0.0-beta9"&gt;release notes&lt;/a&gt;:&lt;/p&gt;
-
-&lt;ul&gt;
-  &lt;li&gt;&lt;strong&gt;Resource provider configuration:&lt;/strong&gt; The old &lt;em&gt;mcp_server.resource_providers&lt;/em&gt; and &lt;em&gt;mcp_server.resource_template_providers&lt;/em&gt; config objects are deleted on update. Custom resource plugins must now enable themselves in &lt;em&gt;defaultConfiguration()&lt;/em&gt; and store settings in their own module config.&lt;/li&gt;
-  &lt;li&gt;&lt;strong&gt;Tool renaming moves to an event:&lt;/strong&gt; &lt;em&gt;hook_mcp_server_tool_alter()&lt;/em&gt; is gone. To rename a tool, subscribe to &lt;em&gt;Drupal\mcp_server\Event\ToolBuildEvent&lt;/em&gt; and call &lt;em&gt;setPublicName()&lt;/em&gt;. Note that MCP Server OAuth 1.0.0-alpha3 and older still check scopes by plugin ID, so they will not enforce scopes on renamed tools.&lt;/li&gt;
-  &lt;li&gt;&lt;strong&gt;Completion providers need return types:&lt;/strong&gt; &lt;em&gt;ArgumentCompletionProviderBase&lt;/em&gt; now declares an &lt;em&gt;array&lt;/em&gt; return type on &lt;em&gt;defaultConfiguration()&lt;/em&gt;, &lt;em&gt;getConfiguration()&lt;/em&gt;, and &lt;em&gt;buildConfigurationForm()&lt;/em&gt;. A completion provider that overrides any of these without &lt;em&gt;: array&lt;/em&gt; triggers a fatal PHP error when the class loads.&lt;/li&gt;
-&lt;/ul&gt;
-
-&lt;h2&gt;AI Disclosure 1.0.0-beta4 Bridges Canvas Templates and Editorial Safety&lt;/h2&gt;
-
-&lt;p&gt;Rounding out the weekend releases, &lt;a href="https://www.drupal.org/project/ai_disclosure/releases/1.0.0-beta4"&gt;AI Disclosure 1.0.0-beta4&lt;/a&gt; landed on December 19 with Drupal 10.4, 11, and 12 support and no database updates required. The release warns editors on both the edit form and the rendered page when an AI disclosure label is due but missing from the display, and lists affected bundles on the status report. It also adds a dedicated &lt;strong&gt;AI disclosure block&lt;/strong&gt; so sites using Drupal Canvas content templates, which cannot place the extra field directly, can still surface disclosure cards cleanly.&lt;/p&gt;
-
-&lt;h2&gt;What Drupal Developers Can Do Next&lt;/h2&gt;
-
-&lt;p&gt;If you run an authenticated Drupal 11 or 12 site, audit which read-only workflows your logged-in users currently export or copy into external AI chats, and decide which actions should stay browser-only before exposing MCP endpoints. If you are already testing &lt;a href="https://www.drupal.org/project/mcp_server/releases/2.0.0-beta9"&gt;MCP Server 2.0&lt;/a&gt;, run database updates, re-export configuration, and migrate any &lt;em&gt;hook_mcp_server_tool_alter()&lt;/em&gt; implementations to &lt;em&gt;ToolBuildEvent&lt;/em&gt;. Finally, teams testing Drupal Canvas alongside AI-assisted content can upgrade to &lt;a href="https://www.drupal.org/project/ai_disclosure/releases/1.0.0-beta4"&gt;AI Disclosure 1.0.0-beta4&lt;/a&gt; and place the new AI disclosure block into their Canvas templates so required labels never slip through unnoticed.&lt;/p&gt;&lt;/div&gt;
-          &lt;/div&gt;
-  </description>
-  <pubDate>Sun, 20 Dec 2026 13:01:00 +0000</pubDate>
-    <dc:creator>admin</dc:creator>
-    <guid isPermaLink="false">23 at https://tomatkins.github.io/drupalai</guid>
     </item>
 
   </channel>
