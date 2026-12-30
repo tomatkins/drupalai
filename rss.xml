@@ -112,6 +112,48 @@
     <guid isPermaLink="false">24 at https://tomatkins.github.io/drupalai</guid>
     </item>
 <item>
+  <title>The TRACE Act and self-hosted Drupal AI: model downloads, not inference, are the question</title>
+  <link>https://tomatkins.github.io/drupalai/stories/the-trace-act-and-self-hosted-drupal-ai-model-downloads-not-inference-are-the-question</link>
+  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;The TRACE Act and self-hosted Drupal AI: model downloads, not inference, are the question&lt;/span&gt;
+
+            &lt;div class="field field--name-field-story-image field--type-image field--label-hidden field__item"&gt;  &lt;img loading="eager" src="https://tomatkins.github.io/drupalai/sites/default/files/styles/story_hero/public/cooper-ai-stories/trace-act-self-hosted-model-downloads.webp" width="1280" height="720" alt="Editorial illustration of translucent cobalt glass model cubes stacked on a glass tray, linked by flowing blue and gold light threads to a glass repository crate holding model cubes with a downward arrow, and a glass panel of abstract response lines suggesting local inference." class="image-style-story-hero"&gt;
+
+
+&lt;/div&gt;
+      &lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span&gt;admin&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time datetime="2026-12-30T08:15:00-05:00" title="Wednesday, 30 December 2026 - 08:15" class="datetime"&gt;Wed, 30 Dec 2026 - 08:15&lt;/time&gt;
+&lt;/span&gt;
+
+      &lt;div class="clearfix text-formatted field field--name-field-storybody field--type-text-with-summary field--label-hidden field__items"&gt;
+              &lt;div class="field__item"&gt;&lt;p&gt;If your Drupal site talks to a local model through the AI module, a new piece of proposed US legislation is worth five minutes of your time. &lt;a href="https://www.thedroptimes.com/129412/us-trace-act-self-hosted-drupal-ai"&gt;The Drop Times published a careful breakdown on December 29&lt;/a&gt; of what the TRACE Act could mean for self-hosted Drupal AI, and its key point is a useful one: the bill is about how you &lt;em&gt;get&lt;/em&gt; models, not how you run them.&lt;/p&gt;
+
+&lt;h2&gt;What the bill proposes&lt;/h2&gt;
+&lt;p&gt;The TRACE Act, &lt;a href="https://www.congress.gov/bill/119th-congress/house-bill/11301"&gt;H.R. 11301&lt;/a&gt;, was introduced on December 9 by Representative Josh Gottheimer and referred to the House Committee on Energy and Commerce, which is still its latest recorded action. &lt;a href="https://gottheimer.house.gov/media/press-releases/release-gottheimer-moolenaar-introduce-bipartisan-legislation-to-stop-cybercriminals-from-using-open-source-ai-hacking-tools"&gt;The sponsors' announcement&lt;/a&gt; frames it as a cybersecurity measure that would require open source platforms to register users of powerful AI tools developed by China.&lt;/p&gt;
+&lt;p&gt;According to &lt;a href="https://www.thedroptimes.com/129412/us-trace-act-self-hosted-drupal-ai"&gt;The Drop Times&lt;/a&gt;, covered models are tied to foreign entities of concern, and foundation models must also meet an added test such as a Commerce Department parameter threshold or designation. Downloaders would provide a name, country, affiliation, verified email and phone number. The bill does not create a general registration requirement for all open-weight models, and it would lapse if not enacted when the current Congress ends on January 3, 2027.&lt;/p&gt;
+&lt;p&gt;Not everyone is on board. &lt;a href="https://opensource.org/blog/the-trace-act-would-chill-open-source-development-stifle-competition"&gt;The Open Source Initiative argued on December 22&lt;/a&gt; that compulsory registration would chill open source development and strengthen proprietary AI providers.&lt;/p&gt;
+
+&lt;h2&gt;Why it matters for Drupal sites&lt;/h2&gt;
+&lt;p&gt;The Drop Times draws a clean line between acquisition and inference. With the &lt;a href="https://www.drupal.org/project/ai_provider_ollama"&gt;Ollama Provider&lt;/a&gt;, Drupal sends requests to an Ollama server, but that server first has to obtain the model. Ollama documents a separate &lt;a href="https://docs.ollama.com/api/pull"&gt;pull endpoint&lt;/a&gt; for downloading models, distinct from the endpoints that generate responses. That pull, or a download from a hub like Hugging Face, is the kind of transfer the bill targets.&lt;/p&gt;
+&lt;p&gt;An ordinary inference request that returns generated text, whether to a local server or a hosted API, &lt;a href="https://www.thedroptimes.com/129412/us-trace-act-self-hosted-drupal-ai"&gt;would not appear to count as a download&lt;/a&gt; under the bill's definition. The article also notes that quantization, distillation, fine-tuning and merging are treated as derivation, so a quantized variant would not shed its link to the original developer.&lt;/p&gt;
+
+&lt;h2&gt;What a Drupal developer can do now&lt;/h2&gt;
+&lt;p&gt;Nothing here is in force, so there is no compliance work to do today. It is still a good moment for some housekeeping on any site that uses local models:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Inventory your providers.&lt;/strong&gt; List which AI providers your site has configured, and which of them rely on models you download versus hosted APIs.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Record model provenance.&lt;/strong&gt; For each local model, note the original developer, where you pulled it from, and whether it is a quantized or fine-tuned variant. This is useful for any AI governance review, bill or no bill.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Think about local copies.&lt;/strong&gt; The Drop Times points out that some teams acquire models once, keep them in an internal repository and distribute them to inference servers. It also notes it is unresolved whether that internal service could itself count as a covered platform.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Keep sovereignty plans complete.&lt;/strong&gt; As &lt;a href="https://www.thedroptimes.com/129412/us-trace-act-self-hosted-drupal-ai"&gt;the article concludes&lt;/a&gt;, an AI sovereignty assessment should cover model provenance and distribution channels, not just where inference runs.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h2&gt;The takeaway&lt;/h2&gt;
+&lt;p&gt;Self-hosting gives you control over where prompts and data go, but your models still come from somewhere. Whether or not the TRACE Act moves before January 3, knowing exactly which models your Drupal site depends on, and where they came from, is cheap insurance.&lt;/p&gt;&lt;/div&gt;
+          &lt;/div&gt;
+  </description>
+  <pubDate>Wed, 30 Dec 2026 13:15:00 +0000</pubDate>
+    <dc:creator>admin</dc:creator>
+    <guid isPermaLink="false">34 at https://tomatkins.github.io/drupalai</guid>
+    </item>
+<item>
   <title>Catch Slow AI Report Pages Before Users Do With Gander Performance Tests</title>
   <link>https://tomatkins.github.io/drupalai/stories/catch-slow-ai-report-pages-before-users-do-with-gander-performance-tests</link>
   <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Catch Slow AI Report Pages Before Users Do With Gander Performance Tests&lt;/span&gt;
@@ -485,59 +527,6 @@
   <pubDate>Tue, 22 Dec 2026 13:15:00 +0000</pubDate>
     <dc:creator>admin</dc:creator>
     <guid isPermaLink="false">26 at https://tomatkins.github.io/drupalai</guid>
-    </item>
-<item>
-  <title>Drupal AI 1.6 Decision Models, Layered Human Review, and Sovereign AI</title>
-  <link>https://tomatkins.github.io/drupalai/stories/drupal-ai-1-6-decision-models-layered-human-review-and-sovereign-ai</link>
-  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Drupal AI 1.6 Decision Models, Layered Human Review, and Sovereign AI&lt;/span&gt;
-
-            &lt;div class="field field--name-field-story-image field--type-image field--label-hidden field__item"&gt;  &lt;img loading="eager" src="https://tomatkins.github.io/drupalai/sites/default/files/styles/story_hero/public/cooper-ai-stories/drupal-ai-1-6-decision-models.webp" width="1280" height="720" alt="Editorial illustration of a three-tier Drupal AI decision workflow routing content from a fast decision check through reasoning escalation to human review inside a private boundary." class="image-style-story-hero"&gt;
-
-
-&lt;/div&gt;
-      &lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span&gt;admin&lt;/span&gt;&lt;/span&gt;
-&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time datetime="2026-12-21T08:15:00-05:00" title="Monday, 21 December 2026 - 08:15" class="datetime"&gt;Mon, 21 Dec 2026 - 08:15&lt;/time&gt;
-&lt;/span&gt;
-
-      &lt;div class="clearfix text-formatted field field--name-field-storybody field--type-text-with-summary field--label-hidden field__items"&gt;
-              &lt;div class="field__item"&gt;&lt;p&gt;Most Drupal sites do not need an AI model to write an essay. They need a reliable answer to a narrow operational question: is this comment safe to publish, which taxonomy terms fit this article, or where is the main subject in an uploaded photo? A &lt;a href="https://www.thedroptimes.com/129283/drupal-ai-decision-model-architecture"&gt;December 18 technical breakdown from The DropTimes&lt;/a&gt; examines how the Drupal AI 1.6 series handles these jobs through a new Decision operation, and what actually works today versus what is still in development.&lt;/p&gt;
-
-&lt;h2&gt;What the Decision operation in Drupal AI 1.6 does&lt;/h2&gt;
-
-&lt;p&gt;Introduced in the 1.6 pre-release line and expanded in &lt;a href="https://www.drupal.org/project/ai/releases/1.6.0-rc1"&gt;Drupal AI 1.6.0-rc1&lt;/a&gt; (which adds the Decision operation type to OpenAiBasedProviderClientBase), the new DecisionInterface gives providers a shared contract for structured assessments instead of free-form text. As &lt;a href="https://www.thedroptimes.com/129283/drupal-ai-decision-model-architecture"&gt;The DropTimes reports&lt;/a&gt; from Marcus Johansson's Drupal AI Summit Paris session, the interface supports four question types: yes-or-no (Noul), predefined Choice, ordered Score, and image bounding-box (Box) coordinates, along with returned probabilities.&lt;/p&gt;
-
-&lt;p&gt;Crucially, the 1.6 branch also separates a model refusal from a normal negative answer. Decision automators can abstain when a safety filter blocks a request, so your site does not accidentally treat a blocked call as an approval or a rejection. Developers can test structured responses ahead of time using the built-in Decision Explorer.&lt;/p&gt;
-
-&lt;h2&gt;Why layered moderation beats a single prompt&lt;/h2&gt;
-
-&lt;p&gt;Separating the model's assessment from Drupal's business logic lets site builders route edge cases cleanly. In the Paris demo covered by &lt;a href="https://www.thedroptimes.com/129283/drupal-ai-decision-model-architecture"&gt;The DropTimes&lt;/a&gt;, a comment moderation workflow built with ECA runs in three tiers:&lt;/p&gt;
-
-&lt;ul&gt;
-  &lt;li&gt;&lt;strong&gt;Fast first pass:&lt;/strong&gt; A lightweight decision model scores personal attack and safety probabilities, auto-rejecting clear attacks and publishing clearly safe comments in under half a second.&lt;/li&gt;
-  &lt;li&gt;&lt;strong&gt;Reasoning escalation:&lt;/strong&gt; Borderline comments, such as sharp criticism that still follows community rules, escalate to a heavier reasoning model for a second look.&lt;/li&gt;
-  &lt;li&gt;&lt;strong&gt;Human review:&lt;/strong&gt; Sensitive cases, such as unsupported allegations, route to a human moderator via an ECA email notification.&lt;/li&gt;
-&lt;/ul&gt;
-
-&lt;p&gt;The audit also flags an important caveat for developers trying to reproduce every slide from Paris: while the Decision operation itself is available in &lt;a href="https://www.drupal.org/project/ai/releases/1.6.0-rc1"&gt;Drupal AI 1.6.0-rc1&lt;/a&gt;, the demonstrated AI text decision validation constraint in AI Validations had not yet shipped in released 1.4.x tags, and provider support varies between Drupal 11 and Drupal 12.&lt;/p&gt;
-
-&lt;h2&gt;Sovereign AI: knowing where your data goes&lt;/h2&gt;
-
-&lt;p&gt;Structured workflows only help if your organization is allowed to send the underlying content to a model in the first place. In &lt;a href="https://lostcarpark.com/advent/2026/20/sovereign-ai"&gt;Day 20 of the LostCarPark Drupal Advent Calendar&lt;/a&gt; (published December 20), James summarizes Dan Lemon's Paris talk on sovereign AI with three baseline questions for any team handling unpublished drafts, client files, or public-sector records: where does the model run, who can see the data, and what happens to it afterwards?&lt;/p&gt;
-
-&lt;p&gt;Drupal's provider abstraction makes it possible to route requests through a private AI gateway or self-hosted infrastructure while still enforcing Drupal permissions on search and content access. Still, as a &lt;a href="https://www.thedroptimes.com/129263/how-much-ai-sovereignty-can-drupal-deliver"&gt;December 17 DropTimes analysis&lt;/a&gt; notes, swappable providers do not automatically solve every governance or compatibility gap. For instance, the &lt;a href="https://www.drupal.org/project/ai_provider_ollama/releases/1.2.0-rc3"&gt;Ollama Provider 1.2.0-rc3&lt;/a&gt; release supports Drupal 10 and 11, but has not yet added a Drupal 12 release.&lt;/p&gt;
-
-&lt;h2&gt;What you can do this week&lt;/h2&gt;
-
-&lt;ol&gt;
-  &lt;li&gt;&lt;strong&gt;Test Decision Explorer locally:&lt;/strong&gt; Spin up &lt;a href="https://www.drupal.org/project/ai/releases/1.6.0-rc1"&gt;Drupal AI 1.6.0-rc1&lt;/a&gt; on a Drupal 11.4+ or 12 sandbox and try evaluating a single content item with multiple structured questions before wiring it into ECA.&lt;/li&gt;
-  &lt;li&gt;&lt;strong&gt;Design for abstention:&lt;/strong&gt; Whenever you build an AI-assisted workflow, define an explicit fallback branch for refused or failed model calls so content defaults to human review.&lt;/li&gt;
-  &lt;li&gt;&lt;strong&gt;Audit your data path:&lt;/strong&gt; Write down answers to the three sovereignty questions from &lt;a href="https://lostcarpark.com/advent/2026/20/sovereign-ai"&gt;Day 20 of the Advent Calendar&lt;/a&gt; before connecting AI tools to unpublished or regulated content.&lt;/li&gt;
-&lt;/ol&gt;&lt;/div&gt;
-          &lt;/div&gt;
-  </description>
-  <pubDate>Mon, 21 Dec 2026 13:15:00 +0000</pubDate>
-    <dc:creator>admin</dc:creator>
-    <guid isPermaLink="false">25 at https://tomatkins.github.io/drupalai</guid>
     </item>
 
   </channel>
