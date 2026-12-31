@@ -112,6 +112,55 @@
     <guid isPermaLink="false">24 at https://tomatkins.github.io/drupalai</guid>
     </item>
 <item>
+  <title>Drupal AI Adoption in 2026: The AI Module Nearly Tripled, but Most Sites Are Still Watching</title>
+  <link>https://tomatkins.github.io/drupalai/stories/drupal-ai-adoption-in-2026-the-ai-module-nearly-tripled-but-most-sites-are-still-watching</link>
+  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Drupal AI Adoption in 2026: The AI Module Nearly Tripled, but Most Sites Are Still Watching&lt;/span&gt;
+
+            &lt;div class="field field--name-field-story-image field--type-image field--label-hidden field__item"&gt;  &lt;img loading="eager" src="https://tomatkins.github.io/drupalai/sites/default/files/styles/story_hero/public/cooper-ai-stories/drupal-ai-adoption-2026.webp" width="1280" height="720" alt="Editorial illustration of a tall glowing tower of translucent cobalt glass cubes, connected by blue and gold light threads to many smaller inactive frosted glass website windows spread across the background." class="image-style-story-hero"&gt;
+
+
+&lt;/div&gt;
+      &lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span&gt;admin&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time datetime="2026-12-31T08:15:00-05:00" title="Thursday, 31 December 2026 - 08:15" class="datetime"&gt;Thu, 31 Dec 2026 - 08:15&lt;/time&gt;
+&lt;/span&gt;
+
+      &lt;div class="clearfix text-formatted field field--name-field-storybody field--type-text-with-summary field--label-hidden field__items"&gt;
+              &lt;div class="field__item"&gt;&lt;p&gt;On December 30, the Drupal agency Gspikes published &lt;a href="https://gspikes.com/fastest-growing-drupal-modules/"&gt;a year-over-year look at drupal.org usage data for 1,371 modules&lt;/a&gt;, comparing September and October 2025 with the same weeks of 2026. It is not an official Drupal Association report, but it is built on the public weekly usage counts that drupal.org publishes for every project, and the AI picture it paints is worth a few minutes of any Drupal developer's time as we head into 2027.&lt;/p&gt;
+
+&lt;h2&gt;What the numbers say&lt;/h2&gt;
+&lt;p&gt;According to &lt;a href="https://gspikes.com/fastest-growing-drupal-modules/"&gt;the Gspikes analysis&lt;/a&gt;, the &lt;a href="https://www.drupal.org/project/ai"&gt;AI (Artificial Intelligence) module&lt;/a&gt; grew from 7,935 to 22,484 sites, an increase of 183%. That made it the 14th biggest gainer of the year by sites added.&lt;/p&gt;
+&lt;p&gt;The surrounding ecosystem moved with it. The same analysis reports:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;The OpenAI provider on 15,221 sites, AI Image Alt Text on 12,512, AI Agents on 12,337 and the Anthropic provider on 9,894.&lt;/li&gt;
+&lt;li&gt;The amazee.ai Private AI Provider up from 423 to 7,288 sites, and AI Dashboard appearing as a new entry with 7,018.&lt;/li&gt;
+&lt;li&gt;MCP Server, which lets AI assistants work with a Drupal site, at 1,092 sites. It first appeared in November 2025.&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.drupal.org/project/canvas"&gt;Drupal Canvas&lt;/a&gt; up from 348 to 11,470 sites, the fastest percentage climb in the ranking.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;The most telling number is the top of the list. The &lt;a href="https://www.drupal.org/project/key"&gt;Key module&lt;/a&gt; added more sites than any other module, going from 56,726 to 88,596. &lt;a href="https://gspikes.com/fastest-growing-drupal-modules/"&gt;Gspikes says&lt;/a&gt; Key leads because so many modules now depend on it, including current releases of the AI module and its OpenAI, Anthropic and amazee.ai providers.&lt;/p&gt;
+
+&lt;h2&gt;Why it matters&lt;/h2&gt;
+&lt;p&gt;The headline growth is real, but so is the ceiling. &lt;a href="https://gspikes.com/fastest-growing-drupal-modules/"&gt;The analysis notes&lt;/a&gt; that the AI module still runs on only about 4% of the 525,364 sites reporting Drupal 8 or later. In its words, most sites are watching, not building. Canvas tells a similar story: it is roughly 4.5% of the footprint of Paragraphs, which is itself still growing.&lt;/p&gt;
+&lt;p&gt;For developers, that means two things. First, the AI stack is no longer an experiment you can safely ignore, because &lt;a href="https://gspikes.com/fastest-growing-drupal-modules/"&gt;Gspikes counts&lt;/a&gt; the AI module among the modules that current Drupal CMS recipes or their dependencies require. Second, most of the installed base has not made AI decisions yet, so there is still time to make them deliberately rather than inherit them.&lt;/p&gt;
+
+&lt;h2&gt;What you can do with this&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Treat Key as part of your AI setup, not an afterthought.&lt;/strong&gt; If you are running the AI module, your provider API keys should live in Key, ideally backed by environment variables or an external secrets store rather than the database.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Start with a low-risk feature.&lt;/strong&gt; Gspikes suggests the AI module, one provider, Key for credentials, and &lt;a href="https://www.drupal.org/project/ai_image_alt_text"&gt;AI Image Alt Text&lt;/a&gt; as a first use. Alt text generation is easy to review and helps accessibility.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Decide on AI and Canvas early.&lt;/strong&gt; &lt;a href="https://gspikes.com/fastest-growing-drupal-modules/"&gt;The report's advice&lt;/a&gt; is that both shape your content model and editing workflow, so they belong in planning, not in a later sprint.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Check security coverage on every AI contrib module.&lt;/strong&gt; All 100 top gainers are covered by drupal.org's security advisory policy, but 8 of the 75 newer modules Gspikes tracked are not.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h2&gt;Also worth reading&lt;/h2&gt;
+&lt;p&gt;Tag1's Pilar Belhumeur published &lt;a href="https://www.tag1.com/blog/human-creativity-content-taste-ai/"&gt;a recap of EvolveDigital NYC 2026&lt;/a&gt; the same day. One session she covers maps content skills onto AI systems: voice becomes system prompts, labels become tool definitions, the content model becomes skills, and editorial review becomes evals. If you are configuring AI Agents or prompt context on a Drupal site, that framing is a good argument for bringing your content strategists into the room.&lt;/p&gt;
+
+&lt;p&gt;Adoption is compounding, but the default for most Drupal sites is still no AI at all. The teams that plan their credentials, content model and first use case now will be ready when that changes.&lt;/p&gt;&lt;/div&gt;
+          &lt;/div&gt;
+  </description>
+  <pubDate>Thu, 31 Dec 2026 13:15:00 +0000</pubDate>
+    <dc:creator>admin</dc:creator>
+    <guid isPermaLink="false">35 at https://tomatkins.github.io/drupalai</guid>
+    </item>
+<item>
   <title>The TRACE Act and self-hosted Drupal AI: model downloads, not inference, are the question</title>
   <link>https://tomatkins.github.io/drupalai/stories/the-trace-act-and-self-hosted-drupal-ai-model-downloads-not-inference-are-the-question</link>
   <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;The TRACE Act and self-hosted Drupal AI: model downloads, not inference, are the question&lt;/span&gt;
@@ -476,57 +525,6 @@
   <pubDate>Wed, 23 Dec 2026 13:15:00 +0000</pubDate>
     <dc:creator>admin</dc:creator>
     <guid isPermaLink="false">27 at https://tomatkins.github.io/drupalai</guid>
-    </item>
-<item>
-  <title>Drupal AI 1.6.0 Ships Stable with Rebuilt Explorers, AI-Built JSON Schemas, and Drupal 12 Support</title>
-  <link>https://tomatkins.github.io/drupalai/stories/drupal-ai-1-6-0-ships-stable-with-rebuilt-explorers-ai-built-json-schemas-and-drupal-12-support</link>
-  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Drupal AI 1.6.0 Ships Stable with Rebuilt Explorers, AI-Built JSON Schemas, and Drupal 12 Support&lt;/span&gt;
-
-            &lt;div class="field field--name-field-story-image field--type-image field--label-hidden field__item"&gt;  &lt;img loading="eager" src="https://tomatkins.github.io/drupalai/sites/default/files/styles/story_hero/public/cooper-ai-stories/drupal-ai-1-6-0-stable-explorers.webp" width="1280" height="720" alt="Editorial illustration of a glowing cobalt glass hub connected by light threads to five clusters of grouped operation cards on the left and a floating panel of abstract code lines on the right, with a small faceted schema cube and a stack of skill tiles beside it." class="image-style-story-hero"&gt;
-
-
-&lt;/div&gt;
-      &lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span&gt;admin&lt;/span&gt;&lt;/span&gt;
-&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time datetime="2026-12-22T08:15:00-05:00" title="Tuesday, 22 December 2026 - 08:15" class="datetime"&gt;Tue, 22 Dec 2026 - 08:15&lt;/time&gt;
-&lt;/span&gt;
-
-      &lt;div class="clearfix text-formatted field field--name-field-storybody field--type-text-with-summary field--label-hidden field__items"&gt;
-              &lt;div class="field__item"&gt;&lt;p&gt;The stable release of &lt;a href="https://www.drupal.org/project/ai/releases/1.6.0"&gt;Drupal AI 1.6.0&lt;/a&gt; landed on December 21, resolving 88 issues since 1.5.4 and marking the first release in the module's history that requires Drupal 11.4 or newer while declaring full compatibility with Drupal 12. Alongside the release, maintainer Marcus Johansson published a full developer walkthrough in &lt;a href="https://workflows-of-ai.com/blog/drupal-ai-1-6"&gt;What's new in Drupal AI 1.6.0&lt;/a&gt;, and the Drupal AI Initiative followed on December 22 with an overview of &lt;a href="https://www.drupal.org/about/ai/initiatives/blog/let-ai-make-the-everyday-calls-drupal-ai-16-for-marketing-and-digital-teams"&gt;Drupal AI 1.6 for marketing and digital teams&lt;/a&gt;.&lt;/p&gt;
-
-&lt;p&gt;While the new probabilistic Decision operation type drew early attention during the release candidate window, the bulk of the engineering work in 1.6.0 went into day-to-day tools that speed up building and debugging AI features inside Drupal.&lt;/p&gt;
-
-&lt;h2&gt;A Rebuilt AI API Explorer Across All 20 Operations&lt;/h2&gt;
-
-&lt;p&gt;In &lt;a href="https://workflows-of-ai.com/blog/drupal-ai-1-6"&gt;Johansson's release guide&lt;/a&gt;, the rebuilt AI API Explorer is the centerpiece for site builders and engineers. All 20 operation explorers now share one unified hub grouped into Text, Search and ranking, Image, Audio and video, and Tools and more, with built-in search and isolated error reporting so one misconfigured provider no longer breaks the screen. Instead of generic access-denied errors when a provider is missing, each explorer tells you which provider supports that operation, where to add its key, and where to pick a default model.&lt;/p&gt;
-
-&lt;p&gt;Two additions make the explorer immediately useful for team handoffs, as highlighted in both &lt;a href="https://workflows-of-ai.com/blog/drupal-ai-1-6"&gt;Workflows of AI&lt;/a&gt; and the &lt;a href="https://www.drupal.org/about/ai/initiatives/blog/let-ai-make-the-everyday-calls-drupal-ai-16-for-marketing-and-digital-teams"&gt;Drupal AI Initiative announcement&lt;/a&gt;:&lt;/p&gt;
-
-&lt;ul&gt;
-  &lt;li&gt;&lt;strong&gt;Saved runs per user:&lt;/strong&gt; You can store test runs along with their inputs, settings, outputs, and files, then export or import them to share evidence with teammates.&lt;/li&gt;
-  &lt;li&gt;&lt;strong&gt;Copy-ready PHP code:&lt;/strong&gt; Every explorer generates properly escaped PHP code using a shared builder so developers can move a tested prompt straight into a custom module.&lt;/li&gt;
-&lt;/ul&gt;
-
-&lt;h2&gt;Plain-English JSON Schemas and Coding Agent Skills&lt;/h2&gt;
-
-&lt;p&gt;Strict structured output from language models is notoriously picky, requiring every property to be listed as required, disallowing extra properties, and forcing optional fields to accept null. &lt;a href="https://workflows-of-ai.com/blog/drupal-ai-1-6"&gt;Drupal AI 1.6.0&lt;/a&gt; adds a &lt;strong&gt;Create with AI&lt;/strong&gt; button directly to the JSON schema form element. You can describe the structure you want in plain words, or seed it from an existing schema, an example response, or a content type's fields, then refine the result in a dialog until it matches your workflow.&lt;/p&gt;
-
-&lt;p&gt;For developers using coding agents, &lt;a href="https://workflows-of-ai.com/blog/drupal-ai-1-6"&gt;the module repository now ships Agent Skills&lt;/a&gt; covering providers, operation types, automator types, guardrail plugins, field widget actions, and FunctionalJavascript tests, installable via the skills CLI against the Drupal.org git repository. Under the hood, 1.6.0 also normalizes OpenAI rate limits into &lt;em&gt;AiRateLimitException&lt;/em&gt;, tags vector search embeddings with &lt;em&gt;search_query&lt;/em&gt;, adds &lt;em&gt;setForceSynchronous(TRUE)&lt;/em&gt; for OpenAI-based providers inside Fibers when streaming endpoints misbehave, and lets the Restrict to Topic guardrail log flagged requests.&lt;/p&gt;
-
-&lt;h2&gt;What to Do Before Upgrading&lt;/h2&gt;
-
-&lt;p&gt;Because 1.6.0 is a minor release, existing code and configuration keep working, and Drupal 11.5 sites can upgrade directly with &lt;em&gt;composer require 'drupal/ai:^1.6'&lt;/em&gt; per the &lt;a href="https://www.drupal.org/project/ai/releases/1.6.0"&gt;1.6.0 release notes&lt;/a&gt;. Keep three practical notes in mind:&lt;/p&gt;
-
-&lt;ol&gt;
-  &lt;li&gt;&lt;strong&gt;Move off AI Chatbot now:&lt;/strong&gt; AI Chatbot is deprecated and slated for removal in 2.0.0. &lt;a href="https://workflows-of-ai.com/blog/drupal-ai-1-6"&gt;AI DeepChat 1.6&lt;/a&gt; is a drop-in replacement with the same machine name (require &lt;em&gt;drupal/ai_deepchat:^1.6&lt;/em&gt;) and drops the heavy jQuery UI dialog stack from every page.&lt;/li&gt;
-  &lt;li&gt;&lt;strong&gt;Watch Drupal 12 CKEditor constraints:&lt;/strong&gt; If you are testing on Drupal 12, the &lt;a href="https://www.drupal.org/project/ai/releases/1.6.0"&gt;release notes&lt;/a&gt; advise requiring &lt;em&gt;drupal/ai_ckeditor:^1.5@beta&lt;/em&gt; alongside &lt;em&gt;drupal/ai:^1.6&lt;/em&gt; until AI CKEditor tags a stable Drupal 12 release.&lt;/li&gt;
-  &lt;li&gt;&lt;strong&gt;Try the new Explorers on real content:&lt;/strong&gt; Enable run saving in the rebuilt AI API Explorer, test a structured output schema with Create with AI, and export the generated PHP snippet before writing custom service code.&lt;/li&gt;
-&lt;/ol&gt;
-&lt;/div&gt;
-          &lt;/div&gt;
-  </description>
-  <pubDate>Tue, 22 Dec 2026 13:15:00 +0000</pubDate>
-    <dc:creator>admin</dc:creator>
-    <guid isPermaLink="false">26 at https://tomatkins.github.io/drupalai</guid>
     </item>
 
   </channel>
