@@ -112,6 +112,56 @@
     <guid isPermaLink="false">24 at https://tomatkins.github.io/drupalai</guid>
     </item>
 <item>
+  <title>Why AI Assistants Think Your Drupal Site's Email Is "[email protected]"</title>
+  <link>https://tomatkins.github.io/drupalai/stories/why-ai-assistants-think-your-drupal-sites-email-is-email-protected</link>
+  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Why AI Assistants Think Your Drupal Site's Email Is "[email protected]"&lt;/span&gt;
+
+            &lt;div class="field field--name-field-story-image field--type-image field--label-hidden field__item"&gt;  &lt;img loading="eager" src="https://tomatkins.github.io/drupalai/sites/default/files/styles/story_hero/public/cooper-ai-stories/cloudflare-email-obfuscation-ai.webp" width="1280" height="720" alt="Editorial illustration of a translucent cobalt glass panel hiding its lines, linked by blue and gold light threads past a second frosted panel to a clear glass browser window whose lines glow fully, beside a stack of glass cubes on a glass pedestal." class="image-style-story-hero"&gt;
+
+
+&lt;/div&gt;
+      &lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span&gt;admin&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time datetime="2027-01-02T08:15:00-05:00" title="Saturday, 2 January 2027 - 08:15" class="datetime"&gt;Sat, 2 Jan 2027 - 08:15&lt;/time&gt;
+&lt;/span&gt;
+
+      &lt;div class="clearfix text-formatted field field--name-field-storybody field--type-text-with-summary field--label-hidden field__items"&gt;
+              &lt;div class="field__item"&gt;&lt;p&gt;On New Year's Day, the Portuguese Drupal agency Bloomidea &lt;a href="https://bloomidea.com/en/blog/we-asked-chatgpt-our-email-address-it-said-email-protected"&gt;asked ChatGPT how to get in touch with them&lt;/a&gt;. The answer had the right phone number and the right street address. For the email it said &lt;strong&gt;[email protected]&lt;/strong&gt;. The post was syndicated to &lt;a href="https://www.drupal.org/planet"&gt;Planet Drupal&lt;/a&gt;.&lt;/p&gt;
+
+&lt;h2&gt;What is actually happening&lt;/h2&gt;
+&lt;p&gt;That odd string isn't the AI being careful about privacy. It comes from Cloudflare's &lt;a href="https://developers.cloudflare.com/waf/tools/scrape-shield/email-address-obfuscation/"&gt;Email Address Obfuscation&lt;/a&gt; feature. Cloudflare's docs say it is turned on automatically when you sign up. Cloudflare rewrites the visible email addresses in your HTML on the way out and adds a small script, email-decode.min.js, that puts the real address back in the visitor's browser.&lt;/p&gt;
+&lt;p&gt;People with a browser never notice. But &lt;a href="https://bloomidea.com/en/blog/we-asked-chatgpt-our-email-address-it-said-email-protected"&gt;as Bloomidea points out&lt;/a&gt;, an AI assistant that fetches your page without running JavaScript sees what a spam harvester sees: the placeholder. It then passes that placeholder on to the person who asked. As Bloomidea puts it, that person "may well move on to the next one," and your analytics won't show it.&lt;/p&gt;
+
+&lt;h2&gt;How to check your own site&lt;/h2&gt;
+&lt;p&gt;&lt;a href="https://bloomidea.com/en/blog/we-asked-chatgpt-our-email-address-it-said-email-protected"&gt;Bloomidea suggests&lt;/a&gt; fetching your contact page the way an agent does and counting matches for &lt;em&gt;email-protection&lt;/em&gt; in the raw HTML, for example with curl piped to grep. A result of zero means the feature isn't hiding anything on that page. Any other number means it is.&lt;/p&gt;
+
+&lt;h2&gt;Your options&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Turn it off for the whole zone.&lt;/strong&gt; &lt;a href="https://developers.cloudflare.com/waf/tools/scrape-shield/email-address-obfuscation/"&gt;Cloudflare's docs&lt;/a&gt; put the toggle on the Security Settings page, or you can set &lt;em&gt;email_obfuscation&lt;/em&gt; to off with the API. Bloomidea did this and accepted that more spam may come in, which makes sense for an inbox that exists to be written to.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Turn it off for certain pages.&lt;/strong&gt; &lt;a href="https://developers.cloudflare.com/waf/tools/scrape-shield/email-address-obfuscation/"&gt;Cloudflare supports a configuration rule&lt;/a&gt; for specific hostnames or endpoints, so your contact page can opt out while the rest of the site keeps the protection.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Exclude a single address.&lt;/strong&gt; Wrap it in &amp;lt;!--email_off--&amp;gt; and &amp;lt;!--/email_off--&amp;gt; comments, as &lt;a href="https://developers.cloudflare.com/waf/tools/scrape-shield/email-address-obfuscation/"&gt;Cloudflare describes&lt;/a&gt;. In Drupal, &lt;a href="https://bloomidea.com/en/blog/we-asked-chatgpt-our-email-address-it-said-email-protected"&gt;Bloomidea warns&lt;/a&gt; that those comments have to survive your text format and your Twig templates, so check the rendered page source afterward.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Don't expect the change to show up overnight. &lt;a href="https://bloomidea.com/en/blog/we-asked-chatgpt-our-email-address-it-said-email-protected"&gt;Bloomidea notes&lt;/a&gt; that ChatGPT's answer also described their previous website, which suggests it was working from an older copy of their pages.&lt;/p&gt;
+
+&lt;h2&gt;Going further: WebMCP on a Webform&lt;/h2&gt;
+&lt;p&gt;The second half of &lt;a href="https://bloomidea.com/en/blog/we-asked-chatgpt-our-email-address-it-said-email-protected"&gt;the post&lt;/a&gt; is about browser agents that fill in forms for a user. WebMCP is a proposal that lets a page describe a form as a tool. For &lt;a href="https://www.drupal.org/project/webform"&gt;Webform&lt;/a&gt;, Bloomidea says no code is needed. You add a &lt;strong&gt;toolname&lt;/strong&gt; and a &lt;strong&gt;tooldescription&lt;/strong&gt; in the form's custom attributes (YAML) under Form attributes. Then you can add a &lt;strong&gt;toolparamdescription&lt;/strong&gt; to any field whose label isn't clear enough on its own.&lt;/p&gt;
+&lt;p&gt;On a multilingual site, you may need code after all. &lt;a href="https://bloomidea.com/en/blog/we-asked-chatgpt-our-email-address-it-said-email-protected"&gt;Bloomidea used hook_form_alter()&lt;/a&gt; for its Portuguese and English site because Webform doesn't translate these custom attributes.&lt;/p&gt;
+&lt;p&gt;They left out &lt;strong&gt;toolautosubmit&lt;/strong&gt; on purpose. &lt;a href="https://bloomidea.com/en/blog/we-asked-chatgpt-our-email-address-it-said-email-protected"&gt;Without it&lt;/a&gt;, the agent fills in the fields and the person still reads the message and presses Send. This keeps a human in the loop, and it means human-gesture spam protection like Antibot keeps working. &lt;a href="https://bloomidea.com/en/blog/we-asked-chatgpt-our-email-address-it-said-email-protected"&gt;Bloomidea is open that WebMCP is a bet for now&lt;/a&gt;. In Chrome it's still an origin trial, the spec may change, and they don't know of a widely used agent that calls these tools yet. Browsers that don't understand the attributes just ignore them.&lt;/p&gt;
+
+&lt;h2&gt;What to do this week&lt;/h2&gt;
+&lt;ol&gt;
+&lt;li&gt;Run the curl check on your contact page, including its footer.&lt;/li&gt;
+&lt;li&gt;If your site is behind Cloudflare, decide between the zone toggle, a configuration rule, or per-address exclusions.&lt;/li&gt;
+&lt;li&gt;Ask two or three assistants how to contact your organization and read the answers as a customer would.&lt;/li&gt;
+&lt;li&gt;If you're curious, try the WebMCP attributes on a test Webform.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;&lt;a href="https://bloomidea.com/en/blog/we-asked-chatgpt-our-email-address-it-said-email-protected"&gt;Bloomidea's advice&lt;/a&gt; is worth remembering: when an assistant gets something wrong about your site, fetch the page without JavaScript before you blame the model. It may be repeating exactly what your site told it.&lt;/p&gt;&lt;/div&gt;
+          &lt;/div&gt;
+  </description>
+  <pubDate>Sat, 02 Jan 2027 13:15:00 +0000</pubDate>
+    <dc:creator>admin</dc:creator>
+    <guid isPermaLink="false">37 at https://tomatkins.github.io/drupalai</guid>
+    </item>
+<item>
   <title>Before You Upgrade Canvas AI: The Update That Overwrites Your Component Agent Prompt</title>
   <link>https://tomatkins.github.io/drupalai/stories/before-you-upgrade-canvas-ai-the-update-that-overwrites-your-component-agent-prompt</link>
   <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;Before You Upgrade Canvas AI: The Update That Overwrites Your Component Agent Prompt&lt;/span&gt;
@@ -484,43 +534,6 @@
   <pubDate>Fri, 25 Dec 2026 13:15:00 +0000</pubDate>
     <dc:creator>admin</dc:creator>
     <guid isPermaLink="false">29 at https://tomatkins.github.io/drupalai</guid>
-    </item>
-<item>
-  <title>MCP Tools 1.0.0-beta52 Adds Core Console Support and Drupal 12 Testing with Drupal AI 1.6</title>
-  <link>https://tomatkins.github.io/drupalai/stories/mcp-tools-1-0-0-beta52-adds-core-console-support-and-drupal-12-testing-with-drupal-ai-1-6</link>
-  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;MCP Tools 1.0.0-beta52 Adds Core Console Support and Drupal 12 Testing with Drupal AI 1.6&lt;/span&gt;
-
-            &lt;div class="field field--name-field-story-image field--type-image field--label-hidden field__item"&gt;  &lt;img loading="eager" src="https://tomatkins.github.io/drupalai/sites/default/files/styles/story_hero/public/cooper-ai-stories/mcp-tools-beta52-console.webp" width="1280" height="720" alt="Editorial illustration of a grid of glowing cobalt glass command tiles linked by light threads to a floating translucent console panel of abstract code lines, with a small stack of layered glass version blocks beside the tiles and a small glass decision panel with branching outputs on the right." class="image-style-story-hero"&gt;
-
-
-&lt;/div&gt;
-      &lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span&gt;admin&lt;/span&gt;&lt;/span&gt;
-&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;&lt;time datetime="2026-12-24T08:15:00-05:00" title="Thursday, 24 December 2026 - 08:15" class="datetime"&gt;Thu, 24 Dec 2026 - 08:15&lt;/time&gt;
-&lt;/span&gt;
-
-      &lt;div class="clearfix text-formatted field field--name-field-storybody field--type-text-with-summary field--label-hidden field__items"&gt;
-              &lt;div class="field__item"&gt;&lt;p&gt;If you use &lt;a href="https://www.drupal.org/project/mcp_tools"&gt;MCP Tools&lt;/a&gt; to let AI assistants inspect or build Drupal sites over the Model Context Protocol, yesterday's &lt;a href="https://www.drupal.org/project/mcp_tools/releases/1.0.0-beta52"&gt;MCP Tools 1.0.0-beta52 release&lt;/a&gt; (December 23, 2026) is a meaningful step forward for modern Drupal 11 and Drupal 12 stacks.&lt;/p&gt;
-&lt;h2&gt;Symfony Console Commands and a Clean Drupal 11.4+ Floor&lt;/h2&gt;
-&lt;p&gt;The headline change in &lt;a href="https://www.drupal.org/project/mcp_tools/releases/1.0.0-beta52"&gt;beta52&lt;/a&gt; is that all 17 commands, including &lt;em&gt;mcp:status&lt;/em&gt;, &lt;em&gt;mcp:tools&lt;/em&gt;, &lt;em&gt;mcp-tools:setup&lt;/em&gt;, and &lt;em&gt;mcp-tools:serve&lt;/em&gt;, are now Symfony Console commands. Drush still runs them with the same names, aliases, options, and exit codes, and they now also work directly on Drupal core's own &lt;em&gt;vendor/bin/dr&lt;/em&gt; console. One small catch for automation scripts: if any of your scripts pass Drush-only flags like &lt;em&gt;--notify&lt;/em&gt; or &lt;em&gt;--xh-link&lt;/em&gt; to an MCP Tools command, remove those flags.&lt;/p&gt;
-&lt;p&gt;The release also raises the core requirement to Drupal 11.4 or later and Drupal 12 (&lt;em&gt;^11.4 || ^12&lt;/em&gt;), matching the Drupal 11 minors that still receive security support. Legacy hook functions in &lt;em&gt;.module&lt;/em&gt; and &lt;em&gt;.install&lt;/em&gt; files and older-core fallbacks are gone. Sites still on Drupal 11.0 through 11.3 will stay on beta51 until they upgrade core.&lt;/p&gt;
-&lt;h2&gt;Zero Drupal 12 Update Bot Blockers, Tested with Drupal AI 1.6.0&lt;/h2&gt;
-&lt;p&gt;On the Drupal 12 front, the &lt;a href="https://www.drupal.org/project/mcp_tools/releases/1.0.0-beta52"&gt;beta52 release notes&lt;/a&gt; report that Drupal.org's Project Update Bot is down from 172 errors on beta50 to zero required fixes, leaving only the expected deprecation notice for the legacy &lt;em&gt;mcp_tools_mcp_server&lt;/em&gt; bridge. The maintainers also verified &lt;em&gt;mcp_tools_ai&lt;/em&gt; running on Drupal 12.0.1 alongside the stable &lt;a href="https://www.drupal.org/project/ai/releases/1.6.0"&gt;Drupal AI 1.6.0&lt;/a&gt; release, together with &lt;em&gt;mcp_tools_redirect&lt;/em&gt; (Redirect 1.14.0) and &lt;em&gt;mcp_tools_policy&lt;/em&gt; (MCP Server 2.0.0-beta9 and Tool Bridge 1.0.0-beta7).&lt;/p&gt;
-&lt;p&gt;Other cleanup items include removing a deprecated &lt;em&gt;NodeStorage::revisionIds()&lt;/em&gt; call and updating &lt;em&gt;mcp_tools_oauth&lt;/em&gt; to use Simple OAuth's &lt;em&gt;getClient()&lt;/em&gt; method, which now requires Simple OAuth 6.1.5 or later. Keep in mind that MCP Tools is still not covered by Drupal's security advisory policy, so review updates carefully before promoting them.&lt;/p&gt;
-&lt;h3&gt;What to Do on Your Site&lt;/h3&gt;
-&lt;ul&gt;
-  &lt;li&gt;&lt;strong&gt;Upgrade Simple OAuth first&lt;/strong&gt; if you enable &lt;em&gt;mcp_tools_oauth&lt;/em&gt;, making sure you are on Simple OAuth 6.1.5 or newer.&lt;/li&gt;
-  &lt;li&gt;&lt;strong&gt;Update with Composer&lt;/strong&gt; on Drupal 11.4, 11.5, or 12 using &lt;em&gt;composer update drupal/mcp_tools -W&lt;/em&gt; followed by &lt;em&gt;drush cr&lt;/em&gt;.&lt;/li&gt;
-  &lt;li&gt;&lt;strong&gt;Check custom DI code&lt;/strong&gt; if you instantiate the &lt;em&gt;mcp_tools.user_analysis&lt;/em&gt; service directly, as it now takes the current user as a third argument.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;Also Worth Watching: NVIDIA's Nemotron 3.5 Decision Model and Drupal AI&lt;/h2&gt;
-&lt;p&gt;On December 22, &lt;a href="https://www.thedroptimes.com/129371/what-nvidias-nemotron-decision-model-could-bring-drupal-ai"&gt;The Drop Times published a technical look&lt;/a&gt; at how NVIDIA's open-weight Nemotron 3.5 Decision model (8.49 billion parameters, up to 131,072 tokens per read, released December 15) lines up with the Decision operation in &lt;a href="https://www.drupal.org/project/ai/releases/1.6.0"&gt;Drupal AI 1.6.0&lt;/a&gt;. Nemotron handles Boolean, multiple-choice, and ordered-score assessments through &lt;em&gt;/v1/decisions&lt;/em&gt; or &lt;em&gt;/v1/systemone&lt;/em&gt; endpoints rather than chat completions.&lt;/p&gt;
-&lt;p&gt;According to &lt;a href="https://www.thedroptimes.com/129371/what-nvidias-nemotron-decision-model-could-bring-drupal-ai"&gt;The Drop Times' source inspection&lt;/a&gt;, the current Nvidia Provider module (1.0.0-alpha1) does not expose the Decision operation yet, while Universal AI Provider (1.0.0-rc2) already has configurable System One endpoints and an experimental Decision submodule. Live compatibility is still untested, and NVIDIA explicitly notes that Nemotron's confidence values are not calibrated probabilities of correctness. Even so, it is a strong sign that Drupal AI's Decision interface can accommodate specialized open-weight models without handing workflow control over to the model.&lt;/p&gt;
-&lt;/div&gt;
-          &lt;/div&gt;
-  </description>
-  <pubDate>Thu, 24 Dec 2026 13:15:00 +0000</pubDate>
-    <dc:creator>admin</dc:creator>
-    <guid isPermaLink="false">28 at https://tomatkins.github.io/drupalai</guid>
     </item>
 
   </channel>
